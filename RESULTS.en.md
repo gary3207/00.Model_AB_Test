@@ -10,19 +10,26 @@ Each Korean-language question was attempted once in a fresh, tool-free conversat
 
 ## Leaderboard
 
-Sorted by **questions passed, then decode speed**. Each row is one model, engine, LoRA, and DFlash combination. Configurations tested in separate batches have their results merged.
-
-### Full 123-question ranking
+Sorted by **total questions passed**, with ties broken by **decode speed**. Each row is one model, engine, LoRA, and DFlash combination. Configurations tested in separate batches have their results merged.
 
 **First place: Muse Glimmer 1.5 on llama.cpp without LoRA or DFlash, 121/123.** Second-place Mistral 5 Nano passed one fewer question but was about 1.7× as fast.
 
-| Rank | Model · quantization | Engine | LoRA | DFlash | Passed | tok/s | Peak server RSS | Peak system wired |
+| Rank | Model · quantization | Engine | LoRA | DFlash | Passed / attempted | tok/s | Memory | Ref: v1 56 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | — | **121/123** (98.4%) | 46.1 | 39.18 GiB (7.7%) | 41.88 GiB (8.2%) |
-| 🥈 | **Mistral 5 Nano · MXFP4** | llama.cpp | — | — | **120/123** (97.6%) | 78.6 | 67.82 GiB (13.2%) | 128.64 GiB (25.1%) |
-| 🥉 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | ✅ | **119/123** (96.7%) | 79.9 | 40.9 GiB (8.0%) | 43 GiB (8.4%) |
+| 🥇 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | — | **121**/123 (98.4%) | 46.1 | RSS 39.18 GiB (7.7%) | 56/56 |
+| 🥈 | **Mistral 5 Nano · MXFP4** | llama.cpp | — | — | **120**/123 (97.6%) | 78.6 | RSS 67.82 GiB (13.2%) | 56/56 |
+| 🥉 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | ✅ | **119**/123 (96.7%) | 79.9 | RSS 40.9 GiB (8.0%) | 56/56 |
+| 4 | **DeepSeek V4.1 Flash · UD-Q2_K_XL** | llama.cpp | — | — | **104**/108 (96.3%) | 44.4 | RSS 271.3 GiB (53.0%) | 54/56 |
+| 5 | **Mistral 5 Flash · MXFP4** | llama.cpp | — | — | **55**/56 (98.2%) | 31.3 | wired 242 GiB (47.3%) | 55/56 |
+| 6 | **Qwen4-35B-A3B · Q4_K_M** | llama.cpp | ✅ | — | **52**/56 (92.9%) | 95.4 | RSS 32.4 GiB (6.3%) | 52/56 |
+| 7 | **Qwen3.8-Flash-Next · Q8_0** | llama.cpp | — | — | **52**/56 (92.9%) | 58.7 | RSS 132.7 GiB (25.9%) | 52/56 |
+| 8 | **Qwen4-35B-A3B · Q4_K_M** | llama.cpp | — | — | **50**/56 (89.3%) | 96.4 | RSS 21.4 GiB (4.2%) | 50/56 |
+| 9 | **Qwen4-35B-A3B · Q4_K_M** | Splash 1.8.1 | ✅ | ✅ | **46**/56 (82.1%) | 365.9 | — | 46/56 |
+| 10 | **GLM-5.3-Flash · Q4_K** | llama.cpp | — | — | **46**/56 (82.1%) | 39.0 | RSS 175.7 GiB (34.3%) | 46/56 |
 
-Passes by area and missed questions:
+Fourth-place DeepSeek attempted 108 questions; fifth place and below attempted only 56. Their pass counts and ranks could rise once they attempt the rest.
+
+### Scores by area for configurations with all 123 questions
 
 | Rank | Configuration | Coding | Reasoning | Summary | Classification | Missed |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -30,28 +37,11 @@ Passes by area and missed questions:
 | 🥈 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13/15 | L1-17, L5-23, L5-32 |
 | 🥉 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | L5-24, L5-26, L5-28, L5-29 |
 
-### Common 56-question ranking: all 10 configurations
-
-The other seven configurations have not attempted the v3 additions, so they cannot be placed in the 123-question ranking. This table compares every configuration on the 56 v1 questions they all attempted. It leaves out the 15 hard v3 additions, so the table above takes precedence.
-
-| Rank | Model · quantization | Engine | LoRA | DFlash | Passed | tok/s | Memory | All attempted |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | ✅ | **56/56** (100.0%) | 80.7 | RSS 40.9 GiB (8.0%) | 119/123 |
-| 🥈 | **Mistral 5 Nano · MXFP4** | llama.cpp | — | — | **56/56** (100.0%) | 78.8 | RSS 67.82 GiB (13.2%) | 120/123 |
-| 🥉 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | — | **56/56** (100.0%) | 46.1 | RSS 39.18 GiB (7.7%) | 121/123 |
-| 4 | **Mistral 5 Flash · MXFP4** | llama.cpp | — | — | **55/56** (98.2%) | 31.3 | wired 242 GiB (47.3%) | 55/56 |
-| 5 | **DeepSeek V4.1 Flash · UD-Q2_K_XL** | llama.cpp | — | — | **54/56** (96.4%) | 44.4 | RSS 271.3 GiB (53.0%) | 104/108 |
-| 6 | **Qwen4-35B-A3B · Q4_K_M** | llama.cpp | ✅ | — | **52/56** (92.9%) | 95.4 | RSS 32.4 GiB (6.3%) | 52/56 |
-| 7 | **Qwen3.8-Flash-Next · Q8_0** | llama.cpp | — | — | **52/56** (92.9%) | 58.7 | RSS 132.7 GiB (25.9%) | 52/56 |
-| 8 | **Qwen4-35B-A3B · Q4_K_M** | llama.cpp | — | — | **50/56** (89.3%) | 96.4 | RSS 21.4 GiB (4.2%) | 50/56 |
-| 9 | **Qwen4-35B-A3B · Q4_K_M** | Splash 1.8.1 | ✅ | ✅ | **46/56** (82.1%) | 365.9 | — | 46/56 |
-| 10 | **GLM-5.3-Flash · Q4_K** | llama.cpp | — | — | **46/56** (82.1%) | 39.0 | RSS 175.7 GiB (34.3%) | 46/56 |
-
-**Reading the tables**
+**Reading the table**
 
 - Merged runs: Glimmer + DFlash combines the 108-question run (B-01) with the 15 additions (N-01). Mistral 5 Nano combines B-03 with N-02. Glimmer without DFlash attempted all 123 in one run.
 - The output cap was 600,000 tokens for B-01 and 393,216 for N-01. No B-01 response reached 393,216 tokens.
-- tok/s is the median per-question decode speed over the questions in that table. Memory percentages are relative to 512 GiB; merged rows show the largest recorded value. Glimmer + DFlash memory was measured only during the 108-question run. Measurement methods vary and are listed under [Throughput and memory](#throughput-and-memory).
+- tok/s is the median per-question decode speed over all attempted questions. Memory percentages are relative to 512 GiB; merged rows show the largest recorded value. Glimmer + DFlash memory was measured only during the 108-question run. Measurement methods vary and are listed under [Throughput and memory](#throughput-and-memory).
 - Where a configuration was measured twice, the later run is used. The earlier v1 runs scored 55/56 for Glimmer + DFlash and 54/56 for DeepSeek.
 - Each question was attempted once, so a gap of one or two questions may be chance. The results do not establish that DFlash caused the score difference.
 
