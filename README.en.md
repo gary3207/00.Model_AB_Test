@@ -4,6 +4,14 @@
 
 A **Korean-language benchmark that compares the coding and reasoning abilities of local open-weight models separately**. Each model gets one attempt at each of the same questions in a fresh conversation. v1 consists of coding tasks that ask models to write functions using the Python 3.9 standard library, and reasoning tasks that ask them to read and answer questions about code, SQL, state, and constraints.
 
+## Benchmark results
+
+[**Read the A/B benchmark report**](RESULTS.en.md) · [한국어 보고서](RESULTS.md)
+
+The report covers v1, v2.1, and v3 scores, descriptions and outcomes for 123 questions, failure diagnostics, generation throughput, and memory. The public prompt and collector release described below remains v1.
+
+## Public v1 question set
+
 | Difficulty | Coding | Reasoning | Total |
 |---|---:|---:|---:|
 | Easy | 6 | 4 | 10 |
