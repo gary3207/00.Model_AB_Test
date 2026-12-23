@@ -4,22 +4,61 @@
 
 **As of 2026-12-23 KST · Mac Studio M5 Ultra · 512 GiB unified memory**
 
-Each Korean-language question was attempted once in a fresh, tool-free conversation. Each row is an **observation for a model, quantization, and runtime combination**, not a general model ranking.
+Each Korean-language question was attempted once in a fresh, tool-free conversation.
 
-[Scores](#scores-by-run) · [Throughput and memory](#throughput-and-memory) · [Question-level results](#question-level-results) · [Failure analysis](#failure-analysis) · [Runtime speed probes](#runtime-speed-probes)
+[Leaderboard](#leaderboard) · [Scores by run](#scores-by-run) · [Throughput and memory](#throughput-and-memory) · [Question-level results](#question-level-results) · [Failure analysis](#failure-analysis) · [Runtime speed probes](#runtime-speed-probes)
 
-## At a glance
+## Leaderboard
 
-| Scope | Observed result |
-| --- | --- |
-| v3 · 123 | Glimmer without DFlash: **121/123**, **46.11 tok/s** median across all 123 questions. |
-| v3 · L5-24–38 | Glimmer without DFlash: **14/15 · 45.78 tok/s**; with DFlash: **11/15 · 72.91 tok/s**; Mistral 5 Nano: **14/15 · 74.67 tok/s**. |
-| v2.1 · 108 | Glimmer **108/108**, DeepSeek Flash **104/108**, Mistral Nano **106/108**. See run conditions below. |
-| v1 · 56 | Eight runs scored **46–55/56**. Glimmer and Mistral Flash each scored **55/56**. |
+Sorted by **questions passed, then decode speed**. Each row is one model, engine, LoRA, and DFlash combination. Configurations tested in separate batches have their results merged.
 
-The Glimmer DFlash comparison uses the **same 15 new questions**, with one observation per configuration. It does not isolate DFlash as the cause of the score difference. Nano’s 108-question and 15-question results came from separate runs and are not reported as a full v3 run.
+### Full 123-question ranking
+
+**First place: Muse Glimmer 1.5 on llama.cpp without LoRA or DFlash, 121/123.** Second-place Mistral 5 Nano passed one fewer question but was about 1.7× as fast.
+
+| Rank | Model · quantization | Engine | LoRA | DFlash | Passed | tok/s | Peak server RSS | Peak system wired |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | — | **121/123** (98.4%) | 46.1 | 39.18 GiB (7.7%) | 41.88 GiB (8.2%) |
+| 🥈 | **Mistral 5 Nano · MXFP4** | llama.cpp | — | — | **120/123** (97.6%) | 78.6 | 67.82 GiB (13.2%) | 128.64 GiB (25.1%) |
+| 🥉 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | ✅ | **119/123** (96.7%) | 79.9 | 40.9 GiB (8.0%) | 43 GiB (8.4%) |
+
+Passes by area and missed questions:
+
+| Rank | Configuration | Coding | Reasoning | Summary | Classification | Missed |
+| --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | 53/53 | 39/40 | 15/15 | 14/15 | L1-17, L5-32 |
+| 🥈 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13/15 | L1-17, L5-23, L5-32 |
+| 🥉 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | L5-24, L5-26, L5-28, L5-29 |
+
+### Common 56-question ranking: all 10 configurations
+
+The other seven configurations have not attempted the v3 additions, so they cannot be placed in the 123-question ranking. This table compares every configuration on the 56 v1 questions they all attempted. It leaves out the 15 hard v3 additions, so the table above takes precedence.
+
+| Rank | Model · quantization | Engine | LoRA | DFlash | Passed | tok/s | Memory | All attempted |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | ✅ | **56/56** (100.0%) | 80.7 | RSS 40.9 GiB (8.0%) | 119/123 |
+| 🥈 | **Mistral 5 Nano · MXFP4** | llama.cpp | — | — | **56/56** (100.0%) | 78.8 | RSS 67.82 GiB (13.2%) | 120/123 |
+| 🥉 | **Muse Glimmer 1.5 · UD-Q4_K_XL** | llama.cpp | — | — | **56/56** (100.0%) | 46.1 | RSS 39.18 GiB (7.7%) | 121/123 |
+| 4 | **Mistral 5 Flash · MXFP4** | llama.cpp | — | — | **55/56** (98.2%) | 31.3 | wired 242 GiB (47.3%) | 55/56 |
+| 5 | **DeepSeek V4.1 Flash · UD-Q2_K_XL** | llama.cpp | — | — | **54/56** (96.4%) | 44.4 | RSS 271.3 GiB (53.0%) | 104/108 |
+| 6 | **Qwen4-35B-A3B · Q4_K_M** | llama.cpp | ✅ | — | **52/56** (92.9%) | 95.4 | RSS 32.4 GiB (6.3%) | 52/56 |
+| 7 | **Qwen3.8-Flash-Next · Q8_0** | llama.cpp | — | — | **52/56** (92.9%) | 58.7 | RSS 132.7 GiB (25.9%) | 52/56 |
+| 8 | **Qwen4-35B-A3B · Q4_K_M** | llama.cpp | — | — | **50/56** (89.3%) | 96.4 | RSS 21.4 GiB (4.2%) | 50/56 |
+| 9 | **Qwen4-35B-A3B · Q4_K_M** | Splash 1.8.1 | ✅ | ✅ | **46/56** (82.1%) | 365.9 | — | 46/56 |
+| 10 | **GLM-5.3-Flash · Q4_K** | llama.cpp | — | — | **46/56** (82.1%) | 39.0 | RSS 175.7 GiB (34.3%) | 46/56 |
+
+**Reading the tables**
+
+- Merged runs: Glimmer + DFlash combines the 108-question run (B-01) with the 15 additions (N-01). Mistral 5 Nano combines B-03 with N-02. Glimmer without DFlash attempted all 123 in one run.
+- The output cap was 600,000 tokens for B-01 and 393,216 for N-01. No B-01 response reached 393,216 tokens.
+- tok/s is the median per-question decode speed over the questions in that table. Memory percentages are relative to 512 GiB; merged rows show the largest recorded value. Glimmer + DFlash memory was measured only during the 108-question run. Measurement methods vary and are listed under [Throughput and memory](#throughput-and-memory).
+- Where a configuration was measured twice, the later run is used. The earlier v1 runs scored 55/56 for Glimmer + DFlash and 54/56 for DeepSeek.
+- Each question was attempted once, so a gap of one or two questions may be chance. The results do not establish that DFlash caused the score difference.
 
 ## Scores by run
+
+<details>
+<summary>Raw scores for all 14 runs, the 15-question comparison, and passes by difficulty</summary>
 
 Passes / questions in scope. `—` means not applicable or not run. Dates are in 2026 KST.
 
@@ -67,6 +106,8 @@ Passes / questions in scope. `—` means not applicable or not run. Dates are in
 | N-01 | — | — | — | — | 11/15 |
 | N-02 | — | — | — | — | 14/15 |
 
+</details>
+
 v2 is the intermediate 88-question edition. There was no standalone full v2 run. The [public v1 question set](문항목록_v1.md) contains the 56 original prompts and examples. The v2.1 and v3 descriptions below summarize what each question tests, without releasing their full prompts or judging material.
 
 ## Throughput and memory
@@ -77,8 +118,8 @@ Generation TPS is the median **decode tokens per second** recorded by the server
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | V1-01 | llama.cpp b1-1715275 | 65,536 | 60,000 | Server default | 39.01 (56/56) | 299.2 | 175.7 GiB (34.3%) | — | Point-in-time |
 | V1-02 | llama.cpp b1-c1ba741 | 65,536 | 60,000 | Server default | 96.42 (56/56) | 56.3 | 21.4 GiB (4.2%) | — | Point-in-time |
-| V1-03 | llama.cpp b13146 | 262,144 | 261,414–261,909 | xhigh | 58.75 (56/56) | 509.1 | 139 GB | — | Point-in-time |
-| V1-04 | llama.cpp b13146 | 524,288 | 393,216 | xhigh | 95.35 (56/56) | 135.6 | 34 GB | — | Point-in-time |
+| V1-03 | llama.cpp b13146 | 262,144 | 261,414–261,909 | xhigh | 58.75 (56/56) | 509.1 | 132.7 GiB (25.9%) | — | Point-in-time |
+| V1-04 | llama.cpp b13146 | 524,288 | 393,216 | xhigh | 95.35 (56/56) | 135.6 | 32.4 GiB (6.3%) | — | Point-in-time |
 | V1-05 | llama.cpp b13494 + DFlash-2 | 1,000,192 | 393,216 | xhigh | 80.75 (56/56) | 62.9 | — | — | — |
 | V1-06 | Splash 1.8.1 + DFlash2 | 1,000,000 | 393,216 | xhigh | 365.92 (56/56) | 22.2 | — | — | — |
 | V1-07 | llama.cpp b13494 | 1,000,192 | 393,216 | max | 31.28 (56/56) | 239.8 | — | 242 GiB (47.3%) | Point-in-time |
@@ -90,7 +131,7 @@ Generation TPS is the median **decode tokens per second** recorded by the server
 | N-01 | llama.cpp b13494 + DFlash-2 | 1,000,192 | 393,216 | xhigh | 72.91 (15/15) | 201.1 | — | — | — |
 | N-02 | llama.cpp b13494 | 1,000,192 | 393,216 | max | 74.67 (15/15) | 280.5 | 67.78 GiB (13.2%) | 94.66 GiB (18.5%) | 30 s sampled peak |
 
-Percentages are the reported GiB divided by 512 GiB of physical memory. RSS is resident memory of the server process; wired is system-wide pinned memory. Do not add them or treat them as GPU-only memory. The two older Qwen-family point measurements retain the source’s `GB` notation and are not converted to GiB. `—` means unmeasured or unavailable.
+Percentages are the reported GiB divided by 512 GiB of physical memory. RSS is resident memory of the server process; wired is system-wide pinned memory. Do not add them or treat them as GPU-only memory. V1-03 and V1-04 are converted to GiB from KiB values recorded just after server start. `—` means unmeasured or unavailable.
 
 Runs used temperature 0 and seed 42. `xhigh` and `max` are requested settings, not equivalent reasoning budgets. The two earlier v2.1 runs used a 600,000-token cap; later primary runs used 393,216. A configured server context is not a validated input length. A separate 20-item Splash run and the same subset of the full run also differed (17/20 vs. 14/20; caps differed too).
 
