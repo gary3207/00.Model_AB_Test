@@ -69,7 +69,7 @@ Reasoning, summary, and classification answers must match the expected JSON in b
 
 - **Hardware:** Mac Studio M5 Ultra with 512 GiB of unified memory
 - **Attempts:** one per question, in a fresh conversation without tools; local models run at temperature 0 and seed 42
-- **Cloud models:** Claude Haiku 5.5 was called through an Anthropic subscription and GPT-6 Luna through an OpenAI subscription, with no temperature or seed set. The one-line default system prompt that subscription calls require was included. Each company received only the question text.
+- **Cloud models:** Claude Haiku 5.5 was called through an Anthropic subscription and GPT-6 Luna through an OpenAI subscription, with no temperature or seed set. The one-line default system prompt that subscription calls require was included. The benchmark requests contained no answers or grading tests.
 - **Merging:** configurations tested in several batches are combined without counting any question twice
 - **Caveat:** with a single attempt, a gap of one or two questions may be chance. Output caps and context lengths also differ between configurations
 
