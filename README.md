@@ -13,7 +13,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | xhigh | **121** / 123 | 46.1 | 39.2 GiB (7.7%) | 완료 |
 | 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | max | **120** / 123 | 78.6 | 67.8 GiB (13.2%) | 완료 |
 | 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | xhigh | **119** / 123 | 79.9 | 40.9 GiB (8.0%) | 완료 |
-| 4 | **DeepSeek V4.1 Flash**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **104** / 108 | 44.4 | 271.3 GiB (53.0%) | 측정 중 |
+| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **104** / 108 | 44.4 | 271.3 GiB (53.0%) | 측정 중 |
 | 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | xhigh | **102** / 123 | 95.1 | 51.3 GiB (10.0%) | 완료 |
 | 6 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | xhigh | **91** / 123 | 361.8 | 15.8 GiB (3.1%) | 완료 |
 | 7 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | max | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † | 측정 중 |
@@ -23,7 +23,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 통과 문항이 많은 순서이고, 같으면 생성 속도가 빠른 쪽이 위입니다. 메모리는 서버 프로세스가 차지한 RSS와 전체 512 GiB 대비 비율입니다. 추론 강도는 모델에 보낸 설정값이며, 모델마다 이름이 달라 `xhigh`와 `max`를 그대로 비교할 수는 없습니다. †는 RSS 기록이 없어 시스템 전체의 wired 메모리를 적은 값입니다.
 
-> **측정 중:** DeepSeek V4.1 Flash (108/123), Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). 남은 문항을 풀고 있어 통과 수와 순위가 올라갈 수 있습니다.
+> **측정 중:** DeepSeek V4.1 Flash 12.14 (108/123), Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). 남은 문항을 풀고 있어 통과 수와 순위가 올라갈 수 있습니다.
 
 Qwen4 35B A3B (56/123), GLM-5.3 Flash (56/123): 일부 문항만 풀었고 추가 측정 계획이 없습니다.
 
