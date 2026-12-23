@@ -1,44 +1,75 @@
-> 🇰🇷 한국어: [README.md](README.md)
+[한국어](README.md) · English
 
-# Model_AB_Test
+# Korean coding and reasoning benchmark for local AI models
 
-A **Korean-language benchmark that compares the coding and reasoning abilities of local open-weight models separately**. Each model gets one attempt at each of the same questions in a fresh conversation. v1 consists of coding tasks that ask models to write functions using the Python 3.9 standard library, and reasoning tasks that ask them to read and answer questions about code, SQL, state, and constraints.
+How many of 123 Korean-language questions can open-weight models solve on a single Mac Studio? Each combination of model, engine, LoRA, and DFlash is measured separately.
 
-## Benchmark results
+## Results
 
-[**Read the A/B benchmark report**](RESULTS.en.md) · [한국어 보고서](RESULTS.md)
+**First place: Muse Glimmer 1.5 on llama.cpp, passing 121 of 123 questions.** Mistral 5 Nano is second, with 1 fewer passed and 1.7× the decode speed.
 
-The report covers v1, v2.1, and v3 scores, descriptions and outcomes for 123 questions, failure diagnostics, generation throughput, and memory. The public prompt and collector release described below remains v1.
+| Rank | Model | Engine | LoRA | DFlash | Passed / attempted | tok/s | Memory | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | **121** / 123 | 46.1 | 39.2 GiB (7.7%) | Complete |
+| 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | **120** / 123 | 78.6 | 67.8 GiB (13.2%) | Complete |
+| 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | **119** / 123 | 79.9 | 40.9 GiB (8.0%) | Complete |
+| 4 | **DeepSeek V4.1 Flash**<br>UD-Q2_K_XL | llama.cpp | — | — | **104** / 108 | 44.4 | 271.3 GiB (53.0%) | In progress |
+| 5 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 361.8 | 15.8 GiB (3.1%) | Complete |
+| 6 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † | In progress |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | **52** / 56 | 95.4 | 32.4 GiB (6.3%) | In progress |
+| 8 | **Qwen3.8 Flash Next**<br>Q8_0 | llama.cpp | — | — | **52** / 56 | 58.7 | 132.7 GiB (25.9%) | In progress |
+| 9 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | — | — | **50** / 56 | 96.4 | 21.4 GiB (4.2%) | Partial |
+| 10 | **GLM-5.3 Flash**<br>Q4_K | llama.cpp | — | — | **46** / 56 | 39.0 | 175.7 GiB (34.3%) | Partial |
 
-## Public v1 question set
+Sorted by questions passed; ties go to the faster decode speed. Memory is the server process RSS and its share of 512 GiB. † No RSS record; the figure is system-wide wired memory.
 
-| Difficulty | Coding | Reasoning | Total |
-|---|---:|---:|---:|
-| Easy | 6 | 4 | 10 |
-| Lower intermediate | 7 | 5 | 12 |
-| Intermediate | 8 | 6 | 14 |
-| Upper intermediate | 6 | 5 | 11 |
-| Hard | 5 | 4 | 9 |
-| Total | 32 | 24 | 56 |
+> **In progress:** DeepSeek V4.1 Flash (108/123), Mistral 5 Flash (56/123), Qwen4 35B A3B + LoRA (56/123), Qwen3.8 Flash Next (56/123). These are still working through the remaining questions, so their pass counts and ranks may rise.
 
-- [All questions and examples](문항목록_v1.md)
-- [JSONL input for the models](모델용_문제_v1.jsonl) — Submit only the `prompt` from each line.
-- [`source/collect.py`](source/collect.py) — Collects answers from a running local llama.cpp server. It does not download model files or start the server.
+Qwen4 35B A3B (56/123), GLM-5.3 Flash (56/123): only part of the set was attempted, and no further runs are planned.
 
-## Example run
+### Scores by area
 
-Run the commands below on a Mac with a local llama.cpp server already running. Python 3.9 or later is required. For `--expect`, specify a unique substring of the actual model file path. Adjust the filename and port for your environment.
+Only configurations that attempted all 123 questions.
 
-```bash
-mkdir -p source/runs
-python3 -B source/collect.py source/runs/model-a-smoke.jsonl \
-  --port 8080 --expect GLM-5.3-Flash --only L1-01 L1-10
-```
+| Rank | Configuration | Coding | Reasoning | Summary | Classification | Overall |
+| --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** |
+| 🥈 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** |
+| 🥉 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** |
+| 5 | Qwen4 35B A3B + LoRA + DFlash | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** |
 
-To collect answers for all questions, omit `--only`. Run the two models one at a time and save their results to separate files. Use the same inputs and run conditions. To apply the same output limit, specify the same `--cap` and check the actual `max_tokens` value recorded for each run. `--effort-label` is for logging only and does not change reasoning effort.
+### Details
 
-## Scoring and what is public
+- [Results by question](RESULTS.en.md#results-by-question): What each of the 123 questions tests and who passed it
+- [Why answers failed](RESULTS.en.md#why-answers-failed): The cause found for every failed question
+- [Speed and memory](RESULTS.en.md#speed-and-memory): Engine builds, context, output caps, and measured memory
+- [Scores by difficulty](RESULTS.en.md#scores-by-difficulty): Passes from the easiest to the hardest level
 
-A coding question passes only if it passes all public examples and private tests. A reasoning question passes only if its values and types match those in the expected JSON answer. Accuracy is compared **by difficulty level and response type**, with separate counts for incorrect answers, formatting errors, context and output limits, timeouts, and server errors. The collector records generation request times and token counts separately from accuracy.
+## What the benchmark covers
 
-**This public repository alone does not support full automated scoring.** To limit what data models are exposed to, it omits the answers, reference solutions, hidden tests, the full scorer, and actual model responses. Public questions may find their way into model training data, so account for possible exposure in later evaluations. The v1 difficulty levels reflect the criteria used to write the questions. The benchmark does not assess the ability to explore real repositories or call tools.
+| Difficulty | Coding | Reasoning | Summary | Classification | Total |
+| --- | --- | --- | --- | --- | --- |
+| L1 · Easy | 7 | 5 | 3 | 3 | 18 |
+| L2 · Lower intermediate | 8 | 6 | 3 | 3 | 20 |
+| L3 · Intermediate | 10 | 8 | 3 | 3 | 24 |
+| L4 · Upper intermediate | 9 | 8 | 3 | 3 | 23 |
+| L5 · Hard | 19 | 13 | 3 | 3 | 38 |
+| **Total** | **53** | **40** | **15** | **15** | **123** |
+
+- **Coding:** write a function or fix a bug using only the Python standard library. Every public example and hidden test must pass.
+- **Reasoning:** work out answers about code, SQL, concurrency, games, and optimization.
+- **Summary:** extract only the confirmed facts from conversations or records into fixed fields.
+- **Classification:** apply prioritized rules in order.
+
+Reasoning, summary, and classification answers must match the expected JSON in both value and structure. Correct content with extra explanation or the wrong format still fails.
+
+## Method
+
+- **Hardware:** Mac Studio M5 Ultra with 512 GiB of unified memory
+- **Attempts:** one per question, in a fresh conversation without tools, at temperature 0 and seed 42
+- **Merging:** configurations tested in several batches are combined without counting any question twice
+- **Caveat:** with a single attempt, a gap of one or two questions may be chance. Output caps and context lengths also differ between configurations
+
+The question text, answers, grading tests, and model responses are not published. Questions that leak into training data would make later comparisons unreliable.
+
+Last updated: 2026-12-23
