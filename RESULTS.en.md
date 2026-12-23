@@ -10,17 +10,17 @@ Every table follows the leaderboard order. Scores are `passed/attempted`; a smal
 
 ## Scores by area
 
-| Rank | Configuration | Engine | Coding | Reasoning | Summary | Classification | Overall | tok/s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 46.1 |
-| 🥈 | Mistral 5 Nano | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 78.6 |
-| 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 79.9 |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 44.4 |
-| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 95.1 |
-| 6 | GPT-6 Luna | OpenAI Cloud | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 37.9 ‡ |
-| 7 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 361.8 |
-| 8 | Mistral 5 Flash | llama.cpp | 32/32 | 23/24 | — | — | **55/56** | 31.3 |
-| 9 | Qwen3.8 Flash Next | llama.cpp | 28/32 | 24/24 | — | — | **52/56** | 58.7 |
+| Rank | Configuration | Effort | Engine | Coding | Reasoning | Summary | Classification | Overall | tok/s | Total time |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 46.1 | 5 h 29 min |
+| 🥈 | Mistral 5 Nano | max | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 78.6 | 8 h 58 min |
+| 🥉 | Muse Glimmer 1.5 + DFlash | xhigh | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 79.9 | 5 h 1 min |
+| 4 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 44.4 | 7 h 58 min |
+| 5 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 95.1 | 8 h 54 min |
+| 6 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 37.9 ‡ | 25 min |
+| 7 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 361.8 | 1 h 16 min |
+| 8 | Mistral 5 Flash | max | llama.cpp | 32/32 | 23/24 | — | — | **55/56** | 31.3 | 4 h 0 min |
+| 9 | Qwen3.8 Flash Next | xhigh | llama.cpp | 28/32 | 24/24 | — | — | **52/56** | 58.7 | 8 h 29 min |
 
 ## Scores by difficulty
 
