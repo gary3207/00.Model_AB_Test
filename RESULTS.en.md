@@ -16,7 +16,7 @@ Every table follows the leaderboard order. Scores are `passed/attempted`; a smal
 | 🥈 | Mistral 5 Nano | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** |
 | 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** |
 | 4 | DeepSeek V4.1 Flash | llama.cpp | 42/43 | 34/35 | 15/15 | 13/15 | **104/108** |
-| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 46/53 | 33/40 | 13/15 | 9/15 | **101/123** |
+| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** |
 | 7 | Mistral 5 Flash | llama.cpp | 32/32 | 23/24 | — | — | **55/56** |
 | 8 | Qwen3.8 Flash Next | llama.cpp | 28/32 | 24/24 | — | — | **52/56** |
@@ -33,7 +33,7 @@ L1 is the easiest level and L5 the hardest.
 | 🥈 | Mistral 5 Nano | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 36/38 |
 | 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
 | 4 | DeepSeek V4.1 Flash | llama.cpp | 18/18 | 20/20 | 24/24 | 21/23 | 21/23 |
-| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 16/18 | 18/20 | 23/24 | 20/23 | 24/38 |
+| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 16/18 | 18/20 | 23/24 | 21/23 | 24/38 |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
 | 7 | Mistral 5 Flash | llama.cpp | 10/10 | 12/12 | 14/14 | 10/11 | 9/9 |
 | 8 | Qwen3.8 Flash Next | llama.cpp | 10/10 | 9/12 | 14/14 | 11/11 | 8/9 |
@@ -193,7 +193,7 @@ L1 is the easiest level and L5 the hardest.
 | L4-19 | Classification | Classify exhibit evidence by the latest signed round and conflicting votes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 | L4-20 | Summary | Summarize signboard status from direct witnesses without double-counting hearsay. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 | L4-21 | Summary | Select comparable before/after waits and distinguish observed changes from causation. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
-| L4-22 | Classification | Classify incident updates and duplicates while tracking location aliases and case closure. | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | — | — | — | — |
+| L4-22 | Classification | Classify incident updates and duplicates while tracking location aliases and case closure. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 | L4-23 | Classification | Evaluate print and web permissions separately using author consent and face-masking exceptions. | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | — | — | — | — |
 
 </details>
@@ -254,7 +254,7 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | Mistral 5 Nano | llama.cpp | 2 | 1 | — | — | — | — | **3** |
 | Muse Glimmer 1.5 + DFlash | llama.cpp | 2 | 1 | — | — | 1 | — | **4** |
 | DeepSeek V4.1 Flash | llama.cpp | 1 | 1 | 1 | — | — | 1 | **4** |
-| Qwen4 35B A3B + LoRA | llama.cpp | 17 | 3 | 2 | — | — | — | **22** |
+| Qwen4 35B A3B + LoRA | llama.cpp | 16 | 3 | 2 | — | — | — | **21** |
 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 25 | 2 | 4 | 1 | — | — | **32** |
 | Mistral 5 Flash | llama.cpp | — | — | 1 | — | — | — | **1** |
 | Qwen3.8 Flash Next | llama.cpp | 1 | 3 | — | — | — | — | **4** |
@@ -307,7 +307,7 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 </details>
 
 <details>
-<summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 22 failed</summary>
+<summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 21 failed</summary>
 
 | Question | Area | Type | Cause |
 | --- | --- | --- | --- |
@@ -317,7 +317,6 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | L2-20 | Classification | Wrong answer | Used item names as labels and applied the unopened-food rule to an item with an opened piece. |
 | L3-21 | Summary | Wrong answer | All content was right, but the recovery action was returned as an array instead of a single string. |
 | L4-09 | Reasoning | Wrong answer | The selected suite, row count, emitted events, and mutant detections all differed. |
-| L4-22 | Classification | Wrong answer | All nine rules and case numbers were right, but report numbers were written in place of labels. |
 | L4-23 | Classification | Wrong answer | All judgments were right, but the answer was an object keyed by photo instead of an array. |
 | L5-01 | Coding | Output cap reached | Did not finish within the 393,216-token output cap. |
 | L5-03 | Coding | Wrong answer | The reverse traversal used to compute the upper optimal recovery bound followed the wrong edge direction. (5 of 6 tests passed) |
@@ -429,4 +428,4 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 
 </details>
 
-In classification questions, an answer that used only the bare item names (such as 가, ①, or a) in order as labels passes when the rules and all other values are right, because “label” could be read either way. The same rule applies to every configuration.
+In classification questions, an answer that used only the bare item names (such as 가, ①, a, or 1) in order as labels passes when the rules and all other values are right, because “label” could be read either way. The same rule applies to every configuration.

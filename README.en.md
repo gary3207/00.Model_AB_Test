@@ -14,7 +14,7 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 | 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | **120** / 123 | 78.6 | 67.8 GiB (13.2%) | Complete |
 | 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | **119** / 123 | 79.9 | 40.9 GiB (8.0%) | Complete |
 | 4 | **DeepSeek V4.1 Flash**<br>UD-Q2_K_XL | llama.cpp | — | — | **104** / 108 | 44.4 | 271.3 GiB (53.0%) | In progress |
-| 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | **101** / 123 | 95.1 | 51.3 GiB (10.0%) | Complete |
+| 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | **102** / 123 | 95.1 | 51.3 GiB (10.0%) | Complete |
 | 6 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 361.8 | 15.8 GiB (3.1%) | Complete |
 | 7 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † | In progress |
 | 8 | **Qwen3.8 Flash Next**<br>Q8_0 | llama.cpp | — | — | **52** / 56 | 58.7 | 132.7 GiB (25.9%) | In progress |
@@ -36,7 +36,7 @@ Only configurations that attempted all 123 questions.
 | 🥇 | Muse Glimmer 1.5 | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** |
 | 🥈 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** |
 | 🥉 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** |
-| 5 | Qwen4 35B A3B + LoRA | 46/53 | 33/40 | 13/15 | 9/15 | **101/123** |
+| 5 | Qwen4 35B A3B + LoRA | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** |
 
 ### Details
