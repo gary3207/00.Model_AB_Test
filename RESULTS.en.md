@@ -40,20 +40,20 @@ L1 is the easiest level and L5 the hardest.
 
 ## Speed and memory
 
-| Rank | Configuration | tok/s | Total solving time | Server RSS | System wired | Memory reading |
+| Rank | Configuration | tok/s | Total time | Server RSS | System wired | Memory reading |
 | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | 46.1 | 5.5 h (123 questions) | 39.2 GiB (7.7%) | 41.9 GiB (8.2%) | Peak during run |
-| 🥈 | Mistral 5 Nano | 78.6 | 9.0 h (123 questions) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | Peak during run |
-| 🥉 | Muse Glimmer 1.5 + DFlash | 79.9 | 5.0 h (123 questions) | 40.9 GiB (8.0%) | 43.0 GiB (8.4%) | Peak during run |
-| 4 | DeepSeek V4.1 Flash 12.14 | 44.4 | 8.0 h (123 questions) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | Peak during run |
-| 5 | Qwen4 35B A3B + LoRA | 95.1 | 8.9 h (123 questions) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | Peak during run |
-| 6 | GPT-6 Luna | 37.9 ‡ | 0.4 h (123 questions) | — | — | — |
-| 7 | Qwen4 35B A3B + LoRA + DFlash | 361.8 | 1.3 h (123 questions) | 15.8 GiB (3.1%) | 46.1 GiB (9.0%) | Peak during run |
-| 8 | Mistral 5 Flash | 31.3 | 4.0 h (56 questions) | — | 242.0 GiB (47.3%) | Single reading |
-| 9 | Qwen3.8 Flash Next | 58.7 | 8.5 h (56 questions) | 132.7 GiB (25.9%) | — | Single reading |
+| 🥇 | Muse Glimmer 1.5 | 46.1 | 5 h 29 min (123 questions) | 39.2 GiB (7.7%) | 41.9 GiB (8.2%) | Peak during run |
+| 🥈 | Mistral 5 Nano | 78.6 | 8 h 58 min (123 questions) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | Peak during run |
+| 🥉 | Muse Glimmer 1.5 + DFlash | 79.9 | 5 h 1 min (123 questions) | 40.9 GiB (8.0%) | 43.0 GiB (8.4%) | Peak during run |
+| 4 | DeepSeek V4.1 Flash 12.14 | 44.4 | 7 h 58 min (123 questions) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | Peak during run |
+| 5 | Qwen4 35B A3B + LoRA | 95.1 | 8 h 54 min (123 questions) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | Peak during run |
+| 6 | GPT-6 Luna | 37.9 ‡ | 25 min (123 questions) | — | — | — |
+| 7 | Qwen4 35B A3B + LoRA + DFlash | 361.8 | 1 h 16 min (123 questions) | 15.8 GiB (3.1%) | 46.1 GiB (9.0%) | Peak during run |
+| 8 | Mistral 5 Flash | 31.3 | 4 h 0 min (56 questions) | — | 242.0 GiB (47.3%) | Single reading |
+| 9 | Qwen3.8 Flash Next | 58.7 | 8 h 29 min (56 questions) | 132.7 GiB (25.9%) | — | Single reading |
 
 - **tok/s:** median decode speed per question. ‡ is output tokens divided by total response time. Models split text into tokens differently, so equal speeds need not mean equal amounts of text.
-- **Total solving time:** excludes model loading. DeepSeek's L5-23 was stopped manually and is left out of time and speed figures.
+- **Total time:** sum of response times per question; excludes model loading. DeepSeek's L5-23 was stopped manually and is left out of time and speed figures.
 - **Memory:** RSS covers the server process and wired covers the whole system, so they must not be added. Percentages are of 512 GiB.
 - **Coverage:** for configurations run in batches, memory comes only from the batches where it was recorded.
 
