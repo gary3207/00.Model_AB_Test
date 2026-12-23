@@ -10,18 +10,18 @@ Every table follows the leaderboard order. Scores are `passed/attempted`; a smal
 
 ## Scores by area
 
-| Rank | Configuration | Engine | Coding | Reasoning | Summary | Classification | Overall |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** |
-| 🥈 | Mistral 5 Nano | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** |
-| 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** |
-| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** |
-| 6 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** |
-| 7 | Mistral 5 Flash | llama.cpp | 32/32 | 23/24 | — | — | **55/56** |
-| 8 | Qwen3.8 Flash Next | llama.cpp | 28/32 | 24/24 | — | — | **52/56** |
-| 9 | Qwen4 35B A3B | llama.cpp | 30/32 | 20/24 | — | — | **50/56** |
-| 10 | GLM-5.3 Flash | llama.cpp | 23/32 | 23/24 | — | — | **46/56** |
+| Rank | Configuration | Engine | Coding | Reasoning | Summary | Classification | Overall | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 46.1 |
+| 🥈 | Mistral 5 Nano | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 78.6 |
+| 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 79.9 |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 44.4 |
+| 5 | Qwen4 35B A3B + LoRA | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 95.1 |
+| 6 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 361.8 |
+| 7 | Mistral 5 Flash | llama.cpp | 32/32 | 23/24 | — | — | **55/56** | 31.3 |
+| 8 | Qwen3.8 Flash Next | llama.cpp | 28/32 | 24/24 | — | — | **52/56** | 58.7 |
+| 9 | Qwen4 35B A3B | llama.cpp | 30/32 | 20/24 | — | — | **50/56** | 96.4 |
+| 10 | GLM-5.3 Flash | llama.cpp | 23/32 | 23/24 | — | — | **46/56** | 39.0 |
 
 ## Scores by difficulty
 
