@@ -8,25 +8,21 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 
 **First place: Muse Glimmer 1.5 on llama.cpp, passing 121 of 123 questions.** Mistral 5 Nano is second, with 1 fewer passed and 1.7× the decode speed.
 
-| Rank | Model | Engine | LoRA | DFlash | Effort | Passed / attempted | tok/s | Memory | Status |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | xhigh | **121** / 123 | 46.1 | 39.2 GiB (7.7%) | Complete |
-| 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | max | **120** / 123 | 78.6 | 67.8 GiB (13.2%) | Complete |
-| 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | xhigh | **119** / 123 | 79.9 | 40.9 GiB (8.0%) | Complete |
-| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **118** / 123 | 44.4 | 271.3 GiB (53.0%) | Complete |
-| 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | xhigh | **102** / 123 | 95.1 | 51.3 GiB (10.0%) | Complete |
-| 6 | **GPT-6 Luna**<br>Cloud | OpenAI Cloud | — | — | medium | **98** / 123 | 37.9 ‡ | — | Complete |
-| 7 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | xhigh | **91** / 123 | 361.8 | 15.8 GiB (3.1%) | Complete |
-| 8 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | max | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † | In progress |
-| 9 | **Qwen3.8 Flash Next**<br>Q8_0 | llama.cpp | — | — | xhigh | **52** / 56 | 58.7 | 132.7 GiB (25.9%) | In progress |
-| 10 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | — | — | Server default | **50** / 56 | 96.4 | 21.4 GiB (4.2%) | Partial |
-| 11 | **GLM-5.3 Flash**<br>Q4_K | llama.cpp | — | — | Server default | **46** / 56 | 39.0 | 175.7 GiB (34.3%) | Partial |
+| Rank | Model | Engine | LoRA | DFlash | Effort | Passed / attempted | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | xhigh | **121** / 123 | 46.1 | 39.2 GiB (7.7%) |
+| 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | max | **120** / 123 | 78.6 | 67.8 GiB (13.2%) |
+| 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | xhigh | **119** / 123 | 79.9 | 40.9 GiB (8.0%) |
+| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **118** / 123 | 44.4 | 271.3 GiB (53.0%) |
+| 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | xhigh | **102** / 123 | 95.1 | 51.3 GiB (10.0%) |
+| 6 | **GPT-6 Luna**<br>Cloud | OpenAI Cloud | — | — | medium | **98** / 123 | 37.9 ‡ | — |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | xhigh | **91** / 123 | 361.8 | 15.8 GiB (3.1%) |
+| 8 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | max | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † |
+| 9 | **Qwen3.8 Flash Next**<br>Q8_0 | llama.cpp | — | — | xhigh | **52** / 56 | 58.7 | 132.7 GiB (25.9%) |
 
 Sorted by questions passed; ties go to the faster decode speed. Memory is the server process RSS and its share of 512 GiB. Effort is the reasoning setting sent to the model; names and meanings differ by model, so they are not directly comparable. ‡ Cloud model: its speed includes queueing and network time and is not directly comparable with local decode speed. † No RSS record; the figure is system-wide wired memory.
 
 > **In progress:** Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). These are still working through the remaining questions, so their pass counts and ranks may rise.
-
-Qwen4 35B A3B (56/123), GLM-5.3 Flash (56/123): only part of the set was attempted, and no further runs are planned.
 
 ### Scores by area
 

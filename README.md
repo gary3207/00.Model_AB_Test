@@ -8,25 +8,21 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 **1위는 Muse Glimmer 1.5 (llama.cpp), 123문항 중 121문항 통과입니다.** 2위는 Mistral 5 Nano로, 통과 문항은 1개 적고 생성 속도는 1.7배입니다.
 
-| 순위 | 모델 | 엔진 | LoRA | DFlash | 추론 강도 | 통과 / 푼 문항 | tok/s | 메모리 | 상태 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | xhigh | **121** / 123 | 46.1 | 39.2 GiB (7.7%) | 완료 |
-| 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | max | **120** / 123 | 78.6 | 67.8 GiB (13.2%) | 완료 |
-| 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | xhigh | **119** / 123 | 79.9 | 40.9 GiB (8.0%) | 완료 |
-| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **118** / 123 | 44.4 | 271.3 GiB (53.0%) | 완료 |
-| 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | xhigh | **102** / 123 | 95.1 | 51.3 GiB (10.0%) | 완료 |
-| 6 | **GPT-6 Luna**<br>클라우드 | OpenAI Cloud | — | — | medium | **98** / 123 | 37.9 ‡ | — | 완료 |
-| 7 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | xhigh | **91** / 123 | 361.8 | 15.8 GiB (3.1%) | 완료 |
-| 8 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | max | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † | 측정 중 |
-| 9 | **Qwen3.8 Flash Next**<br>Q8_0 | llama.cpp | — | — | xhigh | **52** / 56 | 58.7 | 132.7 GiB (25.9%) | 측정 중 |
-| 10 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | — | — | 서버 기본값 | **50** / 56 | 96.4 | 21.4 GiB (4.2%) | 일부만 측정 |
-| 11 | **GLM-5.3 Flash**<br>Q4_K | llama.cpp | — | — | 서버 기본값 | **46** / 56 | 39.0 | 175.7 GiB (34.3%) | 일부만 측정 |
+| 순위 | 모델 | 엔진 | LoRA | DFlash | 추론 강도 | 통과 / 푼 문항 | tok/s | 메모리 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | xhigh | **121** / 123 | 46.1 | 39.2 GiB (7.7%) |
+| 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | max | **120** / 123 | 78.6 | 67.8 GiB (13.2%) |
+| 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | xhigh | **119** / 123 | 79.9 | 40.9 GiB (8.0%) |
+| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **118** / 123 | 44.4 | 271.3 GiB (53.0%) |
+| 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | xhigh | **102** / 123 | 95.1 | 51.3 GiB (10.0%) |
+| 6 | **GPT-6 Luna**<br>클라우드 | OpenAI Cloud | — | — | medium | **98** / 123 | 37.9 ‡ | — |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | xhigh | **91** / 123 | 361.8 | 15.8 GiB (3.1%) |
+| 8 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | max | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † |
+| 9 | **Qwen3.8 Flash Next**<br>Q8_0 | llama.cpp | — | — | xhigh | **52** / 56 | 58.7 | 132.7 GiB (25.9%) |
 
 통과 문항이 많은 순서이고, 같으면 생성 속도가 빠른 쪽이 위입니다. 메모리는 서버 프로세스가 차지한 RSS와 전체 512 GiB 대비 비율입니다. 추론 강도는 모델에 보낸 설정값이며, 모델마다 이름과 의미가 달라 그대로 비교할 수는 없습니다. ‡는 클라우드 모델로, 대기와 네트워크 시간이 포함된 속도라 로컬 모델의 생성 속도와 직접 비교할 수 없습니다. †는 RSS 기록이 없어 시스템 전체의 wired 메모리를 적은 값입니다.
 
 > **측정 중:** Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). 남은 문항을 풀고 있어 통과 수와 순위가 올라갈 수 있습니다.
-
-Qwen4 35B A3B (56/123), GLM-5.3 Flash (56/123): 일부 문항만 풀었고 추가 측정 계획이 없습니다.
 
 ### 영역별 점수
 
