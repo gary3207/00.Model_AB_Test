@@ -15,7 +15,7 @@ Every table follows the leaderboard order. Scores are `passed/attempted`; a smal
 | 🥇 | Muse Glimmer 1.5 | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** |
 | 🥈 | Mistral 5 Nano | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** |
 | 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 42/43 | 34/35 | 15/15 | 13/15 | **104/108** |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** |
 | 5 | Qwen4 35B A3B + LoRA | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** |
 | 7 | Mistral 5 Flash | llama.cpp | 32/32 | 23/24 | — | — | **55/56** |
@@ -32,7 +32,7 @@ L1 is the easiest level and L5 the hardest.
 | 🥇 | Muse Glimmer 1.5 | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 37/38 |
 | 🥈 | Mistral 5 Nano | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 36/38 |
 | 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 18/18 | 20/20 | 24/24 | 21/23 | 21/23 |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 18/18 | 20/20 | 24/24 | 21/23 | 35/38 |
 | 5 | Qwen4 35B A3B + LoRA | llama.cpp | 16/18 | 18/20 | 23/24 | 21/23 | 24/38 |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
 | 7 | Mistral 5 Flash | llama.cpp | 10/10 | 12/12 | 14/14 | 10/11 | 9/9 |
@@ -47,7 +47,7 @@ L1 is the easiest level and L5 the hardest.
 | 🥇 | Muse Glimmer 1.5 | 46.1 | 5.5 h (123 questions) | 39.2 GiB (7.7%) | 41.9 GiB (8.2%) | Peak during run |
 | 🥈 | Mistral 5 Nano | 78.6 | 9.0 h (123 questions) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | Peak during run |
 | 🥉 | Muse Glimmer 1.5 + DFlash | 79.9 | 5.0 h (123 questions) | 40.9 GiB (8.0%) | 43.0 GiB (8.4%) | Peak during run |
-| 4 | DeepSeek V4.1 Flash 12.14 | 44.4 | 6.3 h (108 questions) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | Peak during run |
+| 4 | DeepSeek V4.1 Flash 12.14 | 44.4 | 8.0 h (123 questions) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | Peak during run |
 | 5 | Qwen4 35B A3B + LoRA | 95.1 | 8.9 h (123 questions) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | Peak during run |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | 361.8 | 1.3 h (123 questions) | 15.8 GiB (3.1%) | 46.1 GiB (9.0%) | Peak during run |
 | 7 | Mistral 5 Flash | 31.3 | 4.0 h (56 questions) | — | 242.0 GiB (47.3%) | Single reading |
@@ -67,7 +67,7 @@ L1 is the easiest level and L5 the hardest.
 | 🥇 | Muse Glimmer 1.5 | UD-Q4_K_XL | llama.cpp b13494 | 1,000,192 | 393,216 | xhigh |
 | 🥈 | Mistral 5 Nano | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
 | 🥉 | Muse Glimmer 1.5 + DFlash | UD-Q4_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | xhigh |
-| 4 | DeepSeek V4.1 Flash 12.14 | UD-Q2_K_XL | llama.cpp b13494 | 1,000,192 | 600,000 | max |
+| 4 | DeepSeek V4.1 Flash 12.14 | UD-Q2_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | max |
 | 5 | Qwen4 35B A3B + LoRA | Q4_K_M | llama.cpp b13146 | 524,288 | 393,216 | xhigh |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | Q4_K_M | Splash 1.8.1 | 1,000,000 | 393,216 | xhigh |
 | 7 | Mistral 5 Flash | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
@@ -226,21 +226,21 @@ L1 is the easiest level and L5 the hardest.
 | L5-21 | Summary | Resolve venue, host, and notice status from the authorized source for each show. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 | L5-22 | Classification | Classify repair requests using ownership, scoped delegation, and existing open tickets. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 | L5-23 | Classification | Trace room moves, waitlist changes, and promotions in request order. | ✅ | ❌ | ✅ | ❌ | ✅ | ❌ | — | — | — | — |
-| L5-24 | Coding | Partition the exhibit into k contiguous rooms to maximize the sum of unique-artist counts. | ✅ | ✅ | ❌ | — | ✅ | ❌ | — | — | — | — |
-| L5-25 | Coding | Find the minimum fare and count optimal itineraries under a transfer wait limit. | ✅ | ✅ | ✅ | — | ❌ | ❌ | — | — | — | — |
-| L5-26 | Coding | Compute rectangle-union area and perimeter with duplicates, contacts, and holes. | ✅ | ✅ | ❌ | — | ❌ | ❌ | — | — | — | — |
-| L5-27 | Coding | Count valid two-color assignments under constraints that can be withdrawn. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
-| L5-28 | Coding | Find the kth subarray ranked by sum, start, and end in a signed array. | ✅ | ✅ | ❌ | — | ✅ | ✅ | — | — | — | — |
-| L5-29 | Reasoning | Find the smallest case where first-fit decreasing uses more bins than optimal packing. | ✅ | ✅ | ❌ | — | ❌ | ❌ | — | — | — | — |
-| L5-30 | Reasoning | Optimize worst-case and total cost of a decision tree with per-column test costs. | ✅ | ✅ | ✅ | — | ❌ | ✅ | — | — | — | — |
-| L5-31 | Reasoning | Optimize cache replacement including dirty evictions and final writeback costs. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
-| L5-32 | Reasoning | Find the shortest signals containing four observations as subsequences, their count, and lexicographic extremes. | ❌ | ❌ | ✅ | — | ✅ | ❌ | — | — | — | — |
-| L5-33 | Reasoning | Trace optimal play with limited same-color moves and forced passes. | ✅ | ✅ | ✅ | — | ✅ | ❌ | — | — | — | — |
-| L5-34 | Coding | Repair a TTL/LRU store to honor refreshed expirations and recency. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
-| L5-35 | Coding | Repair longest nesting-chain length and counts with equal sizes and distinct indices. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
-| L5-36 | Coding | Repair a multi-character delimiter parser across chunk boundaries and escapes. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
-| L5-37 | Coding | Repair bridge detection in a possibly disconnected multigraph. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
-| L5-38 | Coding | Repair sliding-window lower-median and absolute-deviation totals with duplicates. | ✅ | ✅ | ✅ | — | ✅ | ✅ | — | — | — | — |
+| L5-24 | Coding | Partition the exhibit into k contiguous rooms to maximize the sum of unique-artist counts. | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | — | — | — | — |
+| L5-25 | Coding | Find the minimum fare and count optimal itineraries under a transfer wait limit. | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | — | — | — | — |
+| L5-26 | Coding | Compute rectangle-union area and perimeter with duplicates, contacts, and holes. | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | — | — | — | — |
+| L5-27 | Coding | Count valid two-color assignments under constraints that can be withdrawn. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-28 | Coding | Find the kth subarray ranked by sum, start, and end in a signed array. | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-29 | Reasoning | Find the smallest case where first-fit decreasing uses more bins than optimal packing. | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | — | — | — | — |
+| L5-30 | Reasoning | Optimize worst-case and total cost of a decision tree with per-column test costs. | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | — | — | — | — |
+| L5-31 | Reasoning | Optimize cache replacement including dirty evictions and final writeback costs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-32 | Reasoning | Find the shortest signals containing four observations as subsequences, their count, and lexicographic extremes. | ❌ | ❌ | ✅ | ❌ | ✅ | ❌ | — | — | — | — |
+| L5-33 | Reasoning | Trace optimal play with limited same-color moves and forced passes. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | — | — | — | — |
+| L5-34 | Coding | Repair a TTL/LRU store to honor refreshed expirations and recency. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-35 | Coding | Repair longest nesting-chain length and counts with equal sizes and distinct indices. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-36 | Coding | Repair a multi-character delimiter parser across chunk boundaries and escapes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-37 | Coding | Repair bridge detection in a possibly disconnected multigraph. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
+| L5-38 | Coding | Repair sliding-window lower-median and absolute-deviation totals with duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | — | — | — | — |
 
 </details>
 
@@ -253,7 +253,7 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | Muse Glimmer 1.5 | llama.cpp | 2 | — | — | — | — | — | **2** |
 | Mistral 5 Nano | llama.cpp | 2 | 1 | — | — | — | — | **3** |
 | Muse Glimmer 1.5 + DFlash | llama.cpp | 2 | 1 | — | — | 1 | — | **4** |
-| DeepSeek V4.1 Flash 12.14 | llama.cpp | 1 | 1 | 1 | — | — | 1 | **4** |
+| DeepSeek V4.1 Flash 12.14 | llama.cpp | 2 | 1 | 1 | — | — | 1 | **5** |
 | Qwen4 35B A3B + LoRA | llama.cpp | 16 | 3 | 2 | — | — | — | **21** |
 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 25 | 2 | 4 | 1 | — | — | **32** |
 | Mistral 5 Flash | llama.cpp | — | — | 1 | — | — | — | **1** |
@@ -295,7 +295,7 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 </details>
 
 <details>
-<summary><b>DeepSeek V4.1 Flash 12.14</b> · llama.cpp · 4 failed</summary>
+<summary><b>DeepSeek V4.1 Flash 12.14</b> · llama.cpp · 5 failed</summary>
 
 | Question | Area | Type | Cause |
 | --- | --- | --- | --- |
@@ -303,6 +303,7 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | L4-23 | Classification | Invalid format | The rows lacked a top-level array, so the response was not one valid JSON value. |
 | L5-01 | Coding | Output cap reached | Did not finish within the 600,000-token output cap. |
 | L5-23 | Classification | Stopped manually | Stopped manually at 286,190 tokens with no final answer. |
+| L5-32 | Reasoning | Wrong answer | The minimum length and last string were right, but it missed one possible original, so the count and first string were wrong. |
 
 </details>
 

@@ -13,7 +13,7 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 | 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | — | xhigh | **121** / 123 | 46.1 | 39.2 GiB (7.7%) | Complete |
 | 🥈 | **Mistral 5 Nano**<br>MXFP4 | llama.cpp | — | — | max | **120** / 123 | 78.6 | 67.8 GiB (13.2%) | Complete |
 | 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | llama.cpp | — | ✅ | xhigh | **119** / 123 | 79.9 | 40.9 GiB (8.0%) | Complete |
-| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **104** / 108 | 44.4 | 271.3 GiB (53.0%) | In progress |
+| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | llama.cpp | — | — | max | **118** / 123 | 44.4 | 271.3 GiB (53.0%) | Complete |
 | 5 | **Qwen4 35B A3B**<br>Q4_K_M | llama.cpp | ✅ | — | xhigh | **102** / 123 | 95.1 | 51.3 GiB (10.0%) | Complete |
 | 6 | **Qwen4 35B A3B**<br>Q4_K_M | Splash 1.8.1 | ✅ | ✅ | xhigh | **91** / 123 | 361.8 | 15.8 GiB (3.1%) | Complete |
 | 7 | **Mistral 5 Flash**<br>MXFP4 | llama.cpp | — | — | max | **55** / 56 | 31.3 | 242.0 GiB (47.3%) † | In progress |
@@ -23,7 +23,7 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 
 Sorted by questions passed; ties go to the faster decode speed. Memory is the server process RSS and its share of 512 GiB. Effort is the reasoning setting sent to the model; names differ by model, so `xhigh` and `max` are not directly comparable. † No RSS record; the figure is system-wide wired memory.
 
-> **In progress:** DeepSeek V4.1 Flash 12.14 (108/123), Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). These are still working through the remaining questions, so their pass counts and ranks may rise.
+> **In progress:** Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). These are still working through the remaining questions, so their pass counts and ranks may rise.
 
 Qwen4 35B A3B (56/123), GLM-5.3 Flash (56/123): only part of the set was attempted, and no further runs are planned.
 
@@ -36,6 +36,7 @@ Only configurations that attempted all 123 questions.
 | 🥇 | Muse Glimmer 1.5 | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** |
 | 🥈 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** |
 | 🥉 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** |
+| 4 | DeepSeek V4.1 Flash 12.14 | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** |
 | 5 | Qwen4 35B A3B + LoRA | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** |
 | 6 | Qwen4 35B A3B + LoRA + DFlash | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** |
 
