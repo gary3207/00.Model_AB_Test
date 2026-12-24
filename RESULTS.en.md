@@ -10,18 +10,18 @@ Every table follows the leaderboard order. Scores are `passed/attempted`; a smal
 
 ## Scores by area
 
-| Rank | Configuration | Effort | Engine | Coding | Reasoning | Summary | Classification | Overall | tok/s | Total time |
+| Rank | Configuration | Effort | Engine | Coding | Reasoning | Summary | Classification | Overall | Total time | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 46.1 | 5 h 29 min |
-| 🥈 | Mistral 5 Nano | max | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 78.6 | 8 h 58 min |
-| 🥉 | Muse Glimmer 1.5 + DFlash | xhigh | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 79.9 | 5 h 1 min |
-| 4 | Claude Haiku 5.5 | medium | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 198.4 ‡ | 34 min |
-| 5 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 44.4 | 7 h 58 min |
-| 6 | Mistral 5 Flash | max | llama.cpp | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 31.3 | 11 h 36 min |
-| 7 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 95.1 | 8 h 54 min |
-| 8 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 37.9 ‡ | 25 min |
-| 9 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 361.8 | 1 h 16 min |
-| 10 | Qwen3.8 Flash Next | xhigh | llama.cpp | 28/32 | 24/24 | — | — | **52/56** | 58.7 | 8 h 29 min |
+| 🥇 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 5 h 29 min | 46.1 |
+| 🥈 | Mistral 5 Nano | max | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8 h 58 min | 78.6 |
+| 🥉 | Muse Glimmer 1.5 + DFlash | xhigh | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 5 h 1 min | 79.9 |
+| 4 | Claude Haiku 5.5 | medium | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34 min | 198.4 ‡ |
+| 5 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7 h 58 min | 44.4 |
+| 6 | Mistral 5 Flash | max | llama.cpp | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
+| 7 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8 h 54 min | 95.1 |
+| 8 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25 min | 37.9 ‡ |
+| 9 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
+| 10 | Qwen3.8 Flash Next | xhigh | llama.cpp | 28/32 | 24/24 | — | — | **52/56** | 8 h 29 min | 58.7 |
 
 ## Scores by difficulty
 
