@@ -6,13 +6,13 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 
 ## Results
 
-**First place: Claude Sonnet 5.6 (xhigh), passing 123 of 123 questions.** Among open-weight models run on this Mac, Muse Glimmer 1.5 (121) is first and Mistral 5 Nano (120) is second.
+**First place: Claude Opus 5.6 (high), passing 123 of 123 questions.** Claude Sonnet 5.6 (xhigh) has the same score but took longer, so it is second. Among open-weight models run on this Mac, Muse Glimmer 1.5 (121) is first and Mistral 5 Nano (120) is second.
 
 | Rank | Model | Effort | Engine | LoRA | DFlash | Passed / attempted | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21 min | 136.2 ‡ | — |
-| 🥈 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **122** / 123 | 15 min | 67.7 ‡ | — |
-| 🥉 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 13 min | 63.7 ‡ | — |
+| 🥇 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **123** / 123 | 15 min | 67.7 ‡ | — |
+| 🥈 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21 min | 136.2 ‡ | — |
+| 🥉 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **122** / 123 | 13 min | 63.7 ‡ | — |
 | 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5 h 29 min | 46.1 | 39.2 GiB (7.7%) |
 | 5 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8 h 58 min | 78.6 | 67.8 GiB (13.2%) |
 | 6 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **119** / 123 | 42 min | 179.7 ‡ | — |
@@ -24,8 +24,8 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 | 12 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **115** / 123 | 11 min | 103.5 ‡ | — |
 | 13 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11 h 36 min | 31.3 | 238.4 GiB (46.6%) |
 | 14 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
-| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
-| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **98** / 123 | 25 min | 37.9 ‡ | — |
+| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
+| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25 min | 37.9 ‡ | — |
 | 17 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
 
 Sorted by questions passed; ties go to the shorter total time, then the higher tok/s. Memory is the server process RSS and its share of 512 GiB. Total time sums the response times of attempted questions, excluding model loading and DeepSeek's manually stopped L5-23. Effort is the reasoning setting sent to the model; names and meanings differ by model, so they are not directly comparable. ‡ Cloud model: its speed includes queueing and network time and is not directly comparable with local decode speed.
@@ -36,11 +36,11 @@ For reference: answers whose content matches the key but whose format was wrong 
 
 | Rank | Model | Effort | Engine | LoRA | DFlash | Passed / attempted | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21 min | 136.2 ‡ | — |
-| 🥈 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11 h 36 min | 31.3 | 238.4 GiB (46.6%) |
-| 🥉 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **122** / 123 | 15 min | 67.7 ‡ | — |
-| 4 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 11 min | 103.5 ‡ | — |
-| 5 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 13 min | 63.7 ‡ | — |
+| 🥇 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **123** / 123 | 15 min | 67.7 ‡ | — |
+| 🥈 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21 min | 136.2 ‡ | — |
+| 🥉 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11 h 36 min | 31.3 | 238.4 GiB (46.6%) |
+| 4 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **122** / 123 | 13 min | 63.7 ‡ | — |
+| 5 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 11 min | 103.5 ‡ | — |
 | 6 | **Claude Sonnet 5.6** | high | Anthropic Cloud | — | — | **121** / 123 | 14 min | 116.6 ‡ | — |
 | 7 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **121** / 123 | 34 min | 198.4 ‡ | — |
 | 8 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **121** / 123 | 42 min | 179.7 ‡ | — |
@@ -50,8 +50,8 @@ For reference: answers whose content matches the key but whose format was wrong 
 | 12 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5 h 1 min | 79.9 | 40.9 GiB (8.0%) |
 | 13 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7 h 58 min | 44.4 | 271.3 GiB (53.0%) |
 | 14 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
-| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **108** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
-| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **101** / 123 | 25 min | 37.9 ‡ | — |
+| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
+| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25 min | 37.9 ‡ | — |
 | 17 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
 
 ### Open-weight ranking
@@ -66,7 +66,7 @@ Cloud models removed; only configurations run on this Mac, re-ranked.
 | 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7 h 58 min | 44.4 | 271.3 GiB (53.0%) |
 | 5 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11 h 36 min | 31.3 | 238.4 GiB (46.6%) |
 | 6 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
-| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
 | 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
 
 #### Open-weight ranking with format errors accepted
@@ -79,7 +79,7 @@ Cloud models removed; only configurations run on this Mac, re-ranked.
 | 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5 h 1 min | 79.9 | 40.9 GiB (8.0%) |
 | 5 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7 h 58 min | 44.4 | 271.3 GiB (53.0%) |
 | 6 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
-| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **108** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
 | 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
 
 ### Wrong answers and format errors
@@ -90,9 +90,9 @@ Cloud models removed; only configurations run on this Mac, re-ranked.
 
 | Rank | Configuration | Engine | Passed | Wrong answer | Format error | No answer | Total failed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
-| 🥈 | Claude Opus 5.6 (high) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
-| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 121/123 | 2 | 0 | 0 | **2** |
+| 🥇 | Claude Opus 5.6 (high) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
 | 4 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
 | 5 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
@@ -104,8 +104,8 @@ Cloud models removed; only configurations run on this Mac, re-ranked.
 | 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
 | 13 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
 | 14 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
-| 16 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
+| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 16 | GPT-6 Luna | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 ### Scores by area
@@ -114,9 +114,9 @@ Every configuration attempted all 123 questions.
 
 | Rank | Configuration | Effort | Coding | Reasoning | Summary | Classification | Overall | Total time | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21 min | 136.2 ‡ |
-| 🥈 | Claude Opus 5.6 (high) | high | 53/53 | 40/40 | 14/15 | 15/15 | **122/123** | 15 min | 67.7 ‡ |
-| 🥉 | Claude Opus 5.6 (medium) | medium | 53/53 | 39/40 | 14/15 | 15/15 | **121/123** | 13 min | 63.7 ‡ |
+| 🥇 | Claude Opus 5.6 (high) | high | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 15 min | 67.7 ‡ |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21 min | 136.2 ‡ |
+| 🥉 | Claude Opus 5.6 (medium) | medium | 53/53 | 39/40 | 15/15 | 15/15 | **122/123** | 13 min | 63.7 ‡ |
 | 4 | Muse Glimmer 1.5 | xhigh | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 5 h 29 min | 46.1 |
 | 5 | Mistral 5 Nano | max | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8 h 58 min | 78.6 |
 | 6 | Claude Haiku 5.5 (high) | high | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 42 min | 179.7 ‡ |
@@ -128,8 +128,8 @@ Every configuration attempted all 123 questions.
 | 12 | Claude Sonnet 5.6 (medium) | medium | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11 min | 103.5 ‡ |
 | 13 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
 | 14 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
-| 15 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8 h 54 min | 95.1 |
-| 16 | GPT-6 Luna | medium | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25 min | 37.9 ‡ |
+| 15 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
+| 16 | GPT-6 Luna | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
 
 ### Details

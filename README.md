@@ -6,13 +6,13 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 ## 시험 결과
 
-**1위는 Claude Sonnet 5.6 (xhigh), 123문항 중 123문항 통과입니다.** 이 Mac에서 돌린 오픈웨이트 모델 중에서는 Muse Glimmer 1.5 (121문항)이 1위, Mistral 5 Nano (120문항)이 2위입니다.
+**1위는 Claude Opus 5.6 (high), 123문항 중 123문항 통과입니다.** Claude Sonnet 5.6 (xhigh)도 같은 점수지만 총 소요시간이 더 길어 2위입니다. 이 Mac에서 돌린 오픈웨이트 모델 중에서는 Muse Glimmer 1.5 (121문항)이 1위, Mistral 5 Nano (120문항)이 2위입니다.
 
 | 순위 | 모델 | 추론 강도 | 엔진 | LoRA | DFlash | 통과 / 푼 문항 | 총 소요시간 | tok/s | 메모리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21분 | 136.2 ‡ | — |
-| 🥈 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **122** / 123 | 15분 | 67.7 ‡ | — |
-| 🥉 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 13분 | 63.7 ‡ | — |
+| 🥇 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **123** / 123 | 15분 | 67.7 ‡ | — |
+| 🥈 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21분 | 136.2 ‡ | — |
+| 🥉 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **122** / 123 | 13분 | 63.7 ‡ | — |
 | 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5시간 29분 | 46.1 | 39.2 GiB (7.7%) |
 | 5 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
 | 6 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **119** / 123 | 42분 | 179.7 ‡ | — |
@@ -24,8 +24,8 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 12 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **115** / 123 | 11분 | 103.5 ‡ | — |
 | 13 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
 | 14 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
-| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
-| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **98** / 123 | 25분 | 37.9 ‡ | — |
+| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25분 | 37.9 ‡ | — |
 | 17 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
 
 통과 문항이 많은 순서이고, 같으면 총 소요시간이 짧은 쪽, 그다음은 tok/s가 빠른 쪽이 위입니다. 메모리는 서버 프로세스가 차지한 RSS와 전체 512 GiB 대비 비율입니다. 총 소요시간은 푼 문항의 응답 시간 합이며, 모델을 불러오는 시간과 수동으로 중단한 DeepSeek의 L5-23은 뺐습니다. 추론 강도는 모델에 보낸 설정값이며, 모델마다 이름과 의미가 달라 그대로 비교할 수는 없습니다. ‡는 클라우드 모델로, 대기와 네트워크 시간이 포함된 속도라 로컬 모델의 생성 속도와 직접 비교할 수 없습니다.
@@ -36,11 +36,11 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 | 순위 | 모델 | 추론 강도 | 엔진 | LoRA | DFlash | 통과 / 푼 문항 | 총 소요시간 | tok/s | 메모리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21분 | 136.2 ‡ | — |
-| 🥈 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
-| 🥉 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **122** / 123 | 15분 | 67.7 ‡ | — |
-| 4 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 11분 | 103.5 ‡ | — |
-| 5 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 13분 | 63.7 ‡ | — |
+| 🥇 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **123** / 123 | 15분 | 67.7 ‡ | — |
+| 🥈 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21분 | 136.2 ‡ | — |
+| 🥉 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
+| 4 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **122** / 123 | 13분 | 63.7 ‡ | — |
+| 5 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 11분 | 103.5 ‡ | — |
 | 6 | **Claude Sonnet 5.6** | high | Anthropic Cloud | — | — | **121** / 123 | 14분 | 116.6 ‡ | — |
 | 7 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **121** / 123 | 34분 | 198.4 ‡ | — |
 | 8 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **121** / 123 | 42분 | 179.7 ‡ | — |
@@ -50,8 +50,8 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 12 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 13 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 14 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
-| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **108** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
-| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **101** / 123 | 25분 | 37.9 ‡ | — |
+| 15 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 16 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25분 | 37.9 ‡ | — |
 | 17 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
 
 ### 오픈웨이트 모델 순위
@@ -66,7 +66,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 5 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
 | 6 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
-| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
 | 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
 
 #### 형식 오류를 정답으로 인정한 오픈웨이트 순위
@@ -79,7 +79,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 5 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 6 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
-| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **108** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
 | 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
 
 ### 실제 오답과 형식 오류
@@ -90,9 +90,9 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 | 순위 | 구성 | 엔진 | 통과 | 실제 오답 | 형식 오류 | 답 미완성 | 실패 합계 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
-| 🥈 | Claude Opus 5.6 (high) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
-| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 121/123 | 2 | 0 | 0 | **2** |
+| 🥇 | Claude Opus 5.6 (high) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
 | 4 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
 | 5 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
@@ -104,8 +104,8 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
 | 13 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
 | 14 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
-| 16 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
+| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 16 | GPT-6 Luna | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 ### 영역별 점수
@@ -114,9 +114,9 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 | 순위 | 구성 | 추론 강도 | 코딩 | 추론 | 요약 | 분류 | 전체 | 총 소요시간 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21분 | 136.2 ‡ |
-| 🥈 | Claude Opus 5.6 (high) | high | 53/53 | 40/40 | 14/15 | 15/15 | **122/123** | 15분 | 67.7 ‡ |
-| 🥉 | Claude Opus 5.6 (medium) | medium | 53/53 | 39/40 | 14/15 | 15/15 | **121/123** | 13분 | 63.7 ‡ |
+| 🥇 | Claude Opus 5.6 (high) | high | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 15분 | 67.7 ‡ |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21분 | 136.2 ‡ |
+| 🥉 | Claude Opus 5.6 (medium) | medium | 53/53 | 39/40 | 15/15 | 15/15 | **122/123** | 13분 | 63.7 ‡ |
 | 4 | Muse Glimmer 1.5 | xhigh | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 5시간 29분 | 46.1 |
 | 5 | Mistral 5 Nano | max | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8시간 58분 | 78.6 |
 | 6 | Claude Haiku 5.5 (high) | high | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 42분 | 179.7 ‡ |
@@ -128,8 +128,8 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 12 | Claude Sonnet 5.6 (medium) | medium | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11분 | 103.5 ‡ |
 | 13 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11시간 36분 | 31.3 |
 | 14 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18시간 32분 | 58.4 |
-| 15 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8시간 54분 | 95.1 |
-| 16 | GPT-6 Luna | medium | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25분 | 37.9 ‡ |
+| 15 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8시간 54분 | 95.1 |
+| 16 | GPT-6 Luna | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25분 | 37.9 ‡ |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1시간 16분 | 361.8 |
 
 ### 자세히 보기

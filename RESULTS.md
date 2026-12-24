@@ -12,9 +12,9 @@
 
 | 순위 | 구성 | 추론 강도 | 엔진 | 코딩 | 추론 | 요약 | 분류 | 전체 | 총 소요시간 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | xhigh | Anthropic Cloud | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21분 | 136.2 ‡ |
-| 🥈 | Claude Opus 5.6 (high) | high | Anthropic Cloud | 53/53 | 40/40 | 14/15 | 15/15 | **122/123** | 15분 | 67.7 ‡ |
-| 🥉 | Claude Opus 5.6 (medium) | medium | Anthropic Cloud | 53/53 | 39/40 | 14/15 | 15/15 | **121/123** | 13분 | 63.7 ‡ |
+| 🥇 | Claude Opus 5.6 (high) | high | Anthropic Cloud | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 15분 | 67.7 ‡ |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | xhigh | Anthropic Cloud | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21분 | 136.2 ‡ |
+| 🥉 | Claude Opus 5.6 (medium) | medium | Anthropic Cloud | 53/53 | 39/40 | 15/15 | 15/15 | **122/123** | 13분 | 63.7 ‡ |
 | 4 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 5시간 29분 | 46.1 |
 | 5 | Mistral 5 Nano | max | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8시간 58분 | 78.6 |
 | 6 | Claude Haiku 5.5 (high) | high | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 42분 | 179.7 ‡ |
@@ -26,8 +26,8 @@
 | 12 | Claude Sonnet 5.6 (medium) | medium | Anthropic Cloud | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11분 | 103.5 ‡ |
 | 13 | Mistral 5 Flash | max | llama.cpp | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11시간 36분 | 31.3 |
 | 14 | Qwen3.8 Flash Next | xhigh | llama.cpp | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18시간 32분 | 58.4 |
-| 15 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8시간 54분 | 95.1 |
-| 16 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25분 | 37.9 ‡ |
+| 15 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8시간 54분 | 95.1 |
+| 16 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25분 | 37.9 ‡ |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1시간 16분 | 361.8 |
 
 ## 난이도별 점수
@@ -36,9 +36,9 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 
 | 순위 | 구성 | 엔진 | L1 | L2 | L3 | L4 | L5 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 38/38 |
-| 🥈 | Claude Opus 5.6 (high) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 23/23 | 38/38 |
-| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 23/24 | 23/23 | 38/38 |
+| 🥇 | Claude Opus 5.6 (high) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 38/38 |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 38/38 |
+| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 18/18 | 20/20 | 23/24 | 23/23 | 38/38 |
 | 4 | Muse Glimmer 1.5 | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 37/38 |
 | 5 | Mistral 5 Nano | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 36/38 |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
@@ -50,16 +50,16 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 | 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 20/23 | 34/38 |
 | 13 | Mistral 5 Flash | llama.cpp | 17/18 | 17/20 | 22/24 | 21/23 | 37/38 |
 | 14 | Qwen3.8 Flash Next | llama.cpp | 18/18 | 17/20 | 22/24 | 23/23 | 33/38 |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 16/18 | 18/20 | 23/24 | 21/23 | 24/38 |
-| 16 | GPT-6 Luna | OpenAI Cloud | 17/18 | 18/20 | 22/24 | 20/23 | 21/38 |
+| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 17/18 | 18/20 | 23/24 | 21/23 | 24/38 |
+| 16 | GPT-6 Luna | OpenAI Cloud | 18/18 | 18/20 | 22/24 | 20/23 | 21/38 |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
 
 ## 속도와 메모리
 
 | 순위 | 구성 | tok/s | 총 소요시간 | 서버 RSS | 시스템 wired | 메모리 측정 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | 136.2 ‡ | 21분 (123문항) | — | — | — |
-| 🥈 | Claude Opus 5.6 (high) | 67.7 ‡ | 15분 (123문항) | — | — | — |
+| 🥇 | Claude Opus 5.6 (high) | 67.7 ‡ | 15분 (123문항) | — | — | — |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | 136.2 ‡ | 21분 (123문항) | — | — | — |
 | 🥉 | Claude Opus 5.6 (medium) | 63.7 ‡ | 13분 (123문항) | — | — | — |
 | 4 | Muse Glimmer 1.5 | 46.1 | 5시간 29분 (123문항) | 39.2 GiB (7.7%) | 41.9 GiB (8.2%) | 실행 중 최대 |
 | 5 | Mistral 5 Nano | 78.6 | 8시간 58분 (123문항) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | 실행 중 최대 |
@@ -85,8 +85,8 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 
 | 순위 | 구성 | 양자화 | 엔진 버전 | 문맥 길이 | 출력 한도 | 추론 강도 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | — | Anthropic Cloud | — | 128,000 | xhigh |
-| 🥈 | Claude Opus 5.6 (high) | — | Anthropic Cloud | — | 128,000 | high |
+| 🥇 | Claude Opus 5.6 (high) | — | Anthropic Cloud | — | 128,000 | high |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | — | Anthropic Cloud | — | 128,000 | xhigh |
 | 🥉 | Claude Opus 5.6 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
 | 4 | Muse Glimmer 1.5 | UD-Q4_K_XL | llama.cpp b13494 | 1,000,192 | 393,216 | xhigh |
 | 5 | Mistral 5 Nano | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
@@ -112,7 +112,7 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 <details>
 <summary><b>L1 · 하</b> (18문항)</summary>
 
-| ID | 영역 | 문항 설명 | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | 영역 | 문항 설명 | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1-01 | 코딩 | 6칸 상자로 모종 전부를 옮기는 데 필요한 최소 상자 수를 계산한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L1-02 | 코딩 | 문자열 맨 앞의 정확한 임시 꼬리표만 한 번 제거한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -129,7 +129,7 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 | L1-13 | 요약 | 최신 행사 공지의 확정값을 추출하고 미정 가격은 구분한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L1-14 | 분류 | 반납일과 기한을 비교해 날짜 미확인·정상·지연을 분류한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L1-15 | 요약 | 우산 고장의 실제 원인, 조치, 현장 확인 결과를 요약한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-16 | 요약 | 이미 한 일과 인계받을 일을 구분하고 필요 물품의 위치를 찾는다. | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| L1-16 | 요약 | 이미 한 일과 인계받을 일을 구분하고 필요 물품의 위치를 찾는다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | L1-17 | 분류 | 분실물 창구 발화를 습득물 접수·자기 물건 조회·기타로 분류한다. | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
 | L1-18 | 분류 | 산책 초대 답변을 참석·불참·미정으로 분류한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
 
@@ -138,7 +138,7 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 <details>
 <summary><b>L2 · 중하</b> (20문항)</summary>
 
-| ID | 영역 | 문항 설명 | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | 영역 | 문항 설명 | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L2-01 | 코딩 | 공백과 탭만 정규화하고 빈 항목과 중복을 제거한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | L2-02 | 코딩 | 순위 경계의 동점자를 전부 포함한 상위 명단을 만든다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
@@ -166,7 +166,7 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 <details>
 <summary><b>L3 · 중</b> (24문항)</summary>
 
-| ID | 영역 | 문항 설명 | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | 영역 | 문항 설명 | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L3-01 | 코딩 | 만료 경계와 동일 시각 입력 순서를 지켜 보관함 명령을 처리한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L3-02 | 코딩 | 표찰 중복이 생기지 않는 교체 묶음만 원자적으로 적용한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -198,7 +198,7 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 <details>
 <summary><b>L4 · 중상</b> (23문항)</summary>
 
-| ID | 영역 | 문항 설명 | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | 영역 | 문항 설명 | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L4-01 | 코딩 | 분기하는 장부 판본에서 k번째 표가 속한 칸을 조회한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | L4-02 | 코딩 | FIFO 출고와 뒤쪽 낱개 반송의 가격을 원래 장부 위치로 계산한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
@@ -229,7 +229,7 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 <details open>
 <summary><b>L5 · 상</b> (38문항)</summary>
 
-| ID | 영역 | 문항 설명 | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | 영역 | 문항 설명 | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L5-01 | 코딩 | 길이 제약이 있는 정확히 k개 구간으로 계측열을 나눠 최악 오차를 최소화한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | L5-02 | 코딩 | 과거 토글 상태와 업무 좌표를 결합해 유효한 정정 기록을 선택한다. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -282,9 +282,9 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 
 | 순위 | 구성 | 엔진 | 통과 | 실제 오답 | 형식 오류 | 답 미완성 | 실패 합계 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
-| 🥈 | Claude Opus 5.6 (high) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
-| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 121/123 | 2 | 0 | 0 | **2** |
+| 🥇 | Claude Opus 5.6 (high) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
 | 4 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
 | 5 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
@@ -296,25 +296,15 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 | 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
 | 13 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
 | 14 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
-| 16 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
+| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 16 | GPT-6 Luna | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 <details>
-<summary><b>Claude Opus 5.6 (high)</b> · Anthropic Cloud · 1문항</summary>
+<summary><b>Claude Opus 5.6 (medium)</b> · Anthropic Cloud · 1문항</summary>
 
 | 문항 | 영역 | 유형 | 원인 |
 | --- | --- | --- | --- |
-| L1-16 | 요약 | 실제 오답 | 할 일과 보관처는 맞았지만 준비물을 쪽지에 처음 나온 전체 이름이 아니라 뒤에 다시 나온 짧은 이름으로 썼다. |
-
-</details>
-
-<details>
-<summary><b>Claude Opus 5.6 (medium)</b> · Anthropic Cloud · 2문항</summary>
-
-| 문항 | 영역 | 유형 | 원인 |
-| --- | --- | --- | --- |
-| L1-16 | 요약 | 실제 오답 | 할 일과 보관처는 맞았지만 준비물을 쪽지에 처음 나온 전체 이름이 아니라 뒤에 다시 나온 짧은 이름으로 썼다. |
 | L3-12 | 추론 | 실제 오답 | 실행 구간이 끝나는 시각에 도착한 작업보다 방금 실행한 작업을 대기열에 먼저 넣어, 이후 실행 구간과 완료 순서가 틀렸다. |
 
 </details>
@@ -467,11 +457,10 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 </details>
 
 <details>
-<summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 21문항</summary>
+<summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 20문항</summary>
 
 | 문항 | 영역 | 유형 | 원인 |
 | --- | --- | --- | --- |
-| L1-16 | 요약 | 실제 오답 | 할 일과 보관처는 맞았지만 준비물을 쪽지에 처음 나온 전체 이름이 아니라 뒤에 다시 나온 짧은 이름으로 썼다. |
 | L1-18 | 분류 | 형식 오류 | 판정은 모두 맞았지만 라벨과 규칙 ID 대신 규칙 ID와 항목 번호를 썼다. |
 | L2-19 | 분류 | 실제 오답 | 다섯 요청에 결과를 네 개만 냈고, 취소로 분류한 결과가 없었다. |
 | L2-20 | 분류 | 실제 오답 | 라벨 자리에 항목 이름을 썼고, 낱개가 개봉된 음식 하나를 미개봉 규칙으로 처리했다. |
@@ -496,11 +485,10 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 </details>
 
 <details>
-<summary><b>GPT-6 Luna</b> · OpenAI Cloud · 25문항</summary>
+<summary><b>GPT-6 Luna</b> · OpenAI Cloud · 24문항</summary>
 
 | 문항 | 영역 | 유형 | 원인 |
 | --- | --- | --- | --- |
-| L1-16 | 요약 | 실제 오답 | 할 일과 보관처는 맞았지만 준비물을 쪽지에 처음 나온 전체 이름이 아니라 뒤에 다시 나온 짧은 이름으로 썼다. |
 | L2-01 | 코딩 | 실제 오답 | 공백과 탭만 정리해야 하는데 줄바꿈과 줄바꿈 방지 공백까지 지웠다. (테스트 5개 중 4개 통과) |
 | L2-19 | 분류 | 형식 오류 | 규칙은 다섯 건 모두 맞았지만 라벨 자리에도 규칙 ID를 썼다. |
 | L3-12 | 추론 | 실제 오답 | 실행 구간은 모두 맞았지만 완료 순서에서 두 작업을 바꿔 적었다. |
@@ -568,4 +556,4 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 
 </details>
 
-분류 문항에서 규칙과 나머지 값이 모두 맞고 라벨 자리에 항목 이름(가, ①, a, 1 형태)만 정해진 순서로 쓴 답은 통과로 인정했습니다. 문제의 “라벨”을 두 가지로 읽을 수 있었기 때문이며, 모든 구성에 같은 기준을 적용했습니다.
+분류 문항에서 규칙과 나머지 값이 모두 맞고 라벨 자리에 항목 이름(가, ①, a, 1 형태)만 정해진 순서로 쓴 답은 통과로 인정했습니다. 문제의 “라벨”을 두 가지로 읽을 수 있었기 때문이며, 모든 구성에 같은 기준을 적용했습니다. 요약 문항 L1-16은 원문에 같은 물건이 전체 이름과 짧은 이름으로 모두 나와, 두 이름을 모두 인정했습니다.

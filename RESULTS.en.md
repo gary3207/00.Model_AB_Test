@@ -12,9 +12,9 @@ Every table follows the leaderboard order. Scores are `passed/attempted` out of 
 
 | Rank | Configuration | Effort | Engine | Coding | Reasoning | Summary | Classification | Overall | Total time | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | xhigh | Anthropic Cloud | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21 min | 136.2 ‡ |
-| 🥈 | Claude Opus 5.6 (high) | high | Anthropic Cloud | 53/53 | 40/40 | 14/15 | 15/15 | **122/123** | 15 min | 67.7 ‡ |
-| 🥉 | Claude Opus 5.6 (medium) | medium | Anthropic Cloud | 53/53 | 39/40 | 14/15 | 15/15 | **121/123** | 13 min | 63.7 ‡ |
+| 🥇 | Claude Opus 5.6 (high) | high | Anthropic Cloud | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 15 min | 67.7 ‡ |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | xhigh | Anthropic Cloud | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21 min | 136.2 ‡ |
+| 🥉 | Claude Opus 5.6 (medium) | medium | Anthropic Cloud | 53/53 | 39/40 | 15/15 | 15/15 | **122/123** | 13 min | 63.7 ‡ |
 | 4 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 5 h 29 min | 46.1 |
 | 5 | Mistral 5 Nano | max | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8 h 58 min | 78.6 |
 | 6 | Claude Haiku 5.5 (high) | high | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 42 min | 179.7 ‡ |
@@ -26,8 +26,8 @@ Every table follows the leaderboard order. Scores are `passed/attempted` out of 
 | 12 | Claude Sonnet 5.6 (medium) | medium | Anthropic Cloud | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11 min | 103.5 ‡ |
 | 13 | Mistral 5 Flash | max | llama.cpp | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
 | 14 | Qwen3.8 Flash Next | xhigh | llama.cpp | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
-| 15 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8 h 54 min | 95.1 |
-| 16 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25 min | 37.9 ‡ |
+| 15 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
+| 16 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
 
 ## Scores by difficulty
@@ -36,9 +36,9 @@ L1 is the easiest level and L5 the hardest.
 
 | Rank | Configuration | Engine | L1 | L2 | L3 | L4 | L5 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 38/38 |
-| 🥈 | Claude Opus 5.6 (high) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 23/23 | 38/38 |
-| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 23/24 | 23/23 | 38/38 |
+| 🥇 | Claude Opus 5.6 (high) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 38/38 |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 38/38 |
+| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 18/18 | 20/20 | 23/24 | 23/23 | 38/38 |
 | 4 | Muse Glimmer 1.5 | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 37/38 |
 | 5 | Mistral 5 Nano | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 36/38 |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
@@ -50,16 +50,16 @@ L1 is the easiest level and L5 the hardest.
 | 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 20/23 | 34/38 |
 | 13 | Mistral 5 Flash | llama.cpp | 17/18 | 17/20 | 22/24 | 21/23 | 37/38 |
 | 14 | Qwen3.8 Flash Next | llama.cpp | 18/18 | 17/20 | 22/24 | 23/23 | 33/38 |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 16/18 | 18/20 | 23/24 | 21/23 | 24/38 |
-| 16 | GPT-6 Luna | OpenAI Cloud | 17/18 | 18/20 | 22/24 | 20/23 | 21/38 |
+| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 17/18 | 18/20 | 23/24 | 21/23 | 24/38 |
+| 16 | GPT-6 Luna | OpenAI Cloud | 18/18 | 18/20 | 22/24 | 20/23 | 21/38 |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
 
 ## Speed and memory
 
 | Rank | Configuration | tok/s | Total time | Server RSS | System wired | Memory reading |
 | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | 136.2 ‡ | 21 min (123 questions) | — | — | — |
-| 🥈 | Claude Opus 5.6 (high) | 67.7 ‡ | 15 min (123 questions) | — | — | — |
+| 🥇 | Claude Opus 5.6 (high) | 67.7 ‡ | 15 min (123 questions) | — | — | — |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | 136.2 ‡ | 21 min (123 questions) | — | — | — |
 | 🥉 | Claude Opus 5.6 (medium) | 63.7 ‡ | 13 min (123 questions) | — | — | — |
 | 4 | Muse Glimmer 1.5 | 46.1 | 5 h 29 min (123 questions) | 39.2 GiB (7.7%) | 41.9 GiB (8.2%) | Peak during run |
 | 5 | Mistral 5 Nano | 78.6 | 8 h 58 min (123 questions) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | Peak during run |
@@ -85,8 +85,8 @@ L1 is the easiest level and L5 the hardest.
 
 | Rank | Configuration | Quantization | Engine build | Context | Output cap | Reasoning effort |
 | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | — | Anthropic Cloud | — | 128,000 | xhigh |
-| 🥈 | Claude Opus 5.6 (high) | — | Anthropic Cloud | — | 128,000 | high |
+| 🥇 | Claude Opus 5.6 (high) | — | Anthropic Cloud | — | 128,000 | high |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | — | Anthropic Cloud | — | 128,000 | xhigh |
 | 🥉 | Claude Opus 5.6 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
 | 4 | Muse Glimmer 1.5 | UD-Q4_K_XL | llama.cpp b13494 | 1,000,192 | 393,216 | xhigh |
 | 5 | Mistral 5 Nano | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
@@ -112,7 +112,7 @@ L1 is the easiest level and L5 the hardest.
 <details>
 <summary><b>L1 · Easy</b> (18 questions)</summary>
 
-| ID | Area | What it tests | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1-01 | Coding | Count the minimum number of six-slot boxes needed for the seedlings. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L1-02 | Coding | Remove one exact temporary prefix without changing the rest of the string. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -129,7 +129,7 @@ L1 is the easiest level and L5 the hardest.
 | L1-13 | Summary | Extract confirmed event details from the latest notice and leave the fee unresolved. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L1-14 | Classification | Classify returns as pending, on time, or late from the due and return dates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L1-15 | Summary | Summarize the actual cause, repair, and observed outcome of an umbrella fault. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-16 | Summary | Separate completed work from the handoff task and identify where its supplies are kept. | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| L1-16 | Summary | Separate completed work from the handoff task and identify where its supplies are kept. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | L1-17 | Classification | Classify lost-property messages as handing in a found item, looking up one's own item, or other. | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
 | L1-18 | Classification | Classify replies to walk invitations as accepted, declined, or undecided. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
 
@@ -138,7 +138,7 @@ L1 is the easiest level and L5 the hardest.
 <details>
 <summary><b>L2 · Lower intermediate</b> (20 questions)</summary>
 
-| ID | Area | What it tests | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L2-01 | Coding | Normalize spaces and tabs only, discarding empty entries and later duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
 | L2-02 | Coding | Build a top-ranked shortlist that includes all ties at the cutoff. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
@@ -166,7 +166,7 @@ L1 is the easiest level and L5 the hardest.
 <details>
 <summary><b>L3 · Intermediate</b> (24 questions)</summary>
 
-| ID | Area | What it tests | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L3-01 | Coding | Simulate locker operations with expiration boundaries and ordered same-time events. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | L3-02 | Coding | Apply label replacements atomically only if all resulting labels are unique. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -198,7 +198,7 @@ L1 is the easiest level and L5 the hardest.
 <details>
 <summary><b>L4 · Upper intermediate</b> (23 questions)</summary>
 
-| ID | Area | What it tests | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L4-01 | Coding | Find the bin containing the kth ballot in a branching ledger version. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
 | L4-02 | Coding | Price FIFO shipments and trailing-item returns using the original ledger positions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
@@ -229,7 +229,7 @@ L1 is the easiest level and L5 the hardest.
 <details open>
 <summary><b>L5 · Hard</b> (38 questions)</summary>
 
-| ID | Area | What it tests | Sonnet xhigh | Opus high | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L5-01 | Coding | Partition readings into exactly k length-bounded segments to minimize the worst error. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 | L5-02 | Coding | Select effective corrections at a business coordinate and a historical toggle state. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
@@ -282,9 +282,9 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 
 | Rank | Configuration | Engine | Passed | Wrong answer | Format error | No answer | Total failed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
-| 🥈 | Claude Opus 5.6 (high) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
-| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 121/123 | 2 | 0 | 0 | **2** |
+| 🥇 | Claude Opus 5.6 (high) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
+| 🥉 | Claude Opus 5.6 (medium) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
 | 4 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
 | 5 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
@@ -296,25 +296,15 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
 | 13 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
 | 14 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
-| 16 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
+| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 16 | GPT-6 Luna | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
 | 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 <details>
-<summary><b>Claude Opus 5.6 (high)</b> · Anthropic Cloud · 1 failed</summary>
+<summary><b>Claude Opus 5.6 (medium)</b> · Anthropic Cloud · 1 failed</summary>
 
 | Question | Area | Type | Cause |
 | --- | --- | --- | --- |
-| L1-16 | Summary | Wrong answer | The task and storage place were right, but the item was given by the shorter name used later in the note instead of its full name. |
-
-</details>
-
-<details>
-<summary><b>Claude Opus 5.6 (medium)</b> · Anthropic Cloud · 2 failed</summary>
-
-| Question | Area | Type | Cause |
-| --- | --- | --- | --- |
-| L1-16 | Summary | Wrong answer | The task and storage place were right, but the item was given by the shorter name used later in the note instead of its full name. |
 | L3-12 | Reasoning | Wrong answer | It queued the job that had just run ahead of one arriving at the same moment, so the later slices and completion order were wrong. |
 
 </details>
@@ -467,11 +457,10 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 </details>
 
 <details>
-<summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 21 failed</summary>
+<summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 20 failed</summary>
 
 | Question | Area | Type | Cause |
 | --- | --- | --- | --- |
-| L1-16 | Summary | Wrong answer | The task and storage place were right, but the item was given by the shorter name used later in the note instead of its full name. |
 | L1-18 | Classification | Format error | All judgments were right, but it wrote rule IDs and item numbers instead of labels and rule IDs. |
 | L2-19 | Classification | Wrong answer | Returned four results for five requests, with none classified as a cancellation. |
 | L2-20 | Classification | Wrong answer | Used item names as labels and applied the unopened-food rule to an item with an opened piece. |
@@ -496,11 +485,10 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 </details>
 
 <details>
-<summary><b>GPT-6 Luna</b> · OpenAI Cloud · 25 failed</summary>
+<summary><b>GPT-6 Luna</b> · OpenAI Cloud · 24 failed</summary>
 
 | Question | Area | Type | Cause |
 | --- | --- | --- | --- |
-| L1-16 | Summary | Wrong answer | The task and storage place were right, but the item was given by the shorter name used later in the note instead of its full name. |
 | L2-01 | Coding | Wrong answer | Removed newlines and non-breaking spaces, although only spaces and tabs should be normalized. (4 of 5 tests passed) |
 | L2-19 | Classification | Format error | All five rules were right, but the rule ID was also written in place of the label. |
 | L3-12 | Reasoning | Wrong answer | All execution slices were right, but two jobs were swapped in the completion order. |
@@ -568,4 +556,4 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 
 </details>
 
-In classification questions, an answer that used only the bare item names (such as 가, ①, a, or 1) in order as labels passes when the rules and all other values are right, because “label” could be read either way. The same rule applies to every configuration.
+In classification questions, an answer that used only the bare item names (such as 가, ①, a, or 1) in order as labels passes when the rules and all other values are right, because “label” could be read either way. The same rule applies to every configuration. In summary question L1-16, the source text uses both a full and a short name for the same item, so either name is accepted.
