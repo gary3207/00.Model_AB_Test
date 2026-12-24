@@ -2,7 +2,7 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험
 
-Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정합니다. 비교를 위해 클라우드 모델 Claude Haiku 5.5와 GPT-6 Luna도 같은 문제로 측정했습니다.
+Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정합니다. 비교를 위해 클라우드 모델 Claude Sonnet 5.6, Claude Haiku 5.5, GPT-6 Luna도 같은 문제로 측정했습니다.
 
 ## 시험 결과
 
@@ -17,11 +17,12 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 5 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 6 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **118** / 123 | 34분 | 198.4 ‡ | — |
 | 7 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
-| 8 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
-| 9 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
-| 10 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **98** / 123 | 25분 | 37.9 ‡ | — |
-| 11 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
-| 12 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **52** / 56 | 8시간 29분 | 58.7 | 132.7 GiB (25.9%) |
+| 8 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **115** / 123 | 11분 | 103.5 ‡ | — |
+| 9 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
+| 10 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 11 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **98** / 123 | 25분 | 37.9 ‡ | — |
+| 12 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
+| 13 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **52** / 56 | 8시간 29분 | 58.7 | 132.7 GiB (25.9%) |
 
 통과 문항이 많은 순서이고, 같으면 총 소요시간이 짧은 쪽, 그다음은 tok/s가 빠른 쪽이 위입니다. 메모리는 서버 프로세스가 차지한 RSS와 전체 512 GiB 대비 비율입니다. 총 소요시간은 푼 문항의 응답 시간 합이며, 모델을 불러오는 시간과 수동으로 중단한 DeepSeek의 L5-23은 뺐습니다. 추론 강도는 모델에 보낸 설정값이며, 모델마다 이름과 의미가 달라 그대로 비교할 수는 없습니다. ‡는 클라우드 모델로, 대기와 네트워크 시간이 포함된 속도라 로컬 모델의 생성 속도와 직접 비교할 수 없습니다.
 
@@ -34,17 +35,18 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 순위 | 모델 | 추론 강도 | 엔진 | LoRA | DFlash | 통과 / 푼 문항 | 총 소요시간 | tok/s | 메모리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
-| 🥈 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **121** / 123 | 34분 | 198.4 ‡ | — |
-| 🥉 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **121** / 123 | 42분 | 179.7 ‡ | — |
-| 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5시간 29분 | 46.1 | 39.2 GiB (7.7%) |
-| 5 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
-| 6 | **Claude Haiku 5.5** | xhigh | Anthropic Cloud | — | — | **120** / 123 | 59분 | 194.2 ‡ | — |
-| 7 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
-| 8 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
-| 9 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **108** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
-| 10 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **101** / 123 | 25분 | 37.9 ‡ | — |
-| 11 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
-| 12 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **52** / 56 | 8시간 29분 | 58.7 | 132.7 GiB (25.9%) |
+| 🥈 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 11분 | 103.5 ‡ | — |
+| 🥉 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **121** / 123 | 34분 | 198.4 ‡ | — |
+| 4 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **121** / 123 | 42분 | 179.7 ‡ | — |
+| 5 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5시간 29분 | 46.1 | 39.2 GiB (7.7%) |
+| 6 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
+| 7 | **Claude Haiku 5.5** | xhigh | Anthropic Cloud | — | — | **120** / 123 | 59분 | 194.2 ‡ | — |
+| 8 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
+| 9 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
+| 10 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **108** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 11 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **101** / 123 | 25분 | 37.9 ‡ | — |
+| 12 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
+| 13 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **52** / 56 | 8시간 29분 | 58.7 | 132.7 GiB (25.9%) |
 
 ### 오픈웨이트 모델 순위
 
@@ -89,11 +91,12 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 5 | Muse Glimmer 1.5 + DFlash | llama.cpp | 119/123 | 3 | 0 | 1 | **4** |
 | 6 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
 | 7 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
-| 8 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
-| 9 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
-| 10 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
-| 11 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
-| 12 | Qwen3.8 Flash Next | llama.cpp | 52/56 | 1 | 0 | 3 | **4** |
+| 8 | Claude Sonnet 5.6 | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
+| 9 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 10 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
+| 11 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
+| 12 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
+| 13 | Qwen3.8 Flash Next | llama.cpp | 52/56 | 1 | 0 | 3 | **4** |
 
 ### 영역별 점수
 
@@ -108,10 +111,11 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 5 | Muse Glimmer 1.5 + DFlash | xhigh | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 5시간 1분 | 79.9 |
 | 6 | Claude Haiku 5.5 (medium) | medium | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34분 | 198.4 ‡ |
 | 7 | DeepSeek V4.1 Flash 12.14 | max | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7시간 58분 | 44.4 |
-| 8 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11시간 36분 | 31.3 |
-| 9 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8시간 54분 | 95.1 |
-| 10 | GPT-6 Luna | medium | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25분 | 37.9 ‡ |
-| 11 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1시간 16분 | 361.8 |
+| 8 | Claude Sonnet 5.6 | medium | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11분 | 103.5 ‡ |
+| 9 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11시간 36분 | 31.3 |
+| 10 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 8시간 54분 | 95.1 |
+| 11 | GPT-6 Luna | medium | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 25분 | 37.9 ‡ |
+| 12 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1시간 16분 | 361.8 |
 
 ### 자세히 보기
 
@@ -142,7 +146,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 - **장비:** Mac Studio M5 Ultra, 통합 메모리 512 GiB
 - **풀이:** 문항마다 새 대화에서 도구 없이 한 번만 풉니다. 로컬 모델은 temperature 0, seed 42입니다.
-- **클라우드 모델:** Claude Haiku 5.5는 Anthropic 구독, GPT-6 Luna는 OpenAI 구독으로 호출했습니다. temperature와 seed는 지정하지 않았고, 구독 호출에 필요한 한 줄짜리 기본 시스템 문구가 함께 들어갔습니다. 측정 요청에는 정답이나 채점 테스트를 넣지 않았습니다.
+- **클라우드 모델:** Claude Sonnet 5.6과 Haiku 5.5는 Anthropic 구독, GPT-6 Luna는 OpenAI 구독으로 호출했습니다. temperature와 seed는 지정하지 않았고, 구독 호출에 필요한 한 줄짜리 기본 시스템 문구가 함께 들어갔습니다. 측정 요청에는 정답이나 채점 테스트를 넣지 않았습니다.
 - **합산:** 문항을 나눠 실행한 구성은 겹치는 문항 없이 결과를 더했습니다.
 - **해석:** 한 번씩만 풀었으므로 1~2문항 차이는 우연일 수 있습니다. 구성마다 출력 한도와 문맥 길이도 조금씩 다릅니다.
 
