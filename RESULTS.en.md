@@ -19,16 +19,17 @@ Every table follows the leaderboard order. Scores are `passed/attempted` out of 
 | 5 | Mistral 5 Nano | max | llama.cpp | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8 h 58 min | 78.6 |
 | 6 | Claude Haiku 5.5 (high) | high | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 42 min | 179.7 ‡ |
 | 7 | Claude Haiku 5.5 (xhigh) | xhigh | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 59 min | 194.2 ‡ |
-| 8 | Muse Glimmer 1.5 + DFlash | xhigh | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 5 h 1 min | 79.9 |
-| 9 | Claude Sonnet 5.6 (high) | high | Anthropic Cloud | 50/53 | 40/40 | 15/15 | 13/15 | **118/123** | 14 min | 116.6 ‡ |
-| 10 | Claude Haiku 5.5 (medium) | medium | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34 min | 198.4 ‡ |
-| 11 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7 h 58 min | 44.4 |
-| 12 | Claude Sonnet 5.6 (medium) | medium | Anthropic Cloud | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11 min | 103.5 ‡ |
-| 13 | Mistral 5 Flash | max | llama.cpp | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
-| 14 | Qwen3.8 Flash Next | xhigh | llama.cpp | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
-| 15 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
-| 16 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
-| 17 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
+| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | xhigh | muse-inference | 51/53 | 38/40 | 15/15 | 15/15 | **119/123** | 2 h 43 min | 108.3 ‡ |
+| 9 | Muse Glimmer 1.5 + DFlash | xhigh | llama.cpp | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 5 h 1 min | 79.9 |
+| 10 | Claude Sonnet 5.6 (high) | high | Anthropic Cloud | 50/53 | 40/40 | 15/15 | 13/15 | **118/123** | 14 min | 116.6 ‡ |
+| 11 | Claude Haiku 5.5 (medium) | medium | Anthropic Cloud | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34 min | 198.4 ‡ |
+| 12 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7 h 58 min | 44.4 |
+| 13 | Claude Sonnet 5.6 (medium) | medium | Anthropic Cloud | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11 min | 103.5 ‡ |
+| 14 | Mistral 5 Flash | max | llama.cpp | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
+| 15 | Qwen3.8 Flash Next | xhigh | llama.cpp | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
+| 16 | Qwen4 35B A3B + LoRA | xhigh | llama.cpp | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
+| 17 | GPT-6 Luna | medium | OpenAI Cloud | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
+| 18 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
 
 ## Scores by difficulty
 
@@ -43,16 +44,17 @@ L1 is the easiest level and L5 the hardest.
 | 5 | Mistral 5 Nano | llama.cpp | 17/18 | 20/20 | 24/24 | 23/23 | 36/38 |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
 | 7 | Claude Haiku 5.5 (xhigh) | Anthropic Cloud | 18/18 | 20/20 | 24/24 | 22/23 | 35/38 |
-| 8 | Muse Glimmer 1.5 + DFlash | llama.cpp | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
-| 9 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 22/23 | 35/38 |
-| 10 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 17/18 | 19/20 | 24/24 | 22/23 | 36/38 |
-| 11 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 18/18 | 20/20 | 24/24 | 21/23 | 35/38 |
-| 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 20/23 | 34/38 |
-| 13 | Mistral 5 Flash | llama.cpp | 17/18 | 17/20 | 22/24 | 21/23 | 37/38 |
-| 14 | Qwen3.8 Flash Next | llama.cpp | 18/18 | 17/20 | 22/24 | 23/23 | 33/38 |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 17/18 | 18/20 | 23/24 | 21/23 | 24/38 |
-| 16 | GPT-6 Luna | OpenAI Cloud | 18/18 | 18/20 | 22/24 | 20/23 | 21/38 |
-| 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
+| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | muse-inference | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
+| 9 | Muse Glimmer 1.5 + DFlash | llama.cpp | 18/18 | 20/20 | 24/24 | 23/23 | 34/38 |
+| 10 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 22/23 | 35/38 |
+| 11 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 17/18 | 19/20 | 24/24 | 22/23 | 36/38 |
+| 12 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 18/18 | 20/20 | 24/24 | 21/23 | 35/38 |
+| 13 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 20/23 | 34/38 |
+| 14 | Mistral 5 Flash | llama.cpp | 17/18 | 17/20 | 22/24 | 21/23 | 37/38 |
+| 15 | Qwen3.8 Flash Next | llama.cpp | 18/18 | 17/20 | 22/24 | 23/23 | 33/38 |
+| 16 | Qwen4 35B A3B + LoRA | llama.cpp | 17/18 | 18/20 | 23/24 | 21/23 | 24/38 |
+| 17 | GPT-6 Luna | OpenAI Cloud | 18/18 | 18/20 | 22/24 | 20/23 | 21/38 |
+| 18 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
 
 ## Speed and memory
 
@@ -65,16 +67,17 @@ L1 is the easiest level and L5 the hardest.
 | 5 | Mistral 5 Nano | 78.6 | 8 h 58 min (123 questions) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | Peak during run |
 | 6 | Claude Haiku 5.5 (high) | 179.7 ‡ | 42 min (123 questions) | — | — | — |
 | 7 | Claude Haiku 5.5 (xhigh) | 194.2 ‡ | 59 min (123 questions) | — | — | — |
-| 8 | Muse Glimmer 1.5 + DFlash | 79.9 | 5 h 1 min (123 questions) | 40.9 GiB (8.0%) | 43.0 GiB (8.4%) | Peak during run |
-| 9 | Claude Sonnet 5.6 (high) | 116.6 ‡ | 14 min (123 questions) | — | — | — |
-| 10 | Claude Haiku 5.5 (medium) | 198.4 ‡ | 34 min (123 questions) | — | — | — |
-| 11 | DeepSeek V4.1 Flash 12.14 | 44.4 | 7 h 58 min (123 questions) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | Peak during run |
-| 12 | Claude Sonnet 5.6 (medium) | 103.5 ‡ | 11 min (123 questions) | — | — | — |
-| 13 | Mistral 5 Flash | 31.3 | 11 h 36 min (123 questions) | 238.4 GiB (46.6%) | 241.5 GiB (47.2%) | Peak during run |
-| 14 | Qwen3.8 Flash Next | 58.4 | 18 h 32 min (123 questions) | 162.7 GiB (31.8%) | 140.7 GiB (27.5%) | Peak during run |
-| 15 | Qwen4 35B A3B + LoRA | 95.1 | 8 h 54 min (123 questions) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | Peak during run |
-| 16 | GPT-6 Luna | 37.9 ‡ | 25 min (123 questions) | — | — | — |
-| 17 | Qwen4 35B A3B + LoRA + DFlash | 361.8 | 1 h 16 min (123 questions) | 15.8 GiB (3.1%) | 46.1 GiB (9.0%) | Peak during run |
+| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | 108.3 ‡ | 2 h 43 min (123 questions) | — | — | — |
+| 9 | Muse Glimmer 1.5 + DFlash | 79.9 | 5 h 1 min (123 questions) | 40.9 GiB (8.0%) | 43.0 GiB (8.4%) | Peak during run |
+| 10 | Claude Sonnet 5.6 (high) | 116.6 ‡ | 14 min (123 questions) | — | — | — |
+| 11 | Claude Haiku 5.5 (medium) | 198.4 ‡ | 34 min (123 questions) | — | — | — |
+| 12 | DeepSeek V4.1 Flash 12.14 | 44.4 | 7 h 58 min (123 questions) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | Peak during run |
+| 13 | Claude Sonnet 5.6 (medium) | 103.5 ‡ | 11 min (123 questions) | — | — | — |
+| 14 | Mistral 5 Flash | 31.3 | 11 h 36 min (123 questions) | 238.4 GiB (46.6%) | 241.5 GiB (47.2%) | Peak during run |
+| 15 | Qwen3.8 Flash Next | 58.4 | 18 h 32 min (123 questions) | 162.7 GiB (31.8%) | 140.7 GiB (27.5%) | Peak during run |
+| 16 | Qwen4 35B A3B + LoRA | 95.1 | 8 h 54 min (123 questions) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | Peak during run |
+| 17 | GPT-6 Luna | 37.9 ‡ | 25 min (123 questions) | — | — | — |
+| 18 | Qwen4 35B A3B + LoRA + DFlash | 361.8 | 1 h 16 min (123 questions) | 15.8 GiB (3.1%) | 46.1 GiB (9.0%) | Peak during run |
 
 - **tok/s:** median decode speed per question. ‡ is output tokens divided by total response time. Models split text into tokens differently, so equal speeds need not mean equal amounts of text.
 - **Total time:** sum of response times per question; excludes model loading. DeepSeek's L5-23 was stopped manually and is left out of time and speed figures.
@@ -92,16 +95,17 @@ L1 is the easiest level and L5 the hardest.
 | 5 | Mistral 5 Nano | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
 | 6 | Claude Haiku 5.5 (high) | — | Anthropic Cloud | — | 128,000 | high |
 | 7 | Claude Haiku 5.5 (xhigh) | — | Anthropic Cloud | — | 128,000 | xhigh |
-| 8 | Muse Glimmer 1.5 + DFlash | UD-Q4_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | xhigh |
-| 9 | Claude Sonnet 5.6 (high) | — | Anthropic Cloud | — | 128,000 | high |
-| 10 | Claude Haiku 5.5 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
-| 11 | DeepSeek V4.1 Flash 12.14 | UD-Q2_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | max |
-| 12 | Claude Sonnet 5.6 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
-| 13 | Mistral 5 Flash | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
-| 14 | Qwen3.8 Flash Next | Q8_0 | llama.cpp b13146 | 262,144 | 261,414–261,922 | xhigh |
-| 15 | Qwen4 35B A3B + LoRA | Q4_K_M | llama.cpp b13146 | 524,288 | 393,216 | xhigh |
-| 16 | GPT-6 Luna | — | OpenAI Cloud | — | Not set | medium |
-| 17 | Qwen4 35B A3B + LoRA + DFlash | Q4_K_M | Splash 1.8.1 | 1,000,000 | 393,216 | xhigh |
+| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | INT4 · KV 4bit | muse-inference 0.1.0rc7 | 1,000,000 | 393,216 | xhigh |
+| 9 | Muse Glimmer 1.5 + DFlash | UD-Q4_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | xhigh |
+| 10 | Claude Sonnet 5.6 (high) | — | Anthropic Cloud | — | 128,000 | high |
+| 11 | Claude Haiku 5.5 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
+| 12 | DeepSeek V4.1 Flash 12.14 | UD-Q2_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | max |
+| 13 | Claude Sonnet 5.6 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
+| 14 | Mistral 5 Flash | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
+| 15 | Qwen3.8 Flash Next | Q8_0 | llama.cpp b13146 | 262,144 | 261,414–261,922 | xhigh |
+| 16 | Qwen4 35B A3B + LoRA | Q4_K_M | llama.cpp b13146 | 524,288 | 393,216 | xhigh |
+| 17 | GPT-6 Luna | — | OpenAI Cloud | — | Not set | medium |
+| 18 | Qwen4 35B A3B + LoRA + DFlash | Q4_K_M | Splash 1.8.1 | 1,000,000 | 393,216 | xhigh |
 
 `medium`, `xhigh`, and `max` are the setting names each model accepts; across models they do not mean equal amounts of reasoning. Splash can give different answers when rerun with the same settings.
 
@@ -112,163 +116,163 @@ L1 is the easiest level and L5 the hardest.
 <details>
 <summary><b>L1 · Easy</b> (18 questions)</summary>
 
-| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1-01 | Coding | Count the minimum number of six-slot boxes needed for the seedlings. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-02 | Coding | Remove one exact temporary prefix without changing the rest of the string. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-03 | Coding | Count non-null readings, matching SQL `COUNT(column)`. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-04 | Coding | Map symbols to legend names while preserving order and duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-05 | Coding | Sort integer offsets numerically without dropping duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-06 | Coding | Apply indexed label replacements in the order received. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-07 | Reasoning | Count comparisons per call in a linear search that stops on the first match. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-08 | Reasoning | Predict the serialized values after mutating a list shared by two variables. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-09 | Reasoning | Find the regression input that exposes a strict versus inclusive boundary. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-10 | Reasoning | Count UTF-8 bytes in phrases containing Hangul, Latin letters, and spaces. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-11 | Coding | Count all `ABA` occurrences, including overlaps. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-12 | Reasoning | Distinguish true, false, and undetermined claims from a one-way implication. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L1-13 | Summary | Extract confirmed event details from the latest notice and leave the fee unresolved. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-14 | Classification | Classify returns as pending, on time, or late from the due and return dates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-15 | Summary | Summarize the actual cause, repair, and observed outcome of an umbrella fault. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L1-16 | Summary | Separate completed work from the handoff task and identify where its supplies are kept. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L1-17 | Classification | Classify lost-property messages as handing in a found item, looking up one's own item, or other. | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
-| L1-18 | Classification | Classify replies to walk invitations as accepted, declined, or undecided. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer muse | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L1-01 | Coding | Count the minimum number of six-slot boxes needed for the seedlings. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-02 | Coding | Remove one exact temporary prefix without changing the rest of the string. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-03 | Coding | Count non-null readings, matching SQL `COUNT(column)`. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-04 | Coding | Map symbols to legend names while preserving order and duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-05 | Coding | Sort integer offsets numerically without dropping duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-06 | Coding | Apply indexed label replacements in the order received. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-07 | Reasoning | Count comparisons per call in a linear search that stops on the first match. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-08 | Reasoning | Predict the serialized values after mutating a list shared by two variables. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-09 | Reasoning | Find the regression input that exposes a strict versus inclusive boundary. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-10 | Reasoning | Count UTF-8 bytes in phrases containing Hangul, Latin letters, and spaces. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-11 | Coding | Count all `ABA` occurrences, including overlaps. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-12 | Reasoning | Distinguish true, false, and undetermined claims from a one-way implication. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L1-13 | Summary | Extract confirmed event details from the latest notice and leave the fee unresolved. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-14 | Classification | Classify returns as pending, on time, or late from the due and return dates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-15 | Summary | Summarize the actual cause, repair, and observed outcome of an umbrella fault. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L1-16 | Summary | Separate completed work from the handoff task and identify where its supplies are kept. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L1-17 | Classification | Classify lost-property messages as handing in a found item, looking up one's own item, or other. | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ |
+| L1-18 | Classification | Classify replies to walk invitations as accepted, declined, or undecided. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
 
 </details>
 
 <details>
 <summary><b>L2 · Lower intermediate</b> (20 questions)</summary>
 
-| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L2-01 | Coding | Normalize spaces and tabs only, discarding empty entries and later duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L2-02 | Coding | Build a top-ranked shortlist that includes all ties at the cutoff. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| L2-03 | Coding | Count readings from a finite periodic schedule in each half-open query window. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
-| L2-04 | Coding | Apply settings edits where a null edit means deletion and other values are preserved. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-05 | Coding | Round signed adjustments per line, then aggregate them. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-06 | Coding | Find the last consecutively acknowledged page despite duplicates and gaps. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-07 | Coding | Map label numbers to coordinates in an alternating-direction grid. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| L2-08 | Reasoning | Compare how outer-join predicate placement changes team rows and aggregates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-09 | Reasoning | Find a minimal regression suite for two faulty literal-prefix implementations. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-10 | Reasoning | Trace editor values after a shallow copy and nested-list mutations. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-11 | Reasoning | Count test-function calls under lazy and eager evaluation. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-12 | Reasoning | Trace receipts from version-checked updates processed sequentially. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-13 | Coding | Read ragged rows by column while preserving explicit null cells. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-14 | Reasoning | Find conditional probabilities under two sampling schemes as reduced fractions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L2-15 | Summary | Summarize confirmed attendance, waiting list, and pending expansion after corrections. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-16 | Classification | Classify bikes using prioritized brake, pressure, and reservation rules. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| L2-17 | Summary | Separate shared map feedback, reviewer-specific observations, and proposals. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L2-18 | Summary | Summarize missing props, reshipment ownership, and any unresolved date. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L2-19 | Classification | Distinguish booking inquiries from action requests after honoring retractions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
-| L2-20 | Classification | Classify leftover food using owner instructions and packaging exceptions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer muse | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L2-01 | Coding | Normalize spaces and tabs only, discarding empty entries and later duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L2-02 | Coding | Build a top-ranked shortlist that includes all ties at the cutoff. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| L2-03 | Coding | Count readings from a finite periodic schedule in each half-open query window. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ |
+| L2-04 | Coding | Apply settings edits where a null edit means deletion and other values are preserved. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-05 | Coding | Round signed adjustments per line, then aggregate them. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-06 | Coding | Find the last consecutively acknowledged page despite duplicates and gaps. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-07 | Coding | Map label numbers to coordinates in an alternating-direction grid. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| L2-08 | Reasoning | Compare how outer-join predicate placement changes team rows and aggregates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-09 | Reasoning | Find a minimal regression suite for two faulty literal-prefix implementations. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-10 | Reasoning | Trace editor values after a shallow copy and nested-list mutations. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-11 | Reasoning | Count test-function calls under lazy and eager evaluation. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-12 | Reasoning | Trace receipts from version-checked updates processed sequentially. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-13 | Coding | Read ragged rows by column while preserving explicit null cells. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-14 | Reasoning | Find conditional probabilities under two sampling schemes as reduced fractions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L2-15 | Summary | Summarize confirmed attendance, waiting list, and pending expansion after corrections. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-16 | Classification | Classify bikes using prioritized brake, pressure, and reservation rules. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| L2-17 | Summary | Separate shared map feedback, reviewer-specific observations, and proposals. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L2-18 | Summary | Summarize missing props, reshipment ownership, and any unresolved date. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L2-19 | Classification | Distinguish booking inquiries from action requests after honoring retractions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ | ❌ |
+| L2-20 | Classification | Classify leftover food using owner instructions and packaging exceptions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ |
 
 </details>
 
 <details>
 <summary><b>L3 · Intermediate</b> (24 questions)</summary>
 
-| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L3-01 | Coding | Simulate locker operations with expiration boundaries and ordered same-time events. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-02 | Coding | Apply label replacements atomically only if all resulting labels are unique. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-03 | Coding | Find the shortest contiguous interval meeting both the quantity and inspection conditions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-04 | Coding | Group interleaved logs per channel using mode and time-gap rules. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-05 | Coding | Look up historical prices using both effective time and revision order. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-06 | Coding | Process compressed credit and debit runs, rejecting individual out-of-bounds updates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-07 | Coding | Process work subject to per-node capacities and route the remainder up a tree. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-08 | Coding | Allocate inventory to color-specific requests before color-agnostic ones. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-09 | Reasoning | Select regression tests that distinguish independent notification-throttling mutants. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-10 | Reasoning | Trace aliasing after a shallow copy and evaluate alternatives for an independent snapshot. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-11 | Reasoning | Trace how join filters and nulls affect per-site counts, aggregates, and absent rows. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-12 | Reasoning | Trace a time-sliced queue where arrivals at the boundary precede requeueing. | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L3-13 | Reasoning | Evaluate route fares when consecutive rails must alternate colors. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-14 | Reasoning | Trace cache hits, physical reads, and LRU state with prefetching. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L3-15 | Coding | Remove qualifying color runs simultaneously per round and record deletion counts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-16 | Coding | Split joined fragments into fields while respecting quoting and escaping. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
-| L3-17 | Reasoning | Count distinct read/write interleavings by observed and final values. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L3-18 | Reasoning | Enumerate membership totals consistent with overlapping club counts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-19 | Summary | Summarize the approved library pilot, corrected counts, and unresolved decision. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-20 | Classification | Classify lockers using prioritized staff locks, valid sensor counts, disagreement, and thresholds. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| L3-21 | Summary | Separate observed broadcast symptoms, the workaround, and the unconfirmed root cause. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| L3-22 | Summary | Summarize approvals, dependencies, and next actions for printing and online publication. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L3-23 | Classification | Classify claims as entailed, contradicted, or undetermined by workshop facts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| L3-24 | Classification | Classify pickup messages while updating the visit state sequentially. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer muse | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L3-01 | Coding | Simulate locker operations with expiration boundaries and ordered same-time events. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-02 | Coding | Apply label replacements atomically only if all resulting labels are unique. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-03 | Coding | Find the shortest contiguous interval meeting both the quantity and inspection conditions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-04 | Coding | Group interleaved logs per channel using mode and time-gap rules. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-05 | Coding | Look up historical prices using both effective time and revision order. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-06 | Coding | Process compressed credit and debit runs, rejecting individual out-of-bounds updates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-07 | Coding | Process work subject to per-node capacities and route the remainder up a tree. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-08 | Coding | Allocate inventory to color-specific requests before color-agnostic ones. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-09 | Reasoning | Select regression tests that distinguish independent notification-throttling mutants. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-10 | Reasoning | Trace aliasing after a shallow copy and evaluate alternatives for an independent snapshot. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-11 | Reasoning | Trace how join filters and nulls affect per-site counts, aggregates, and absent rows. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-12 | Reasoning | Trace a time-sliced queue where arrivals at the boundary precede requeueing. | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L3-13 | Reasoning | Evaluate route fares when consecutive rails must alternate colors. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-14 | Reasoning | Trace cache hits, physical reads, and LRU state with prefetching. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L3-15 | Coding | Remove qualifying color runs simultaneously per round and record deletion counts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-16 | Coding | Split joined fragments into fields while respecting quoting and escaping. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ |
+| L3-17 | Reasoning | Count distinct read/write interleavings by observed and final values. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L3-18 | Reasoning | Enumerate membership totals consistent with overlapping club counts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-19 | Summary | Summarize the approved library pilot, corrected counts, and unresolved decision. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-20 | Classification | Classify lockers using prioritized staff locks, valid sensor counts, disagreement, and thresholds. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| L3-21 | Summary | Separate observed broadcast symptoms, the workaround, and the unconfirmed root cause. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| L3-22 | Summary | Summarize approvals, dependencies, and next actions for printing and online publication. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L3-23 | Classification | Classify claims as entailed, contradicted, or undetermined by workshop facts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
+| L3-24 | Classification | Classify pickup messages while updating the visit state sequentially. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 </details>
 
 <details>
 <summary><b>L4 · Upper intermediate</b> (23 questions)</summary>
 
-| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L4-01 | Coding | Find the bin containing the kth ballot in a branching ledger version. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L4-02 | Coding | Price FIFO shipments and trailing-item returns using the original ledger positions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L4-03 | Coding | Build a paginated snapshot from latest records at a fixed watermark, respecting deletions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-04 | Coding | Find the earliest maximum-sum fixed-length window over a run-length encoding. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-05 | Coding | Decide what builds, reuses outputs, or fails under typed dependencies and artifact stamps. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-06 | Coding | Resolve simultaneous seating moves, collisions, and cascading blocked moves. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-07 | Reasoning | Compare calendar joins and date aggregates with duplicate inspection tags and null scores. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| L4-08 | Reasoning | Pick a valid snapshot and replay durable log entries without reapplying duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L4-09 | Reasoning | Find a minimal regression suite for a router keyed by channel and notification code. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| L4-10 | Reasoning | Trace mutable row and batch ownership, then identify valid snapshot behavior. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L4-11 | Reasoning | Track aligned allocations and lifetimes shared by references and views. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L4-12 | Coding | Implement nested commit and rollback without rolling back the read log. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-13 | Coding | Maximize the value of nonoverlapping bookings with cleanup time and count optimal selections. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L4-14 | Coding | Count samples that are strictly narrower and no heavier for each row. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-15 | Reasoning | Find optimal adaptive and fixed query strategies for identifying a hidden card. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L4-16 | Reasoning | Compute optimal score differences and replies in a take-from-either-end game. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-17 | Reasoning | Find when the task mix reverses aggregate tool rankings, without making causal claims. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-18 | Summary | Summarize the shipment pilot using corrected counts, overlaps, and regional approval scope. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-19 | Classification | Classify exhibit evidence by the latest signed round and conflicting votes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
-| L4-20 | Summary | Summarize signboard status from direct witnesses without double-counting hearsay. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-21 | Summary | Select comparable before/after waits and distinguish observed changes from causation. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-22 | Classification | Classify incident updates and duplicates while tracking location aliases and case closure. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L4-23 | Classification | Evaluate print and web permissions separately using author consent and face-masking exceptions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer muse | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L4-01 | Coding | Find the bin containing the kth ballot in a branching ledger version. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L4-02 | Coding | Price FIFO shipments and trailing-item returns using the original ledger positions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L4-03 | Coding | Build a paginated snapshot from latest records at a fixed watermark, respecting deletions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-04 | Coding | Find the earliest maximum-sum fixed-length window over a run-length encoding. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-05 | Coding | Decide what builds, reuses outputs, or fails under typed dependencies and artifact stamps. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-06 | Coding | Resolve simultaneous seating moves, collisions, and cascading blocked moves. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-07 | Reasoning | Compare calendar joins and date aggregates with duplicate inspection tags and null scores. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| L4-08 | Reasoning | Pick a valid snapshot and replay durable log entries without reapplying duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L4-09 | Reasoning | Find a minimal regression suite for a router keyed by channel and notification code. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| L4-10 | Reasoning | Trace mutable row and batch ownership, then identify valid snapshot behavior. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L4-11 | Reasoning | Track aligned allocations and lifetimes shared by references and views. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L4-12 | Coding | Implement nested commit and rollback without rolling back the read log. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-13 | Coding | Maximize the value of nonoverlapping bookings with cleanup time and count optimal selections. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L4-14 | Coding | Count samples that are strictly narrower and no heavier for each row. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-15 | Reasoning | Find optimal adaptive and fixed query strategies for identifying a hidden card. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L4-16 | Reasoning | Compute optimal score differences and replies in a take-from-either-end game. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-17 | Reasoning | Find when the task mix reverses aggregate tool rankings, without making causal claims. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-18 | Summary | Summarize the shipment pilot using corrected counts, overlaps, and regional approval scope. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-19 | Classification | Classify exhibit evidence by the latest signed round and conflicting votes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ |
+| L4-20 | Summary | Summarize signboard status from direct witnesses without double-counting hearsay. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-21 | Summary | Select comparable before/after waits and distinguish observed changes from causation. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-22 | Classification | Classify incident updates and duplicates while tracking location aliases and case closure. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L4-23 | Classification | Evaluate print and web permissions separately using author consent and face-masking exceptions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
 
 </details>
 
 <details open>
 <summary><b>L5 · Hard</b> (38 questions)</summary>
 
-| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L5-01 | Coding | Partition readings into exactly k length-bounded segments to minimize the worst error. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| L5-02 | Coding | Select effective corrections at a business coordinate and a historical toggle state. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-03 | Coding | Optimize dependency-closed log prefixes and report the range of optimal recovery points. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| L5-04 | Coding | Query connectivity, inconsistency, and color relations under dynamic parity constraints. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| L5-05 | Coding | Optimize string editing with opening costs for insertion and deletion runs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-06 | Reasoning | Find a shortest cycle, a minimum edge removal set, and the specified topological order. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-07 | Reasoning | Report notification targets and before/after aggregates from the net batch effect. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L5-08 | Reasoning | Minimize peak memory while observing task dependencies and output lifetimes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L5-09 | Reasoning | Find the smallest counterexample to a cumulative-minimum merge and trace its effects. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| L5-10 | Coding | Compute the area and exposed boundary of a rectangle union. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
-| L5-11 | Coding | Classify each edge as present in all, some, or no minimum spanning trees. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
-| L5-12 | Coding | Find the kth lexicographic binary string that avoids all forbidden substrings. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L5-13 | Coding | Handle range relabeling and minimum-cost queries over two-lane transfer sections. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
-| L5-14 | Reasoning | Assign teams to stages to minimize worst-case regret across weather scenarios. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
-| L5-15 | Reasoning | Track possible labels through public statements by two people with partial information. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
-| L5-16 | Reasoning | Find a smallest order-dependent rewriting example and count terminal histories. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| L5-17 | Reasoning | Find the fewest observation corrections consistent with overlapping read/write requests. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L5-18 | Summary | Summarize signed decisions and targeted corrections effective by the deadline. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-19 | Classification | Classify exhibits and batches using signed notice withdrawals, inspections, and exceptions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| L5-20 | Summary | Correct recorder clock offsets to identify genuinely missing audio intervals. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-21 | Summary | Resolve venue, host, and notice status from the authorized source for each show. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-22 | Classification | Classify repair requests using ownership, scoped delegation, and existing open tickets. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ |
-| L5-23 | Classification | Trace room moves, waitlist changes, and promotions in request order. | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| L5-24 | Coding | Partition the exhibit into k contiguous rooms to maximize the sum of unique-artist counts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| L5-25 | Coding | Find the minimum fare and count optimal itineraries under a transfer wait limit. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| L5-26 | Coding | Compute rectangle-union area and perimeter with duplicates, contacts, and holes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
-| L5-27 | Coding | Count valid two-color assignments under constraints that can be withdrawn. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-28 | Coding | Find the kth subarray ranked by sum, start, and end in a signed array. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-29 | Reasoning | Find the smallest case where first-fit decreasing uses more bins than optimal packing. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
-| L5-30 | Reasoning | Optimize worst-case and total cost of a decision tree with per-column test costs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
-| L5-31 | Reasoning | Optimize cache replacement including dirty evictions and final writeback costs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
-| L5-32 | Reasoning | Find the shortest signals containing four observations as subsequences, their count, and lexicographic extremes. | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| L5-33 | Reasoning | Trace optimal play with limited same-color moves and forced passes. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| L5-34 | Coding | Repair a TTL/LRU store to honor refreshed expirations and recency. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-35 | Coding | Repair longest nesting-chain length and counts with equal sizes and distinct indices. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-36 | Coding | Repair a multi-character delimiter parser across chunk boundaries and escapes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-37 | Coding | Repair bridge detection in a possibly disconnected multigraph. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| L5-38 | Coding | Repair sliding-window lower-median and absolute-deviation totals with duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| ID | Area | What it tests | Opus high | Sonnet xhigh | Opus medium | Glimmer | Nano | Haiku high | Haiku xhigh | Glimmer muse | Glimmer +DF | Sonnet high | Haiku medium | DeepSeek | Sonnet medium | Mistral Flash | Qwen3.8 | Qwen4 +LoRA | GPT-6 Luna | Qwen4 +LoRA +DF |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L5-01 | Coding | Partition readings into exactly k length-bounded segments to minimize the worst error. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| L5-02 | Coding | Select effective corrections at a business coordinate and a historical toggle state. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-03 | Coding | Optimize dependency-closed log prefixes and report the range of optimal recovery points. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| L5-04 | Coding | Query connectivity, inconsistency, and color relations under dynamic parity constraints. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| L5-05 | Coding | Optimize string editing with opening costs for insertion and deletion runs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-06 | Reasoning | Find a shortest cycle, a minimum edge removal set, and the specified topological order. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-07 | Reasoning | Report notification targets and before/after aggregates from the net batch effect. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L5-08 | Reasoning | Minimize peak memory while observing task dependencies and output lifetimes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L5-09 | Reasoning | Find the smallest counterexample to a cumulative-minimum merge and trace its effects. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| L5-10 | Coding | Compute the area and exposed boundary of a rectangle union. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| L5-11 | Coding | Classify each edge as present in all, some, or no minimum spanning trees. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ |
+| L5-12 | Coding | Find the kth lexicographic binary string that avoids all forbidden substrings. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L5-13 | Coding | Handle range relabeling and minimum-cost queries over two-lane transfer sections. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ |
+| L5-14 | Reasoning | Assign teams to stages to minimize worst-case regret across weather scenarios. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ |
+| L5-15 | Reasoning | Track possible labels through public statements by two people with partial information. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| L5-16 | Reasoning | Find a smallest order-dependent rewriting example and count terminal histories. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| L5-17 | Reasoning | Find the fewest observation corrections consistent with overlapping read/write requests. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L5-18 | Summary | Summarize signed decisions and targeted corrections effective by the deadline. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-19 | Classification | Classify exhibits and batches using signed notice withdrawals, inspections, and exceptions. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| L5-20 | Summary | Correct recorder clock offsets to identify genuinely missing audio intervals. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-21 | Summary | Resolve venue, host, and notice status from the authorized source for each show. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-22 | Classification | Classify repair requests using ownership, scoped delegation, and existing open tickets. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ |
+| L5-23 | Classification | Trace room moves, waitlist changes, and promotions in request order. | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| L5-24 | Coding | Partition the exhibit into k contiguous rooms to maximize the sum of unique-artist counts. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| L5-25 | Coding | Find the minimum fare and count optimal itineraries under a transfer wait limit. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| L5-26 | Coding | Compute rectangle-union area and perimeter with duplicates, contacts, and holes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ❌ |
+| L5-27 | Coding | Count valid two-color assignments under constraints that can be withdrawn. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-28 | Coding | Find the kth subarray ranked by sum, start, and end in a signed array. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-29 | Reasoning | Find the smallest case where first-fit decreasing uses more bins than optimal packing. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ |
+| L5-30 | Reasoning | Optimize worst-case and total cost of a decision tree with per-column test costs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ |
+| L5-31 | Reasoning | Optimize cache replacement including dirty evictions and final writeback costs. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ |
+| L5-32 | Reasoning | Find the shortest signals containing four observations as subsequences, their count, and lexicographic extremes. | ✅ | ✅ | ✅ | ❌ | ❌ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| L5-33 | Reasoning | Trace optimal play with limited same-color moves and forced passes. | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ❌ | ❌ |
+| L5-34 | Coding | Repair a TTL/LRU store to honor refreshed expirations and recency. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-35 | Coding | Repair longest nesting-chain length and counts with equal sizes and distinct indices. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-36 | Coding | Repair a multi-character delimiter parser across chunk boundaries and escapes. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-37 | Coding | Repair bridge detection in a possibly disconnected multigraph. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| L5-38 | Coding | Repair sliding-window lower-median and absolute-deviation totals with duplicates. | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 </details>
 
@@ -289,16 +293,17 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | 5 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
 | 6 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
 | 7 | Claude Haiku 5.5 (xhigh) | Anthropic Cloud | 119/123 | 2 | 1 | 1 | **4** |
-| 8 | Muse Glimmer 1.5 + DFlash | llama.cpp | 119/123 | 3 | 0 | 1 | **4** |
-| 9 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
-| 10 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
-| 11 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
-| 12 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
-| 13 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
-| 14 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 15 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
-| 16 | GPT-6 Luna | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
-| 17 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
+| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | muse-inference | 119/123 | 4 | 0 | 0 | **4** |
+| 9 | Muse Glimmer 1.5 + DFlash | llama.cpp | 119/123 | 3 | 0 | 1 | **4** |
+| 10 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
+| 11 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
+| 12 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
+| 13 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
+| 14 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 15 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
+| 16 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 17 | GPT-6 Luna | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
+| 18 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 <details>
 <summary><b>Claude Opus 5.6 (medium)</b> · Anthropic Cloud · 1 failed</summary>
@@ -351,6 +356,18 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | L5-23 | Classification | Format error | All 12 rules and automatic assignments were right, but the request text was copied into the label field. |
 | L5-31 | Reasoning | Wrong answer | It understated the total cost, and the number of optimal solutions and the eviction order were also wrong. |
 | L5-33 | Reasoning | No answer | Did not finish within the 128,000-token output cap. |
+
+</details>
+
+<details>
+<summary><b>Muse Glimmer 1.5 + DFlash (muse-inference)</b> · muse-inference · 4 failed</summary>
+
+| Question | Area | Type | Cause |
+| --- | --- | --- | --- |
+| L5-24 | Coding | Wrong answer | Picked wrong split points and returned less than the maximum on some inputs. (5 of 7 tests passed) |
+| L5-28 | Coding | Wrong answer | Returned a segment other than the k-th on some inputs and exceeded the runtime limit on a large one. (5 of 8 tests passed) |
+| L5-32 | Reasoning | Wrong answer | The minimum length and both lexicographic ends were right, but it undercounted the distinct shortest sources. |
+| L5-33 | Reasoning | Wrong answer | The score differences were right, but the play order with passes was wrong. |
 
 </details>
 
