@@ -15,15 +15,49 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 | 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 79.9 | 5 h 1 min | 40.9 GiB (8.0%) |
 | 4 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **118** / 123 | 198.4 ‡ | 34 min | — |
 | 5 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 44.4 | 7 h 58 min | 271.3 GiB (53.0%) |
-| 6 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 95.1 | 8 h 54 min | 51.3 GiB (10.0%) |
-| 7 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **98** / 123 | 37.9 ‡ | 25 min | — |
-| 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 361.8 | 1 h 16 min | 15.8 GiB (3.1%) |
-| 9 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **55** / 56 | 31.3 | 4 h 0 min | 242.0 GiB (47.3%) † |
+| 6 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 31.3 | 11 h 36 min | 238.4 GiB (46.6%) |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 95.1 | 8 h 54 min | 51.3 GiB (10.0%) |
+| 8 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **98** / 123 | 37.9 ‡ | 25 min | — |
+| 9 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 361.8 | 1 h 16 min | 15.8 GiB (3.1%) |
 | 10 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **52** / 56 | 58.7 | 8 h 29 min | 132.7 GiB (25.9%) |
 
-Sorted by questions passed; ties go to the faster decode speed. Memory is the server process RSS and its share of 512 GiB. Total time sums the response times of attempted questions, excluding model loading and DeepSeek's manually stopped L5-23. Effort is the reasoning setting sent to the model; names and meanings differ by model, so they are not directly comparable. ‡ Cloud model: its speed includes queueing and network time and is not directly comparable with local decode speed. † No RSS record; the figure is system-wide wired memory.
+Sorted by questions passed; ties go to the faster decode speed. Memory is the server process RSS and its share of 512 GiB. Total time sums the response times of attempted questions, excluding model loading and DeepSeek's manually stopped L5-23. Effort is the reasoning setting sent to the model; names and meanings differ by model, so they are not directly comparable. ‡ Cloud model: its speed includes queueing and network time and is not directly comparable with local decode speed.
 
-> **In progress:** Mistral 5 Flash (56/123), Qwen3.8 Flash Next (56/123). These are still working through the remaining questions, so their pass counts and ranks may rise.
+> **In progress:** Qwen3.8 Flash Next (56/123). These are still working through the remaining questions, so their pass counts and ranks may rise.
+
+### Open-weight ranking
+
+Cloud models removed; only configurations run on this Mac, re-ranked.
+
+| Rank | Model | Effort | Engine | LoRA | DFlash | Passed / attempted | tok/s | Total time | Memory |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 46.1 | 5 h 29 min | 39.2 GiB (7.7%) |
+| 🥈 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 78.6 | 8 h 58 min | 67.8 GiB (13.2%) |
+| 🥉 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 79.9 | 5 h 1 min | 40.9 GiB (8.0%) |
+| 4 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 44.4 | 7 h 58 min | 271.3 GiB (53.0%) |
+| 5 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 31.3 | 11 h 36 min | 238.4 GiB (46.6%) |
+| 6 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **102** / 123 | 95.1 | 8 h 54 min | 51.3 GiB (10.0%) |
+| 7 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 361.8 | 1 h 16 min | 15.8 GiB (3.1%) |
+| 8 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **52** / 56 | 58.7 | 8 h 29 min | 132.7 GiB (25.9%) |
+
+### Wrong answers and format errors
+
+- **Wrong answer:** a value or judgment was wrong, or the submitted code failed a test. Answers wrong in both content and format count here.
+- **Format error:** the content matches the key, but JSON syntax, array structure, label wording, or extra explanation broke the required format. It still counts as a failure.
+- **No answer:** the output cap ran out or the run was stopped manually.
+
+| Rank | Configuration | Engine | Passed | Wrong answer | Format error | No answer | Total failed |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
+| 🥈 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
+| 🥉 | Muse Glimmer 1.5 + DFlash | llama.cpp | 119/123 | 3 | 0 | 1 | **4** |
+| 4 | Claude Haiku 5.5 | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
+| 5 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
+| 6 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 7 | Qwen4 35B A3B + LoRA | llama.cpp | 102/123 | 12 | 6 | 3 | **21** |
+| 8 | GPT-6 Luna | OpenAI Cloud | 98/123 | 22 | 3 | 0 | **25** |
+| 9 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
+| 10 | Qwen3.8 Flash Next | llama.cpp | 52/56 | 1 | 0 | 3 | **4** |
 
 ### Scores by area
 
@@ -36,9 +70,10 @@ Only configurations that attempted all 123 questions.
 | 🥉 | Muse Glimmer 1.5 + DFlash | xhigh | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 79.9 | 5 h 1 min |
 | 4 | Claude Haiku 5.5 | medium | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 198.4 ‡ | 34 min |
 | 5 | DeepSeek V4.1 Flash 12.14 | max | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 44.4 | 7 h 58 min |
-| 6 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 95.1 | 8 h 54 min |
-| 7 | GPT-6 Luna | medium | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 37.9 ‡ | 25 min |
-| 8 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 361.8 | 1 h 16 min |
+| 6 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 31.3 | 11 h 36 min |
+| 7 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 13/15 | 10/15 | **102/123** | 95.1 | 8 h 54 min |
+| 8 | GPT-6 Luna | medium | 48/53 | 26/40 | 14/15 | 10/15 | **98/123** | 37.9 ‡ | 25 min |
+| 9 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 361.8 | 1 h 16 min |
 
 ### Details
 
@@ -75,4 +110,4 @@ Reasoning, summary, and classification answers must match the expected JSON in b
 
 The question text, answers, grading tests, and model responses are not published. Questions that leak into training data would make later comparisons unreliable.
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
