@@ -67,7 +67,7 @@ L1 is the easiest level and L5 the hardest.
 | 5 | Mistral 5 Nano | 78.6 | 8 h 58 min (123 questions) | 67.8 GiB (13.2%) | 128.6 GiB (25.1%) | Peak during run |
 | 6 | Claude Haiku 5.5 (high) | 179.7 ‡ | 42 min (123 questions) | — | — | — |
 | 7 | Claude Haiku 5.5 (xhigh) | 194.2 ‡ | 59 min (123 questions) | — | — | — |
-| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | 108.3 ‡ | 2 h 43 min (123 questions) | — | — | — |
+| 8 | Muse Glimmer 1.5 + DFlash (muse-inference) | 108.3 ‡ | 2 h 43 min (123 questions) | 19.4 GiB (3.8%) | 26.4 GiB (5.2%) | Peak during run |
 | 9 | Muse Glimmer 1.5 + DFlash | 79.9 | 5 h 1 min (123 questions) | 40.9 GiB (8.0%) | 43.0 GiB (8.4%) | Peak during run |
 | 10 | Claude Sonnet 5.6 (high) | 116.6 ‡ | 14 min (123 questions) | — | — | — |
 | 11 | Claude Haiku 5.5 (medium) | 198.4 ‡ | 34 min (123 questions) | — | — | — |
@@ -83,6 +83,7 @@ L1 is the easiest level and L5 the hardest.
 - **Total time:** sum of response times per question; excludes model loading. DeepSeek's L5-23 was stopped manually and is left out of time and speed figures.
 - **Memory:** RSS covers the server process and wired covers the whole system, so they must not be added. Percentages are of 512 GiB.
 - **Coverage:** for configurations run in batches, memory comes only from the batches where it was recorded.
+- **muse-inference + DFlash:** memory was not recorded during the 123-question run; the figure is the peak from rerunning five long-output questions (L5-01, L5-29, L5-30, L5-32, L5-33).
 
 ### Run settings
 

@@ -17,7 +17,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 5 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
 | 6 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **119** / 123 | 42분 | 179.7 ‡ | — |
 | 7 | **Claude Haiku 5.5** | xhigh | Anthropic Cloud | — | — | **119** / 123 | 59분 | 194.2 ‡ | — |
-| 8 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | — |
+| 8 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | 19.4 GiB (3.8%) |
 | 9 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 10 | **Claude Sonnet 5.6** | high | Anthropic Cloud | — | — | **118** / 123 | 14분 | 116.6 ‡ | — |
 | 11 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **118** / 123 | 34분 | 198.4 ‡ | — |
@@ -48,7 +48,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 9 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5시간 29분 | 46.1 | 39.2 GiB (7.7%) |
 | 10 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
 | 11 | **Claude Haiku 5.5** | xhigh | Anthropic Cloud | — | — | **120** / 123 | 59분 | 194.2 ‡ | — |
-| 12 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | — |
+| 12 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | 19.4 GiB (3.8%) |
 | 13 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 14 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 15 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
@@ -64,7 +64,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5시간 29분 | 46.1 | 39.2 GiB (7.7%) |
 | 🥈 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
-| 🥉 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | — |
+| 🥉 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | 19.4 GiB (3.8%) |
 | 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 5 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 6 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
@@ -79,7 +79,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 🥇 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
 | 🥈 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5시간 29분 | 46.1 | 39.2 GiB (7.7%) |
 | 🥉 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8시간 58분 | 78.6 | 67.8 GiB (13.2%) |
-| 4 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | — |
+| 4 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2시간 43분 | 108.3 ‡ | 19.4 GiB (3.8%) |
 | 5 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 6 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 7 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
