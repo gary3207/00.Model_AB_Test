@@ -24,13 +24,14 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 12 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 13 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **115** / 123 | 11분 | 103.5 ‡ | — |
 | 14 | **GPT-6.1 Terra** | medium | OpenAI Cloud | — | — | **115** / 123 | 13분 | 28.5 ‡ | — |
-| 15 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
-| 16 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
-| 17 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **107** / 123 | 1시간 4분 | 39.8 ‡ | — |
-| 18 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **103** / 123 | 33분 | 38.1 ‡ | — |
-| 19 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
-| 20 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25분 | 37.9 ‡ | — |
-| 21 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
+| 15 | **GPT-6.1 Terra** | high | OpenAI Cloud | — | — | **114** / 123 | 16분 | 31.5 ‡ | — |
+| 16 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11시간 36분 | 31.3 | 238.4 GiB (46.6%) |
+| 17 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
+| 18 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **107** / 123 | 1시간 4분 | 39.8 ‡ | — |
+| 19 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **103** / 123 | 33분 | 38.1 ‡ | — |
+| 20 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 21 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25분 | 37.9 ‡ | — |
+| 22 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
 
 통과 문항이 많은 순서이고, 같으면 총 소요시간이 짧은 쪽, 그다음은 tok/s가 빠른 쪽이 위입니다. 메모리는 서버 프로세스가 차지한 RSS와 전체 512 GiB 대비 비율입니다. 총 소요시간은 푼 문항의 응답 시간 합이며, 모델을 불러오는 시간과 수동으로 중단한 DeepSeek의 L5-23은 뺐습니다. 추론 강도는 모델에 보낸 설정값이며, 모델마다 이름과 의미가 달라 그대로 비교할 수는 없습니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 속도입니다. 클라우드 모델은 대기와 네트워크 시간, muse-inference는 입력 처리 시간이 포함돼 다른 로컬 구성의 생성 속도와 직접 비교할 수 없습니다.
 
@@ -55,12 +56,13 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 13 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5시간 1분 | 79.9 | 40.9 GiB (8.0%) |
 | 14 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7시간 58분 | 44.4 | 271.3 GiB (53.0%) |
 | 15 | **GPT-6.1 Terra** | medium | OpenAI Cloud | — | — | **116** / 123 | 13분 | 28.5 ‡ | — |
-| 16 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
-| 17 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **111** / 123 | 1시간 4분 | 39.8 ‡ | — |
-| 18 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
-| 19 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **106** / 123 | 33분 | 38.1 ‡ | — |
-| 20 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25분 | 37.9 ‡ | — |
-| 21 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
+| 16 | **GPT-6.1 Terra** | high | OpenAI Cloud | — | — | **116** / 123 | 16분 | 31.5 ‡ | — |
+| 17 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18시간 32분 | 58.4 | 162.7 GiB (31.8%) |
+| 18 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **111** / 123 | 1시간 4분 | 39.8 ‡ | — |
+| 19 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8시간 54분 | 95.1 | 51.3 GiB (10.0%) |
+| 20 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **106** / 123 | 33분 | 38.1 ‡ | — |
+| 21 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25분 | 37.9 ‡ | — |
+| 22 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1시간 16분 | 361.8 | 15.8 GiB (3.1%) |
 
 ### 오픈웨이트 모델 순위
 
@@ -113,14 +115,15 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 11 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
 | 12 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
 | 13 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
-| 14 | GPT-6.1 Terra | OpenAI Cloud | 115/123 | 7 | 1 | 0 | **8** |
-| 15 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
-| 16 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 17 | GPT-6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
-| 18 | GPT-6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
-| 19 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
-| 20 | GPT-6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
-| 21 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
+| 14 | GPT-6.1 Terra (medium) | OpenAI Cloud | 115/123 | 7 | 1 | 0 | **8** |
+| 15 | GPT-6.1 Terra (high) | OpenAI Cloud | 114/123 | 7 | 2 | 0 | **9** |
+| 16 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 17 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
+| 18 | GPT-6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
+| 19 | GPT-6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
+| 20 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 21 | GPT-6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
+| 22 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 ### 영역별 점수
 
@@ -141,14 +144,15 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 11 | Claude Haiku 5.5 (medium) | medium | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34분 | 198.4 ‡ |
 | 12 | DeepSeek V4.1 Flash 12.14 | max | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7시간 58분 | 44.4 |
 | 13 | Claude Sonnet 5.6 (medium) | medium | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11분 | 103.5 ‡ |
-| 14 | GPT-6.1 Terra | medium | 53/53 | 33/40 | 15/15 | 14/15 | **115/123** | 13분 | 28.5 ‡ |
-| 15 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11시간 36분 | 31.3 |
-| 16 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18시간 32분 | 58.4 |
-| 17 | GPT-6 Luna (xhigh) | xhigh | 50/53 | 32/40 | 15/15 | 10/15 | **107/123** | 1시간 4분 | 39.8 ‡ |
-| 18 | GPT-6 Luna (high) | high | 50/53 | 27/40 | 15/15 | 11/15 | **103/123** | 33분 | 38.1 ‡ |
-| 19 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8시간 54분 | 95.1 |
-| 20 | GPT-6 Luna (medium) | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25분 | 37.9 ‡ |
-| 21 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1시간 16분 | 361.8 |
+| 14 | GPT-6.1 Terra (medium) | medium | 53/53 | 33/40 | 15/15 | 14/15 | **115/123** | 13분 | 28.5 ‡ |
+| 15 | GPT-6.1 Terra (high) | high | 52/53 | 34/40 | 15/15 | 13/15 | **114/123** | 16분 | 31.5 ‡ |
+| 16 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11시간 36분 | 31.3 |
+| 17 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18시간 32분 | 58.4 |
+| 18 | GPT-6 Luna (xhigh) | xhigh | 50/53 | 32/40 | 15/15 | 10/15 | **107/123** | 1시간 4분 | 39.8 ‡ |
+| 19 | GPT-6 Luna (high) | high | 50/53 | 27/40 | 15/15 | 11/15 | **103/123** | 33분 | 38.1 ‡ |
+| 20 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8시간 54분 | 95.1 |
+| 21 | GPT-6 Luna (medium) | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25분 | 37.9 ‡ |
+| 22 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1시간 16분 | 361.8 |
 
 ### 자세히 보기
 
