@@ -8,32 +8,32 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 **1위는 Claude Opus 5.6 (high), 123문항 중 123문항 통과입니다.** Claude Sonnet 5.6 (xhigh)도 같은 점수지만 총 소요시간이 더 길어 2위입니다. 이 Mac에서 돌린 오픈웨이트 모델 중에서는 Muse Glimmer 1.5 (121문항)이 1위, Mistral 5 Nano (120문항)이 2위입니다.
 
-| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과 / 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과⁠<br>/ 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **123** / 123 | 15⁠분 | 67.7 ‡ | — |
-| 🥈 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21⁠분 | 136.2 ‡ | — |
-| 🥉 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **122** / 123 | 13⁠분 | 63.7 ‡ | — |
-| 4 | **GPT‑6.1 Terra** | xhigh | OpenAI Cloud | — | — | **121** / 123 | 24⁠분 | 30.7 ‡ | — |
-| 5 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간 29⁠분 | 46.1 | 39.2 GiB (7.7%) |
-| 6 | **GPT‑6.2 Sol** | medium | OpenAI Cloud | — | — | **120** / 123 | 15⁠분 | 26.2 ‡ | — |
-| 7 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8⁠시⁠간 58⁠분 | 78.6 | 67.8 GiB (13.2%) |
-| 8 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **119** / 123 | 42⁠분 | 179.7 ‡ | — |
-| 9 | **Claude Haiku 5.5** | xhigh | Anthropic Cloud | — | — | **119** / 123 | 59⁠분 | 194.2 ‡ | — |
-| 10 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간 43⁠분 | 108.3 ‡ | 19.4 GiB (3.8%) |
-| 11 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간 1⁠분 | 79.9 | 40.9 GiB (8.0%) |
-| 12 | **Claude Sonnet 5.6** | high | Anthropic Cloud | — | — | **118** / 123 | 14⁠분 | 116.6 ‡ | — |
-| 13 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **118** / 123 | 34⁠분 | 198.4 ‡ | — |
-| 14 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7⁠시⁠간 58⁠분 | 44.4 | 271.3 GiB (53.0%) |
-| 15 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **115** / 123 | 11⁠분 | 103.5 ‡ | — |
-| 16 | **GPT‑6.1 Terra** | medium | OpenAI Cloud | — | — | **115** / 123 | 13⁠분 | 28.5 ‡ | — |
-| 17 | **GPT‑6.1 Terra** | high | OpenAI Cloud | — | — | **114** / 123 | 16⁠분 | 31.5 ‡ | — |
-| 18 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11⁠시⁠간 36⁠분 | 31.3 | 238.4 GiB (46.6%) |
-| 19 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18⁠시⁠간 32⁠분 | 58.4 | 162.7 GiB (31.8%) |
-| 20 | **GPT‑6 Luna** | xhigh | OpenAI Cloud | — | — | **107** / 123 | 1⁠시⁠간 4⁠분 | 39.8 ‡ | — |
-| 21 | **GPT‑6 Luna** | high | OpenAI Cloud | — | — | **103** / 123 | 33⁠분 | 38.1 ‡ | — |
-| 22 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8⁠시⁠간 54⁠분 | 95.1 | 51.3 GiB (10.0%) |
-| 23 | **GPT‑6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25⁠분 | 37.9 ‡ | — |
-| 24 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1⁠시⁠간 16⁠분 | 361.8 | 15.8 GiB (3.1%) |
+| 🥇 | **Claude**<br>**Opus 5.6** | high | Anthropic<br>Cloud | — | — | **123** / 123 | 15⁠분 | 67.7 ‡ | — |
+| 🥈 | **Claude**<br>**Sonnet 5.6** | xhigh | Anthropic<br>Cloud | — | — | **123** / 123 | 21⁠분 | 136.2 ‡ | — |
+| 🥉 | **Claude**<br>**Opus 5.6** | medium | Anthropic<br>Cloud | — | — | **122** / 123 | 13⁠분 | 63.7 ‡ | — |
+| 4 | **GPT‑6.1**<br>**Terra** | xhigh | OpenAI<br>Cloud | — | — | **121** / 123 | 24⁠분 | 30.7 ‡ | — |
+| 5 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
+| 6 | **GPT‑6.2**<br>**Sol** | medium | OpenAI<br>Cloud | — | — | **120** / 123 | 15⁠분 | 26.2 ‡ | — |
+| 7 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
+| 8 | **Claude**<br>**Haiku 5.5** | high | Anthropic<br>Cloud | — | — | **119** / 123 | 42⁠분 | 179.7 ‡ | — |
+| 9 | **Claude**<br>**Haiku 5.5** | xhigh | Anthropic<br>Cloud | — | — | **119** / 123 | 59⁠분 | 194.2 ‡ | — |
+| 10 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 11 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
+| 12 | **Claude**<br>**Sonnet 5.6** | high | Anthropic<br>Cloud | — | — | **118** / 123 | 14⁠분 | 116.6 ‡ | — |
+| 13 | **Claude**<br>**Haiku 5.5** | medium | Anthropic<br>Cloud | — | — | **118** / 123 | 34⁠분 | 198.4 ‡ | — |
+| 14 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
+| 15 | **Claude**<br>**Sonnet 5.6** | medium | Anthropic<br>Cloud | — | — | **115** / 123 | 11⁠분 | 103.5 ‡ | — |
+| 16 | **GPT‑6.1**<br>**Terra** | medium | OpenAI<br>Cloud | — | — | **115** / 123 | 13⁠분 | 28.5 ‡ | — |
+| 17 | **GPT‑6.1**<br>**Terra** | high | OpenAI<br>Cloud | — | — | **114** / 123 | 16⁠분 | 31.5 ‡ | — |
+| 18 | **Mistral**<br>**5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11⁠시⁠간<br>36⁠분 | 31.3 | 238.4 GiB<br>(46.6%) |
+| 19 | **Qwen3.8**<br>**Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18⁠시⁠간<br>32⁠분 | 58.4 | 162.7 GiB<br>(31.8%) |
+| 20 | **GPT‑6**<br>**Luna** | xhigh | OpenAI<br>Cloud | — | — | **107** / 123 | 1⁠시⁠간<br>4⁠분 | 39.8 ‡ | — |
+| 21 | **GPT‑6**<br>**Luna** | high | OpenAI<br>Cloud | — | — | **103** / 123 | 33⁠분 | 38.1 ‡ | — |
+| 22 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8⁠시⁠간<br>54⁠분 | 95.1 | 51.3 GiB<br>(10.0%) |
+| 23 | **GPT‑6**<br>**Luna** | medium | OpenAI<br>Cloud | — | — | **99** / 123 | 25⁠분 | 37.9 ‡ | — |
+| 24 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | Splash<br>1.8.1 | ✅ | ✅ | **91** / 123 | 1⁠시⁠간<br>16⁠분 | 361.8 | 15.8 GiB<br>(3.1%) |
 
 통과 문항이 많은 순서이고, 같으면 총 소요시간이 짧은 쪽, 그다음은 tok/s가 빠른 쪽이 위입니다. 메모리는 서버 프로세스가 차지한 RSS와 전체 512 GiB 대비 비율입니다. 총 소요시간은 푼 문항의 응답 시간 합이며, 모델을 불러오는 시간과 수동으로 중단한 DeepSeek의 L5-23은 뺐습니다. 추론 강도는 모델에 보낸 설정값이며, 모델마다 이름과 의미가 달라 그대로 비교할 수는 없습니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 속도입니다. 클라우드 모델은 대기와 네트워크 시간, muse-inference는 입력 처리 시간이 포함돼 다른 로컬 구성의 생성 속도와 직접 비교할 수 없습니다.
 
@@ -41,62 +41,62 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 내용은 정답과 같고 제출 형식만 틀린 답을 통과로 바꿔 다시 매긴 참고 순위입니다. 공식 순위는 위의 표입니다.
 
-| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과 / 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과⁠<br>/ 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Claude Opus 5.6** | high | Anthropic Cloud | — | — | **123** / 123 | 15⁠분 | 67.7 ‡ | — |
-| 🥈 | **Claude Sonnet 5.6** | xhigh | Anthropic Cloud | — | — | **123** / 123 | 21⁠분 | 136.2 ‡ | — |
-| 🥉 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11⁠시⁠간 36⁠분 | 31.3 | 238.4 GiB (46.6%) |
-| 4 | **Claude Opus 5.6** | medium | Anthropic Cloud | — | — | **122** / 123 | 13⁠분 | 63.7 ‡ | — |
-| 5 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **121** / 123 | 11⁠분 | 103.5 ‡ | — |
-| 6 | **Claude Sonnet 5.6** | high | Anthropic Cloud | — | — | **121** / 123 | 14⁠분 | 116.6 ‡ | — |
-| 7 | **GPT‑6.2 Sol** | medium | OpenAI Cloud | — | — | **121** / 123 | 15⁠분 | 26.2 ‡ | — |
-| 8 | **GPT‑6.1 Terra** | xhigh | OpenAI Cloud | — | — | **121** / 123 | 24⁠분 | 30.7 ‡ | — |
-| 9 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **121** / 123 | 34⁠분 | 198.4 ‡ | — |
-| 10 | **Claude Haiku 5.5** | high | Anthropic Cloud | — | — | **121** / 123 | 42⁠분 | 179.7 ‡ | — |
-| 11 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간 29⁠분 | 46.1 | 39.2 GiB (7.7%) |
-| 12 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8⁠시⁠간 58⁠분 | 78.6 | 67.8 GiB (13.2%) |
-| 13 | **Claude Haiku 5.5** | xhigh | Anthropic Cloud | — | — | **120** / 123 | 59⁠분 | 194.2 ‡ | — |
-| 14 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간 43⁠분 | 108.3 ‡ | 19.4 GiB (3.8%) |
-| 15 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간 1⁠분 | 79.9 | 40.9 GiB (8.0%) |
-| 16 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7⁠시⁠간 58⁠분 | 44.4 | 271.3 GiB (53.0%) |
-| 17 | **GPT‑6.1 Terra** | medium | OpenAI Cloud | — | — | **116** / 123 | 13⁠분 | 28.5 ‡ | — |
-| 18 | **GPT‑6.1 Terra** | high | OpenAI Cloud | — | — | **116** / 123 | 16⁠분 | 31.5 ‡ | — |
-| 19 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18⁠시⁠간 32⁠분 | 58.4 | 162.7 GiB (31.8%) |
-| 20 | **GPT‑6 Luna** | xhigh | OpenAI Cloud | — | — | **111** / 123 | 1⁠시⁠간 4⁠분 | 39.8 ‡ | — |
-| 21 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8⁠시⁠간 54⁠분 | 95.1 | 51.3 GiB (10.0%) |
-| 22 | **GPT‑6 Luna** | high | OpenAI Cloud | — | — | **106** / 123 | 33⁠분 | 38.1 ‡ | — |
-| 23 | **GPT‑6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25⁠분 | 37.9 ‡ | — |
-| 24 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1⁠시⁠간 16⁠분 | 361.8 | 15.8 GiB (3.1%) |
+| 🥇 | **Claude**<br>**Opus 5.6** | high | Anthropic<br>Cloud | — | — | **123** / 123 | 15⁠분 | 67.7 ‡ | — |
+| 🥈 | **Claude**<br>**Sonnet 5.6** | xhigh | Anthropic<br>Cloud | — | — | **123** / 123 | 21⁠분 | 136.2 ‡ | — |
+| 🥉 | **Mistral**<br>**5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11⁠시⁠간<br>36⁠분 | 31.3 | 238.4 GiB<br>(46.6%) |
+| 4 | **Claude**<br>**Opus 5.6** | medium | Anthropic<br>Cloud | — | — | **122** / 123 | 13⁠분 | 63.7 ‡ | — |
+| 5 | **Claude**<br>**Sonnet 5.6** | medium | Anthropic<br>Cloud | — | — | **121** / 123 | 11⁠분 | 103.5 ‡ | — |
+| 6 | **Claude**<br>**Sonnet 5.6** | high | Anthropic<br>Cloud | — | — | **121** / 123 | 14⁠분 | 116.6 ‡ | — |
+| 7 | **GPT‑6.2**<br>**Sol** | medium | OpenAI<br>Cloud | — | — | **121** / 123 | 15⁠분 | 26.2 ‡ | — |
+| 8 | **GPT‑6.1**<br>**Terra** | xhigh | OpenAI<br>Cloud | — | — | **121** / 123 | 24⁠분 | 30.7 ‡ | — |
+| 9 | **Claude**<br>**Haiku 5.5** | medium | Anthropic<br>Cloud | — | — | **121** / 123 | 34⁠분 | 198.4 ‡ | — |
+| 10 | **Claude**<br>**Haiku 5.5** | high | Anthropic<br>Cloud | — | — | **121** / 123 | 42⁠분 | 179.7 ‡ | — |
+| 11 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
+| 12 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
+| 13 | **Claude**<br>**Haiku 5.5** | xhigh | Anthropic<br>Cloud | — | — | **120** / 123 | 59⁠분 | 194.2 ‡ | — |
+| 14 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 15 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
+| 16 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
+| 17 | **GPT‑6.1**<br>**Terra** | medium | OpenAI<br>Cloud | — | — | **116** / 123 | 13⁠분 | 28.5 ‡ | — |
+| 18 | **GPT‑6.1**<br>**Terra** | high | OpenAI<br>Cloud | — | — | **116** / 123 | 16⁠분 | 31.5 ‡ | — |
+| 19 | **Qwen3.8**<br>**Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18⁠시⁠간<br>32⁠분 | 58.4 | 162.7 GiB<br>(31.8%) |
+| 20 | **GPT‑6**<br>**Luna** | xhigh | OpenAI<br>Cloud | — | — | **111** / 123 | 1⁠시⁠간<br>4⁠분 | 39.8 ‡ | — |
+| 21 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8⁠시⁠간<br>54⁠분 | 95.1 | 51.3 GiB<br>(10.0%) |
+| 22 | **GPT‑6**<br>**Luna** | high | OpenAI<br>Cloud | — | — | **106** / 123 | 33⁠분 | 38.1 ‡ | — |
+| 23 | **GPT‑6**<br>**Luna** | medium | OpenAI<br>Cloud | — | — | **102** / 123 | 25⁠분 | 37.9 ‡ | — |
+| 24 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | Splash<br>1.8.1 | ✅ | ✅ | **97** / 123 | 1⁠시⁠간<br>16⁠분 | 361.8 | 15.8 GiB<br>(3.1%) |
 
 ### 오픈웨이트 모델 순위
 
 클라우드 모델을 빼고 이 Mac에서 직접 돌린 구성만 다시 매긴 순위입니다.
 
-| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과 / 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과⁠<br>/ 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간 29⁠분 | 46.1 | 39.2 GiB (7.7%) |
-| 🥈 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8⁠시⁠간 58⁠분 | 78.6 | 67.8 GiB (13.2%) |
-| 🥉 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간 43⁠분 | 108.3 ‡ | 19.4 GiB (3.8%) |
-| 4 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간 1⁠분 | 79.9 | 40.9 GiB (8.0%) |
-| 5 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7⁠시⁠간 58⁠분 | 44.4 | 271.3 GiB (53.0%) |
-| 6 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11⁠시⁠간 36⁠분 | 31.3 | 238.4 GiB (46.6%) |
-| 7 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18⁠시⁠간 32⁠분 | 58.4 | 162.7 GiB (31.8%) |
-| 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8⁠시⁠간 54⁠분 | 95.1 | 51.3 GiB (10.0%) |
-| 9 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1⁠시⁠간 16⁠분 | 361.8 | 15.8 GiB (3.1%) |
+| 🥇 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
+| 🥈 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **120** / 123 | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
+| 🥉 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 4 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
+| 5 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
+| 6 | **Mistral**<br>**5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11⁠시⁠간<br>36⁠분 | 31.3 | 238.4 GiB<br>(46.6%) |
+| 7 | **Qwen3.8**<br>**Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18⁠시⁠간<br>32⁠분 | 58.4 | 162.7 GiB<br>(31.8%) |
+| 8 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8⁠시⁠간<br>54⁠분 | 95.1 | 51.3 GiB<br>(10.0%) |
+| 9 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | Splash<br>1.8.1 | ✅ | ✅ | **91** / 123 | 1⁠시⁠간<br>16⁠분 | 361.8 | 15.8 GiB<br>(3.1%) |
 
 #### 형식 오류를 정답으로 인정한 오픈웨이트 순위
 
-| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과 / 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| 순⁠위 | 모⁠델 | 추⁠론 강⁠도 | 엔⁠진 | LoRA | DFlash | 통⁠과⁠<br>/ 푼 문⁠항 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11⁠시⁠간 36⁠분 | 31.3 | 238.4 GiB (46.6%) |
-| 🥈 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간 29⁠분 | 46.1 | 39.2 GiB (7.7%) |
-| 🥉 | **Mistral 5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8⁠시⁠간 58⁠분 | 78.6 | 67.8 GiB (13.2%) |
-| 4 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간 43⁠분 | 108.3 ‡ | 19.4 GiB (3.8%) |
-| 5 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간 1⁠분 | 79.9 | 40.9 GiB (8.0%) |
-| 6 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7⁠시⁠간 58⁠분 | 44.4 | 271.3 GiB (53.0%) |
-| 7 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18⁠시⁠간 32⁠분 | 58.4 | 162.7 GiB (31.8%) |
-| 8 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8⁠시⁠간 54⁠분 | 95.1 | 51.3 GiB (10.0%) |
-| 9 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1⁠시⁠간 16⁠분 | 361.8 | 15.8 GiB (3.1%) |
+| 🥇 | **Mistral**<br>**5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **123** / 123 | 11⁠시⁠간<br>36⁠분 | 31.3 | 238.4 GiB<br>(46.6%) |
+| 🥈 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | — | **121** / 123 | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
+| 🥉 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | — | **121** / 123 | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
+| 4 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | — | ✅ | **119** / 123 | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 5 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
+| 6 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
+| 7 | **Qwen3.8**<br>**Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18⁠시⁠간<br>32⁠분 | 58.4 | 162.7 GiB<br>(31.8%) |
+| 8 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8⁠시⁠간<br>54⁠분 | 95.1 | 51.3 GiB<br>(10.0%) |
+| 9 | **Qwen4**<br>**35B A3B**<br>Q4_K_M | xhigh | Splash<br>1.8.1 | ✅ | ✅ | **97** / 123 | 1⁠시⁠간<br>16⁠분 | 361.8 | 15.8 GiB<br>(3.1%) |
 
 ### 실제 오답과 형식 오류
 
@@ -137,32 +137,32 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 
 영역 제목 아래 숫자는 문항 수입니다. 분류의 `14 (+1)`은 15문항 중 14문항 통과, 그 밖에 내용은 정답인데 형식만 틀린 답이 1개라는 뜻입니다. 인정 합계는 이를 통과로 더한 값이며, 순위는 통과 수 기준입니다.
 
-| 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 코⁠딩⁠<br>53 | 추⁠론⁠<br>40 | 요⁠약⁠<br>15 | 분⁠류⁠<br>15 | 전⁠체⁠<br>123 | 형⁠식 오⁠류 | 인⁠정 합⁠계 | 총 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Opus 5.6 | high | 53 | 40 | 15 | 15 | **123** | 0 | 123 | 15⁠분 | 67.7 ‡ |
-| 🥈 | Claude Sonnet 5.6 | xhigh | 53 | 40 | 15 | 15 | **123** | 0 | 123 | 21⁠분 | 136.2 ‡ |
-| 🥉 | Claude Opus 5.6 | medium | 53 | 39 | 15 | 15 | **122** | 0 | 122 | 13⁠분 | 63.7 ‡ |
-| 4 | GPT‑6.1 Terra | xhigh | 53 | 40 | 15 | 13 | **121** | 0 | 121 | 24⁠분 | 30.7 ‡ |
-| 5 | Muse Glimmer 1.5 | xhigh | 53 | 39 | 15 | 14 | **121** | 0 | 121 | 5⁠시⁠간 29⁠분 | 46.1 |
-| 6 | GPT‑6.2 Sol | medium | 53 | 38 | 15 | 14 (+1) | **120** | 1 | 121 | 15⁠분 | 26.2 ‡ |
-| 7 | Mistral 5 Nano | max | 53 | 39 | 15 | 13 (+1) | **120** | 1 | 121 | 8⁠시⁠간 58⁠분 | 78.6 |
-| 8 | Claude Haiku 5.5 | high | 53 | 38 (+1) | 15 | 13 (+1) | **119** | 2 | 121 | 42⁠분 | 179.7 ‡ |
-| 9 | Claude Haiku 5.5 | xhigh | 53 | 38 | 15 | 13 (+1) | **119** | 1 | 120 | 59⁠분 | 194.2 ‡ |
-| 10 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | 51 | 38 | 15 | 15 | **119** | 0 | 119 | 2⁠시⁠간 43⁠분 | 108.3 ‡ |
-| 11 | Muse Glimmer 1.5<br>+ DFlash | xhigh | 50 | 39 | 15 | 15 | **119** | 0 | 119 | 5⁠시⁠간 1⁠분 | 79.9 |
-| 12 | Claude Sonnet 5.6 | high | 50 (+3) | 40 | 15 | 13 | **118** | 3 | 121 | 14⁠분 | 116.6 ‡ |
-| 13 | Claude Haiku 5.5 | medium | 53 | 38 (+1) | 15 | 12 (+2) | **118** | 3 | 121 | 34⁠분 | 198.4 ‡ |
-| 14 | DeepSeek V4.1 Flash 12.14 | max | 52 | 38 | 15 | 13 (+1) | **118** | 1 | 119 | 7⁠시⁠간 58⁠분 | 44.4 |
-| 15 | Claude Sonnet 5.6 | medium | 48 (+5) | 38 | 15 | 14 (+1) | **115** | 6 | 121 | 11⁠분 | 103.5 ‡ |
-| 16 | GPT‑6.1 Terra | medium | 53 | 33 | 15 | 14 (+1) | **115** | 1 | 116 | 13⁠분 | 28.5 ‡ |
-| 17 | GPT‑6.1 Terra | high | 52 | 34 | 15 | 13 (+2) | **114** | 2 | 116 | 16⁠분 | 31.5 ‡ |
-| 18 | Mistral 5 Flash | max | 53 | 39 (+1) | 15 | 7 (+8) | **114** | 9 | 123 | 11⁠시⁠간 36⁠분 | 31.3 |
-| 19 | Qwen3.8 Flash Next | xhigh | 47 | 37 | 15 | 14 (+1) | **113** | 1 | 114 | 18⁠시⁠간 32⁠분 | 58.4 |
-| 20 | GPT‑6 Luna | xhigh | 50 | 32 | 15 | 10 (+4) | **107** | 4 | 111 | 1⁠시⁠간 4⁠분 | 39.8 ‡ |
-| 21 | GPT‑6 Luna | high | 50 | 27 | 15 | 11 (+3) | **103** | 3 | 106 | 33⁠분 | 38.1 ‡ |
-| 22 | Qwen4 35B A3B<br>+ LoRA | xhigh | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** | 6 | 109 | 8⁠시⁠간 54⁠분 | 95.1 |
-| 23 | GPT‑6 Luna | medium | 48 | 26 | 15 | 10 (+3) | **99** | 3 | 102 | 25⁠분 | 37.9 ‡ |
-| 24 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** | 6 | 97 | 1⁠시⁠간 16⁠분 | 361.8 |
+| 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 코⁠딩⁠<br>53 | 추⁠론⁠<br>40 | 요⁠약⁠<br>15 | 분⁠류⁠<br>15 | 전⁠체⁠<br>123 | 인⁠정 합⁠계 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Claude Opus 5.6 | high | 53 | 40 | 15 | 15 | **123** | 123 |
+| 🥈 | Claude Sonnet 5.6 | xhigh | 53 | 40 | 15 | 15 | **123** | 123 |
+| 🥉 | Claude Opus 5.6 | medium | 53 | 39 | 15 | 15 | **122** | 122 |
+| 4 | GPT‑6.1 Terra | xhigh | 53 | 40 | 15 | 13 | **121** | 121 |
+| 5 | Muse Glimmer 1.5 | xhigh | 53 | 39 | 15 | 14 | **121** | 121 |
+| 6 | GPT‑6.2 Sol | medium | 53 | 38 | 15 | 14 (+1) | **120** | 121 |
+| 7 | Mistral 5 Nano | max | 53 | 39 | 15 | 13 (+1) | **120** | 121 |
+| 8 | Claude Haiku 5.5 | high | 53 | 38 (+1) | 15 | 13 (+1) | **119** | 121 |
+| 9 | Claude Haiku 5.5 | xhigh | 53 | 38 | 15 | 13 (+1) | **119** | 120 |
+| 10 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | 51 | 38 | 15 | 15 | **119** | 119 |
+| 11 | Muse Glimmer 1.5<br>+ DFlash | xhigh | 50 | 39 | 15 | 15 | **119** | 119 |
+| 12 | Claude Sonnet 5.6 | high | 50 (+3) | 40 | 15 | 13 | **118** | 121 |
+| 13 | Claude Haiku 5.5 | medium | 53 | 38 (+1) | 15 | 12 (+2) | **118** | 121 |
+| 14 | DeepSeek V4.1 Flash 12.14 | max | 52 | 38 | 15 | 13 (+1) | **118** | 119 |
+| 15 | Claude Sonnet 5.6 | medium | 48 (+5) | 38 | 15 | 14 (+1) | **115** | 121 |
+| 16 | GPT‑6.1 Terra | medium | 53 | 33 | 15 | 14 (+1) | **115** | 116 |
+| 17 | GPT‑6.1 Terra | high | 52 | 34 | 15 | 13 (+2) | **114** | 116 |
+| 18 | Mistral 5 Flash | max | 53 | 39 (+1) | 15 | 7 (+8) | **114** | 123 |
+| 19 | Qwen3.8 Flash Next | xhigh | 47 | 37 | 15 | 14 (+1) | **113** | 114 |
+| 20 | GPT‑6 Luna | xhigh | 50 | 32 | 15 | 10 (+4) | **107** | 111 |
+| 21 | GPT‑6 Luna | high | 50 | 27 | 15 | 11 (+3) | **103** | 106 |
+| 22 | Qwen4 35B A3B<br>+ LoRA | xhigh | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** | 109 |
+| 23 | GPT‑6 Luna | medium | 48 | 26 | 15 | 10 (+3) | **99** | 102 |
+| 24 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** | 97 |
 
 ### 자세히 보기
 

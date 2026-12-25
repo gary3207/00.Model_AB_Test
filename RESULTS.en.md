@@ -12,32 +12,32 @@ Every table follows the leaderboard order. Scores are `passed/attempted` out of 
 
 The number under each heading is the question count. `14 (+1)` under classification means 14 of 15 passed, plus one more answer whose content matched the key but whose format was wrong. The accepted total counts those as passes; ranks follow passes.
 
-| Rank | Configuration | Effort | Engine | Coding<br>53 | Reasoning<br>40 | Summary<br>15 | Classification<br>15 | Overall<br>123 | Format error | With format errors accepted | Total time | tok/s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Opus 5.6 | high | Anthropic Cloud | 53 | 40 | 15 | 15 | **123** | 0 | 123 | 15 min | 67.7 ‡ |
-| 🥈 | Claude Sonnet 5.6 | xhigh | Anthropic Cloud | 53 | 40 | 15 | 15 | **123** | 0 | 123 | 21 min | 136.2 ‡ |
-| 🥉 | Claude Opus 5.6 | medium | Anthropic Cloud | 53 | 39 | 15 | 15 | **122** | 0 | 122 | 13 min | 63.7 ‡ |
-| 4 | GPT‑6.1 Terra | xhigh | OpenAI Cloud | 53 | 40 | 15 | 13 | **121** | 0 | 121 | 24 min | 30.7 ‡ |
-| 5 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53 | 39 | 15 | 14 | **121** | 0 | 121 | 5 h 29 min | 46.1 |
-| 6 | GPT‑6.2 Sol | medium | OpenAI Cloud | 53 | 38 | 15 | 14 (+1) | **120** | 1 | 121 | 15 min | 26.2 ‡ |
-| 7 | Mistral 5 Nano | max | llama.cpp | 53 | 39 | 15 | 13 (+1) | **120** | 1 | 121 | 8 h 58 min | 78.6 |
-| 8 | Claude Haiku 5.5 | high | Anthropic Cloud | 53 | 38 (+1) | 15 | 13 (+1) | **119** | 2 | 121 | 42 min | 179.7 ‡ |
-| 9 | Claude Haiku 5.5 | xhigh | Anthropic Cloud | 53 | 38 | 15 | 13 (+1) | **119** | 1 | 120 | 59 min | 194.2 ‡ |
-| 10 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | muse‑inference | 51 | 38 | 15 | 15 | **119** | 0 | 119 | 2 h 43 min | 108.3 ‡ |
-| 11 | Muse Glimmer 1.5<br>+ DFlash | xhigh | llama.cpp | 50 | 39 | 15 | 15 | **119** | 0 | 119 | 5 h 1 min | 79.9 |
-| 12 | Claude Sonnet 5.6 | high | Anthropic Cloud | 50 (+3) | 40 | 15 | 13 | **118** | 3 | 121 | 14 min | 116.6 ‡ |
-| 13 | Claude Haiku 5.5 | medium | Anthropic Cloud | 53 | 38 (+1) | 15 | 12 (+2) | **118** | 3 | 121 | 34 min | 198.4 ‡ |
-| 14 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52 | 38 | 15 | 13 (+1) | **118** | 1 | 119 | 7 h 58 min | 44.4 |
-| 15 | Claude Sonnet 5.6 | medium | Anthropic Cloud | 48 (+5) | 38 | 15 | 14 (+1) | **115** | 6 | 121 | 11 min | 103.5 ‡ |
-| 16 | GPT‑6.1 Terra | medium | OpenAI Cloud | 53 | 33 | 15 | 14 (+1) | **115** | 1 | 116 | 13 min | 28.5 ‡ |
-| 17 | GPT‑6.1 Terra | high | OpenAI Cloud | 52 | 34 | 15 | 13 (+2) | **114** | 2 | 116 | 16 min | 31.5 ‡ |
-| 18 | Mistral 5 Flash | max | llama.cpp | 53 | 39 (+1) | 15 | 7 (+8) | **114** | 9 | 123 | 11 h 36 min | 31.3 |
-| 19 | Qwen3.8 Flash Next | xhigh | llama.cpp | 47 | 37 | 15 | 14 (+1) | **113** | 1 | 114 | 18 h 32 min | 58.4 |
-| 20 | GPT‑6 Luna | xhigh | OpenAI Cloud | 50 | 32 | 15 | 10 (+4) | **107** | 4 | 111 | 1 h 4 min | 39.8 ‡ |
-| 21 | GPT‑6 Luna | high | OpenAI Cloud | 50 | 27 | 15 | 11 (+3) | **103** | 3 | 106 | 33 min | 38.1 ‡ |
-| 22 | Qwen4 35B A3B<br>+ LoRA | xhigh | llama.cpp | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** | 6 | 109 | 8 h 54 min | 95.1 |
-| 23 | GPT‑6 Luna | medium | OpenAI Cloud | 48 | 26 | 15 | 10 (+3) | **99** | 3 | 102 | 25 min | 37.9 ‡ |
-| 24 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | Splash 1.8.1 | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** | 6 | 97 | 1 h 16 min | 361.8 |
+| Rank | Configuration | Effort | Engine | Coding<br>53 | Reasoning<br>40 | Summary<br>15 | Classification<br>15 | Overall<br>123 | With format errors accepted |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Claude Opus 5.6 | high | Anthropic Cloud | 53 | 40 | 15 | 15 | **123** | 123 |
+| 🥈 | Claude Sonnet 5.6 | xhigh | Anthropic Cloud | 53 | 40 | 15 | 15 | **123** | 123 |
+| 🥉 | Claude Opus 5.6 | medium | Anthropic Cloud | 53 | 39 | 15 | 15 | **122** | 122 |
+| 4 | GPT‑6.1 Terra | xhigh | OpenAI Cloud | 53 | 40 | 15 | 13 | **121** | 121 |
+| 5 | Muse Glimmer 1.5 | xhigh | llama.cpp | 53 | 39 | 15 | 14 | **121** | 121 |
+| 6 | GPT‑6.2 Sol | medium | OpenAI Cloud | 53 | 38 | 15 | 14 (+1) | **120** | 121 |
+| 7 | Mistral 5 Nano | max | llama.cpp | 53 | 39 | 15 | 13 (+1) | **120** | 121 |
+| 8 | Claude Haiku 5.5 | high | Anthropic Cloud | 53 | 38 (+1) | 15 | 13 (+1) | **119** | 121 |
+| 9 | Claude Haiku 5.5 | xhigh | Anthropic Cloud | 53 | 38 | 15 | 13 (+1) | **119** | 120 |
+| 10 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | muse‑inference | 51 | 38 | 15 | 15 | **119** | 119 |
+| 11 | Muse Glimmer 1.5<br>+ DFlash | xhigh | llama.cpp | 50 | 39 | 15 | 15 | **119** | 119 |
+| 12 | Claude Sonnet 5.6 | high | Anthropic Cloud | 50 (+3) | 40 | 15 | 13 | **118** | 121 |
+| 13 | Claude Haiku 5.5 | medium | Anthropic Cloud | 53 | 38 (+1) | 15 | 12 (+2) | **118** | 121 |
+| 14 | DeepSeek V4.1 Flash 12.14 | max | llama.cpp | 52 | 38 | 15 | 13 (+1) | **118** | 119 |
+| 15 | Claude Sonnet 5.6 | medium | Anthropic Cloud | 48 (+5) | 38 | 15 | 14 (+1) | **115** | 121 |
+| 16 | GPT‑6.1 Terra | medium | OpenAI Cloud | 53 | 33 | 15 | 14 (+1) | **115** | 116 |
+| 17 | GPT‑6.1 Terra | high | OpenAI Cloud | 52 | 34 | 15 | 13 (+2) | **114** | 116 |
+| 18 | Mistral 5 Flash | max | llama.cpp | 53 | 39 (+1) | 15 | 7 (+8) | **114** | 123 |
+| 19 | Qwen3.8 Flash Next | xhigh | llama.cpp | 47 | 37 | 15 | 14 (+1) | **113** | 114 |
+| 20 | GPT‑6 Luna | xhigh | OpenAI Cloud | 50 | 32 | 15 | 10 (+4) | **107** | 111 |
+| 21 | GPT‑6 Luna | high | OpenAI Cloud | 50 | 27 | 15 | 11 (+3) | **103** | 106 |
+| 22 | Qwen4 35B A3B<br>+ LoRA | xhigh | llama.cpp | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** | 109 |
+| 23 | GPT‑6 Luna | medium | OpenAI Cloud | 48 | 26 | 15 | 10 (+3) | **99** | 102 |
+| 24 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | Splash 1.8.1 | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** | 97 |
 
 ## Scores by difficulty
 
