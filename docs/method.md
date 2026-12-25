@@ -2,7 +2,7 @@
 
 # 시험 내용과 측정 방법
 
-[← 메인](../README.md) · [오픈웨이트 전체 순위](ranking.md) · [클라우드 포함 순위](cloud.md) · [난이도·속도·메모리](performance.md) · [문항별 결과](questions.md) · [틀린 이유](failures.md) · **시험 내용과 측정 방법**
+[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · [난이도·속도·메모리](performance.md) · [문항별 결과](questions.md) · [틀린 이유](failures.md) · **시험 내용과 측정 방법**
 
 ## 시험 내용 (123문항)
 

@@ -2,7 +2,7 @@
 
 # Why answers failed
 
-[← Home](../README.en.md) · [Open-weight rankings](ranking.en.md) · [Rankings including cloud models](cloud.en.md) · [Difficulty, speed and memory](performance.en.md) · [Results by question](questions.en.md) · **Why answers failed** · [Benchmark and method](method.en.md)
+[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Difficulty, speed and memory](performance.en.md) · [Results by question](questions.en.md) · **Why answers failed** · [Benchmark and method](method.en.md)
 
 Causes were confirmed by comparing answers with the key or rerunning the submitted code. Details that would reveal an answer are omitted.
 
@@ -29,12 +29,12 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | 15 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
 | 16 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
 | 17 | GPT‑6.1 Terra (medium) | OpenAI Cloud | 115/123 | 7 | 1 | 0 | **8** |
-| 18 | GPT‑6.1 Terra (high) | OpenAI Cloud | 114/123 | 7 | 2 | 0 | **9** |
-| 19 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 18 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 19 | GPT‑6.1 Terra (high) | OpenAI Cloud | 114/123 | 7 | 2 | 0 | **9** |
 | 20 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
 | 21 | GPT‑6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
-| 22 | GPT‑6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
-| 23 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 22 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 23 | GPT‑6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
 | 24 | GPT‑6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
 | 25 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
@@ -209,23 +209,6 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 </details>
 
 <details>
-<summary><b>GPT-6.1 Terra (high)</b> · OpenAI Cloud · 9 failed</summary>
-
-| Question | Area | Type | Cause |
-| --- | --- | --- | --- |
-| L3-23 | Classification | Format error | All judgments were right, but the label and rule ID were written in swapped order. |
-| L4-02 | Coding | Wrong answer | A call was written without parentheses, causing a syntax error. |
-| L5-16 | Reasoning | Wrong answer | The smallest counterexample was right, but the history counts were left empty. |
-| L5-17 | Reasoning | Wrong answer | The correction count, records, and first ordering were right, but the number of orderings was wrong. |
-| L5-23 | Classification | Format error | All judgments were right, but the request text was written in place of the label. |
-| L5-30 | Reasoning | Wrong answer | Only stated that it could not compute the answer. |
-| L5-31 | Reasoning | Wrong answer | The number of optimal eviction strings and the first one were right, but the minimum cost was understated. |
-| L5-32 | Reasoning | Wrong answer | Only stated that it could not compute the answer. |
-| L5-33 | Reasoning | Wrong answer | The no-pass case was right, but the case with passes was left empty. |
-
-</details>
-
-<details>
 <summary><b>Mistral 5 Flash</b> · llama.cpp · 9 failed</summary>
 
 | Question | Area | Type | Cause |
@@ -239,6 +222,23 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | L4-07 | Reasoning | Format error | The content matches the key, but a backslash before every quotation mark made it invalid JSON. It is present in the output before server processing, so the model wrote it. |
 | L4-19 | Classification | Format error | The content matches the key, but a backslash before every quotation mark made it invalid JSON. It is present in the output before server processing, so the model wrote it. |
 | L5-22 | Classification | Format error | The content matches the key, but a backslash before every quotation mark made it invalid JSON. It is present in the output before server processing, so the model wrote it. |
+
+</details>
+
+<details>
+<summary><b>GPT-6.1 Terra (high)</b> · OpenAI Cloud · 9 failed</summary>
+
+| Question | Area | Type | Cause |
+| --- | --- | --- | --- |
+| L3-23 | Classification | Format error | All judgments were right, but the label and rule ID were written in swapped order. |
+| L4-02 | Coding | Wrong answer | A call was written without parentheses, causing a syntax error. |
+| L5-16 | Reasoning | Wrong answer | The smallest counterexample was right, but the history counts were left empty. |
+| L5-17 | Reasoning | Wrong answer | The correction count, records, and first ordering were right, but the number of orderings was wrong. |
+| L5-23 | Classification | Format error | All judgments were right, but the request text was written in place of the label. |
+| L5-30 | Reasoning | Wrong answer | Only stated that it could not compute the answer. |
+| L5-31 | Reasoning | Wrong answer | The number of optimal eviction strings and the first one were right, but the minimum cost was understated. |
+| L5-32 | Reasoning | Wrong answer | Only stated that it could not compute the answer. |
+| L5-33 | Reasoning | Wrong answer | The no-pass case was right, but the case with passes was left empty. |
 
 </details>
 
@@ -285,34 +285,6 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 </details>
 
 <details>
-<summary><b>GPT-6 Luna (high)</b> · OpenAI Cloud · 20 failed</summary>
-
-| Question | Area | Type | Cause |
-| --- | --- | --- | --- |
-| L3-07 | Coding | Wrong answer | Returned the unserved count without subtracting what the root itself processed. (1 of 7 tests passed) |
-| L3-13 | Reasoning | Wrong answer | Reported a lower minimum fare than possible for one endpoint with last color B. |
-| L3-23 | Classification | Format error | All judgments were right, but the rule ID was also written in place of the label. |
-| L4-09 | Reasoning | Wrong answer | The chosen tests were right, but a suppressed row was listed among the emitted rows of one test. |
-| L4-13 | Coding | Wrong answer | Binary-searched a list that was not sorted by end time, failing on some inputs. (7 of 8 tests passed) |
-| L4-15 | Reasoning | Wrong answer | The fixed question set was right, but the minimum number of adaptive questions was overstated. |
-| L4-16 | Reasoning | Wrong answer | The second-move direction was right, but both score differences by first move were wrong. |
-| L4-22 | Classification | Wrong answer | Judged one resolution notice for an open case as unrelated. |
-| L4-23 | Classification | Format error | All judgments were right, but an extra closing bracket made the output invalid JSON. |
-| L5-07 | Reasoning | Wrong answer | Left out one changed group from the notifications. |
-| L5-14 | Reasoning | Wrong answer | Overstated the minimum maximum regret by one; scores and the final assignment were also wrong. |
-| L5-16 | Reasoning | Wrong answer | The smallest counterexample was right, but non-terminal strings were counted, giving wrong history counts. |
-| L5-17 | Reasoning | Wrong answer | Included a read record not achievable with the minimum correction and miscounted the orderings. |
-| L5-19 | Classification | Format error | All judgments were right, but an extra closing bracket made the output invalid JSON. |
-| L5-24 | Coding | Wrong answer | Passed the other tests but timed out on one long input. (6 of 7 tests passed) |
-| L5-29 | Reasoning | Wrong answer | The proposed input was not a counterexample at all, and the JSON shape was also wrong. |
-| L5-30 | Reasoning | Wrong answer | The worst-case cost was right, but the cost sum and first column were wrong. |
-| L5-31 | Reasoning | Wrong answer | The minimum cost was right, but the number of optimal eviction strings and the first one were wrong. |
-| L5-32 | Reasoning | Wrong answer | Overstated the minimum length by one and gave no other values. |
-| L5-33 | Reasoning | Wrong answer | The move strings were not the lexicographically smallest, and the score difference without passes was wrong. |
-
-</details>
-
-<details>
 <summary><b>Qwen4 35B A3B + LoRA</b> · llama.cpp · 20 failed</summary>
 
 | Question | Area | Type | Cause |
@@ -337,6 +309,34 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | L5-26 | Coding | Wrong answer | Miscalculated both area and perimeter for partly touching rectangles and layouts with holes. (4 of 8 tests passed) |
 | L5-29 | Reasoning | No answer | Did not finish within the 393,216-token output cap. |
 | L5-30 | Reasoning | No answer | Did not finish within the 393,216-token output cap. |
+
+</details>
+
+<details>
+<summary><b>GPT-6 Luna (high)</b> · OpenAI Cloud · 20 failed</summary>
+
+| Question | Area | Type | Cause |
+| --- | --- | --- | --- |
+| L3-07 | Coding | Wrong answer | Returned the unserved count without subtracting what the root itself processed. (1 of 7 tests passed) |
+| L3-13 | Reasoning | Wrong answer | Reported a lower minimum fare than possible for one endpoint with last color B. |
+| L3-23 | Classification | Format error | All judgments were right, but the rule ID was also written in place of the label. |
+| L4-09 | Reasoning | Wrong answer | The chosen tests were right, but a suppressed row was listed among the emitted rows of one test. |
+| L4-13 | Coding | Wrong answer | Binary-searched a list that was not sorted by end time, failing on some inputs. (7 of 8 tests passed) |
+| L4-15 | Reasoning | Wrong answer | The fixed question set was right, but the minimum number of adaptive questions was overstated. |
+| L4-16 | Reasoning | Wrong answer | The second-move direction was right, but both score differences by first move were wrong. |
+| L4-22 | Classification | Wrong answer | Judged one resolution notice for an open case as unrelated. |
+| L4-23 | Classification | Format error | All judgments were right, but an extra closing bracket made the output invalid JSON. |
+| L5-07 | Reasoning | Wrong answer | Left out one changed group from the notifications. |
+| L5-14 | Reasoning | Wrong answer | Overstated the minimum maximum regret by one; scores and the final assignment were also wrong. |
+| L5-16 | Reasoning | Wrong answer | The smallest counterexample was right, but non-terminal strings were counted, giving wrong history counts. |
+| L5-17 | Reasoning | Wrong answer | Included a read record not achievable with the minimum correction and miscounted the orderings. |
+| L5-19 | Classification | Format error | All judgments were right, but an extra closing bracket made the output invalid JSON. |
+| L5-24 | Coding | Wrong answer | Passed the other tests but timed out on one long input. (6 of 7 tests passed) |
+| L5-29 | Reasoning | Wrong answer | The proposed input was not a counterexample at all, and the JSON shape was also wrong. |
+| L5-30 | Reasoning | Wrong answer | The worst-case cost was right, but the cost sum and first column were wrong. |
+| L5-31 | Reasoning | Wrong answer | The minimum cost was right, but the number of optimal eviction strings and the first one were wrong. |
+| L5-32 | Reasoning | Wrong answer | Overstated the minimum length by one and gave no other values. |
+| L5-33 | Reasoning | Wrong answer | The move strings were not the lexicographically smallest, and the score difference without passes was wrong. |
 
 </details>
 

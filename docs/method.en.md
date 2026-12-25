@@ -2,7 +2,7 @@
 
 # Benchmark and method
 
-[← Home](../README.en.md) · [Open-weight rankings](ranking.en.md) · [Rankings including cloud models](cloud.en.md) · [Difficulty, speed and memory](performance.en.md) · [Results by question](questions.en.md) · [Why answers failed](failures.en.md) · **Benchmark and method**
+[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Difficulty, speed and memory](performance.en.md) · [Results by question](questions.en.md) · [Why answers failed](failures.en.md) · **Benchmark and method**
 
 ## What the benchmark covers (123 questions)
 

@@ -2,7 +2,7 @@
 
 # 난이도·속도·메모리
 
-[← 메인](../README.md) · [오픈웨이트 전체 순위](ranking.md) · [클라우드 포함 순위](cloud.md) · **난이도·속도·메모리** · [문항별 결과](questions.md) · [틀린 이유](failures.md) · [시험 내용과 측정 방법](method.md)
+[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · **난이도·속도·메모리** · [문항별 결과](questions.md) · [틀린 이유](failures.md) · [시험 내용과 측정 방법](method.md)
 
 ## 난이도별 점수
 
@@ -27,12 +27,12 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 | 15 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 18/18 | 20/20 | 24/24 | 21/23 | 35/38 |
 | 16 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 17/18 | 20/20 | 24/24 | 20/23 | 34/38 |
 | 17 | GPT‑6.1 Terra (medium) | OpenAI Cloud | 18/18 | 20/20 | 22/24 | 22/23 | 33/38 |
-| 18 | GPT‑6.1 Terra (high) | OpenAI Cloud | 18/18 | 20/20 | 23/24 | 22/23 | 31/38 |
-| 19 | Mistral 5 Flash | llama.cpp | 17/18 | 17/20 | 22/24 | 21/23 | 37/38 |
+| 18 | Mistral 5 Flash | llama.cpp | 17/18 | 17/20 | 22/24 | 21/23 | 37/38 |
+| 19 | GPT‑6.1 Terra (high) | OpenAI Cloud | 18/18 | 20/20 | 23/24 | 22/23 | 31/38 |
 | 20 | Qwen3.8 Flash Next | llama.cpp | 18/18 | 17/20 | 22/24 | 23/23 | 33/38 |
 | 21 | GPT‑6 Luna (xhigh) | OpenAI Cloud | 17/18 | 18/20 | 21/24 | 22/23 | 29/38 |
-| 22 | GPT‑6 Luna (high) | OpenAI Cloud | 18/18 | 20/20 | 21/24 | 17/23 | 27/38 |
-| 23 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | 17/18 | 18/20 | 23/24 | 21/23 | 24/38 |
+| 22 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | 17/18 | 18/20 | 23/24 | 21/23 | 24/38 |
+| 23 | GPT‑6 Luna (high) | OpenAI Cloud | 18/18 | 20/20 | 21/24 | 17/23 | 27/38 |
 | 24 | GPT‑6 Luna (medium) | OpenAI Cloud | 18/18 | 18/20 | 22/24 | 20/23 | 21/38 |
 | 25 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | 14/18 | 16/20 | 20/24 | 16/23 | 25/38 |
 
@@ -57,12 +57,12 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 | 15 | DeepSeek V4.1 Flash 12.14 | 44.4 | 7⁠시⁠간 58⁠분 (123⁠문⁠항⁠) | 271.3 GiB (53.0%) | 203.5 GiB (39.7%) | 실⁠행 중 최⁠대 |
 | 16 | Claude Sonnet 5.6 (medium) | 103.5 ‡ | 11⁠분 (123⁠문⁠항⁠) | — | — | — |
 | 17 | GPT‑6.1 Terra (medium) | 28.5 ‡ | 13⁠분 (123⁠문⁠항⁠) | — | — | — |
-| 18 | GPT‑6.1 Terra (high) | 31.5 ‡ | 16⁠분 (123⁠문⁠항⁠) | — | — | — |
-| 19 | Mistral 5 Flash | 31.3 | 11⁠시⁠간 36⁠분 (123⁠문⁠항⁠) | 238.4 GiB (46.6%) | 241.5 GiB (47.2%) | 실⁠행 중 최⁠대 |
+| 18 | Mistral 5 Flash | 31.3 | 11⁠시⁠간 36⁠분 (123⁠문⁠항⁠) | 238.4 GiB (46.6%) | 241.5 GiB (47.2%) | 실⁠행 중 최⁠대 |
+| 19 | GPT‑6.1 Terra (high) | 31.5 ‡ | 16⁠분 (123⁠문⁠항⁠) | — | — | — |
 | 20 | Qwen3.8 Flash Next | 58.4 | 18⁠시⁠간 32⁠분 (123⁠문⁠항⁠) | 162.7 GiB (31.8%) | 140.7 GiB (27.5%) | 실⁠행 중 최⁠대 |
 | 21 | GPT‑6 Luna (xhigh) | 39.8 ‡ | 1⁠시⁠간 4⁠분 (123⁠문⁠항⁠) | — | — | — |
-| 22 | GPT‑6 Luna (high) | 38.1 ‡ | 33⁠분 (123⁠문⁠항⁠) | — | — | — |
-| 23 | Qwen4 35B A3B<br>+ LoRA | 95.1 | 8⁠시⁠간 54⁠분 (123⁠문⁠항⁠) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | 실⁠행 중 최⁠대 |
+| 22 | Qwen4 35B A3B<br>+ LoRA | 95.1 | 8⁠시⁠간 54⁠분 (123⁠문⁠항⁠) | 51.3 GiB (10.0%) | 64.8 GiB (12.7%) | 실⁠행 중 최⁠대 |
+| 23 | GPT‑6 Luna (high) | 38.1 ‡ | 33⁠분 (123⁠문⁠항⁠) | — | — | — |
 | 24 | GPT‑6 Luna (medium) | 37.9 ‡ | 25⁠분 (123⁠문⁠항⁠) | — | — | — |
 | 25 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | 361.8 | 1⁠시⁠간 16⁠분 (123⁠문⁠항⁠) | 15.8 GiB (3.1%) | 46.1 GiB (9.0%) | 실⁠행 중 최⁠대 |
 
@@ -93,12 +93,12 @@ L1이 가장 쉽고 L5가 가장 어렵습니다.
 | 15 | DeepSeek V4.1 Flash 12.14 | UD-Q2_K_XL | llama.cpp b13494 | 1,000,192 | 393,216–600,000 | max |
 | 16 | Claude Sonnet 5.6 (medium) | — | Anthropic Cloud | — | 128,000 | medium |
 | 17 | GPT‑6.1 Terra (medium) | — | OpenAI Cloud | — | 지⁠정 안 함 | medium |
-| 18 | GPT‑6.1 Terra (high) | — | OpenAI Cloud | — | 지⁠정 안 함 | high |
-| 19 | Mistral 5 Flash | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
+| 18 | Mistral 5 Flash | MXFP4 | llama.cpp b13494 | 1,000,192 | 393,216 | max |
+| 19 | GPT‑6.1 Terra (high) | — | OpenAI Cloud | — | 지⁠정 안 함 | high |
 | 20 | Qwen3.8 Flash Next | Q8_0 | llama.cpp b13146 | 262,144 | 261,414–261,922 | xhigh |
 | 21 | GPT‑6 Luna (xhigh) | — | OpenAI Cloud | — | 지⁠정 안 함 | xhigh |
-| 22 | GPT‑6 Luna (high) | — | OpenAI Cloud | — | 지⁠정 안 함 | high |
-| 23 | Qwen4 35B A3B<br>+ LoRA | Q4_K_M | llama.cpp b13146 | 524,288 | 393,216 | xhigh |
+| 22 | Qwen4 35B A3B<br>+ LoRA | Q4_K_M | llama.cpp b13146 | 524,288 | 393,216 | xhigh |
+| 23 | GPT‑6 Luna (high) | — | OpenAI Cloud | — | 지⁠정 안 함 | high |
 | 24 | GPT‑6 Luna (medium) | — | OpenAI Cloud | — | 지⁠정 안 함 | medium |
 | 25 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Q4_K_M | Splash 1.8.1 | 1,000,000 | 393,216 | xhigh |
 
