@@ -135,63 +135,34 @@ Cloud models removed; only configurations run on this Mac, re-ranked.
 
 Every configuration attempted all 123 questions.
 
-| Rank | Configuration | Effort | Coding | Reasoning | Summary | Classification | Overall | Total time | tok/s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Opus 5.6 (high) | high | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 15 min | 67.7 ‡ |
-| 🥈 | Claude Sonnet 5.6 (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 21 min | 136.2 ‡ |
-| 🥉 | Claude Opus 5.6 (medium) | medium | 53/53 | 39/40 | 15/15 | 15/15 | **122/123** | 13 min | 63.7 ‡ |
-| 4 | GPT-6.1 Terra (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 13/15 | **121/123** | 24 min | 30.7 ‡ |
-| 5 | Muse Glimmer 1.5 | xhigh | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 5 h 29 min | 46.1 |
-| 6 | GPT-6.2 Sol | medium | 53/53 | 38/40 | 15/15 | 14/15 | **120/123** | 15 min | 26.2 ‡ |
-| 7 | Mistral 5 Nano | max | 53/53 | 39/40 | 15/15 | 13/15 | **120/123** | 8 h 58 min | 78.6 |
-| 8 | Claude Haiku 5.5 (high) | high | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 42 min | 179.7 ‡ |
-| 9 | Claude Haiku 5.5 (xhigh) | xhigh | 53/53 | 38/40 | 15/15 | 13/15 | **119/123** | 59 min | 194.2 ‡ |
-| 10 | Muse Glimmer 1.5 + DFlash (muse-inference) | xhigh | 51/53 | 38/40 | 15/15 | 15/15 | **119/123** | 2 h 43 min | 108.3 ‡ |
-| 11 | Muse Glimmer 1.5 + DFlash | xhigh | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 5 h 1 min | 79.9 |
-| 12 | Claude Sonnet 5.6 (high) | high | 50/53 | 40/40 | 15/15 | 13/15 | **118/123** | 14 min | 116.6 ‡ |
-| 13 | Claude Haiku 5.5 (medium) | medium | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34 min | 198.4 ‡ |
-| 14 | DeepSeek V4.1 Flash 12.14 | max | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7 h 58 min | 44.4 |
-| 15 | Claude Sonnet 5.6 (medium) | medium | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11 min | 103.5 ‡ |
-| 16 | GPT-6.1 Terra (medium) | medium | 53/53 | 33/40 | 15/15 | 14/15 | **115/123** | 13 min | 28.5 ‡ |
-| 17 | GPT-6.1 Terra (high) | high | 52/53 | 34/40 | 15/15 | 13/15 | **114/123** | 16 min | 31.5 ‡ |
-| 18 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
-| 19 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
-| 20 | GPT-6 Luna (xhigh) | xhigh | 50/53 | 32/40 | 15/15 | 10/15 | **107/123** | 1 h 4 min | 39.8 ‡ |
-| 21 | GPT-6 Luna (high) | high | 50/53 | 27/40 | 15/15 | 11/15 | **103/123** | 33 min | 38.1 ‡ |
-| 22 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
-| 23 | GPT-6 Luna (medium) | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
-| 24 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
+`14 (+1)/15` means 14 of 15 passed, plus one more answer whose content matched the key but whose format was wrong. The accepted total counts those as passes; ranks follow passes.
 
-### Format errors by area
-
-`14 (+1)/15` means 14 of 15 passed, plus one more answer whose content matched the key but whose format was wrong. Ranks follow passes.
-
-| Rank | Configuration | Coding | Reasoning | Summary | Classification | Passed | Format error | With format errors accepted |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Opus 5.6 (high) | 53/53 | 40/40 | 15/15 | 15/15 | 123 | 0 | 123 |
-| 🥈 | Claude Sonnet 5.6 (xhigh) | 53/53 | 40/40 | 15/15 | 15/15 | 123 | 0 | 123 |
-| 🥉 | Claude Opus 5.6 (medium) | 53/53 | 39/40 | 15/15 | 15/15 | 122 | 0 | 122 |
-| 4 | GPT-6.1 Terra (xhigh) | 53/53 | 40/40 | 15/15 | 13/15 | 121 | 0 | 121 |
-| 5 | Muse Glimmer 1.5 | 53/53 | 39/40 | 15/15 | 14/15 | 121 | 0 | 121 |
-| 6 | GPT-6.2 Sol | 53/53 | 38/40 | 15/15 | 14 (+1)/15 | 120 | 1 | 121 |
-| 7 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13 (+1)/15 | 120 | 1 | 121 |
-| 8 | Claude Haiku 5.5 (high) | 53/53 | 38 (+1)/40 | 15/15 | 13 (+1)/15 | 119 | 2 | 121 |
-| 9 | Claude Haiku 5.5 (xhigh) | 53/53 | 38/40 | 15/15 | 13 (+1)/15 | 119 | 1 | 120 |
-| 10 | Muse Glimmer 1.5 + DFlash (muse-inference) | 51/53 | 38/40 | 15/15 | 15/15 | 119 | 0 | 119 |
-| 11 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | 119 | 0 | 119 |
-| 12 | Claude Sonnet 5.6 (high) | 50 (+3)/53 | 40/40 | 15/15 | 13/15 | 118 | 3 | 121 |
-| 13 | Claude Haiku 5.5 (medium) | 53/53 | 38 (+1)/40 | 15/15 | 12 (+2)/15 | 118 | 3 | 121 |
-| 14 | DeepSeek V4.1 Flash 12.14 | 52/53 | 38/40 | 15/15 | 13 (+1)/15 | 118 | 1 | 119 |
-| 15 | Claude Sonnet 5.6 (medium) | 48 (+5)/53 | 38/40 | 15/15 | 14 (+1)/15 | 115 | 6 | 121 |
-| 16 | GPT-6.1 Terra (medium) | 53/53 | 33/40 | 15/15 | 14 (+1)/15 | 115 | 1 | 116 |
-| 17 | GPT-6.1 Terra (high) | 52/53 | 34/40 | 15/15 | 13 (+2)/15 | 114 | 2 | 116 |
-| 18 | Mistral 5 Flash | 53/53 | 39 (+1)/40 | 15/15 | 7 (+8)/15 | 114 | 9 | 123 |
-| 19 | Qwen3.8 Flash Next | 47/53 | 37/40 | 15/15 | 14 (+1)/15 | 113 | 1 | 114 |
-| 20 | GPT-6 Luna (xhigh) | 50/53 | 32/40 | 15/15 | 10 (+4)/15 | 107 | 4 | 111 |
-| 21 | GPT-6 Luna (high) | 50/53 | 27/40 | 15/15 | 11 (+3)/15 | 103 | 3 | 106 |
-| 22 | Qwen4 35B A3B + LoRA | 46 (+1)/53 | 33 (+1)/40 | 14 (+1)/15 | 10 (+3)/15 | 103 | 6 | 109 |
-| 23 | GPT-6 Luna (medium) | 48/53 | 26/40 | 15/15 | 10 (+3)/15 | 99 | 3 | 102 |
-| 24 | Qwen4 35B A3B + LoRA + DFlash | 43 (+2)/53 | 28 (+1)/40 | 12 (+1)/15 | 8 (+2)/15 | 91 | 6 | 97 |
+| Rank | Configuration | Effort | Coding | Reasoning | Summary | Classification | Overall | Format error | With format errors accepted | Total time | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Claude Opus 5.6 (high) | high | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 0 | 123 | 15 min | 67.7 ‡ |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 15/15 | **123/123** | 0 | 123 | 21 min | 136.2 ‡ |
+| 🥉 | Claude Opus 5.6 (medium) | medium | 53/53 | 39/40 | 15/15 | 15/15 | **122/123** | 0 | 122 | 13 min | 63.7 ‡ |
+| 4 | GPT-6.1 Terra (xhigh) | xhigh | 53/53 | 40/40 | 15/15 | 13/15 | **121/123** | 0 | 121 | 24 min | 30.7 ‡ |
+| 5 | Muse Glimmer 1.5 | xhigh | 53/53 | 39/40 | 15/15 | 14/15 | **121/123** | 0 | 121 | 5 h 29 min | 46.1 |
+| 6 | GPT-6.2 Sol | medium | 53/53 | 38/40 | 15/15 | 14 (+1)/15 | **120/123** | 1 | 121 | 15 min | 26.2 ‡ |
+| 7 | Mistral 5 Nano | max | 53/53 | 39/40 | 15/15 | 13 (+1)/15 | **120/123** | 1 | 121 | 8 h 58 min | 78.6 |
+| 8 | Claude Haiku 5.5 (high) | high | 53/53 | 38 (+1)/40 | 15/15 | 13 (+1)/15 | **119/123** | 2 | 121 | 42 min | 179.7 ‡ |
+| 9 | Claude Haiku 5.5 (xhigh) | xhigh | 53/53 | 38/40 | 15/15 | 13 (+1)/15 | **119/123** | 1 | 120 | 59 min | 194.2 ‡ |
+| 10 | Muse Glimmer 1.5 + DFlash (muse-inference) | xhigh | 51/53 | 38/40 | 15/15 | 15/15 | **119/123** | 0 | 119 | 2 h 43 min | 108.3 ‡ |
+| 11 | Muse Glimmer 1.5 + DFlash | xhigh | 50/53 | 39/40 | 15/15 | 15/15 | **119/123** | 0 | 119 | 5 h 1 min | 79.9 |
+| 12 | Claude Sonnet 5.6 (high) | high | 50 (+3)/53 | 40/40 | 15/15 | 13/15 | **118/123** | 3 | 121 | 14 min | 116.6 ‡ |
+| 13 | Claude Haiku 5.5 (medium) | medium | 53/53 | 38 (+1)/40 | 15/15 | 12 (+2)/15 | **118/123** | 3 | 121 | 34 min | 198.4 ‡ |
+| 14 | DeepSeek V4.1 Flash 12.14 | max | 52/53 | 38/40 | 15/15 | 13 (+1)/15 | **118/123** | 1 | 119 | 7 h 58 min | 44.4 |
+| 15 | Claude Sonnet 5.6 (medium) | medium | 48 (+5)/53 | 38/40 | 15/15 | 14 (+1)/15 | **115/123** | 6 | 121 | 11 min | 103.5 ‡ |
+| 16 | GPT-6.1 Terra (medium) | medium | 53/53 | 33/40 | 15/15 | 14 (+1)/15 | **115/123** | 1 | 116 | 13 min | 28.5 ‡ |
+| 17 | GPT-6.1 Terra (high) | high | 52/53 | 34/40 | 15/15 | 13 (+2)/15 | **114/123** | 2 | 116 | 16 min | 31.5 ‡ |
+| 18 | Mistral 5 Flash | max | 53/53 | 39 (+1)/40 | 15/15 | 7 (+8)/15 | **114/123** | 9 | 123 | 11 h 36 min | 31.3 |
+| 19 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14 (+1)/15 | **113/123** | 1 | 114 | 18 h 32 min | 58.4 |
+| 20 | GPT-6 Luna (xhigh) | xhigh | 50/53 | 32/40 | 15/15 | 10 (+4)/15 | **107/123** | 4 | 111 | 1 h 4 min | 39.8 ‡ |
+| 21 | GPT-6 Luna (high) | high | 50/53 | 27/40 | 15/15 | 11 (+3)/15 | **103/123** | 3 | 106 | 33 min | 38.1 ‡ |
+| 22 | Qwen4 35B A3B + LoRA | xhigh | 46 (+1)/53 | 33 (+1)/40 | 14 (+1)/15 | 10 (+3)/15 | **103/123** | 6 | 109 | 8 h 54 min | 95.1 |
+| 23 | GPT-6 Luna (medium) | medium | 48/53 | 26/40 | 15/15 | 10 (+3)/15 | **99/123** | 3 | 102 | 25 min | 37.9 ‡ |
+| 24 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43 (+2)/53 | 28 (+1)/40 | 12 (+1)/15 | 8 (+2)/15 | **91/123** | 6 | 97 | 1 h 16 min | 361.8 |
 
 ### Details
 
