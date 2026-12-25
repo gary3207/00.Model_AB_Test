@@ -2,7 +2,7 @@
 
 # Korean coding and reasoning benchmark for local AI models
 
-How many of 123 Korean-language questions can open-weight models solve on a single Mac Studio? Each combination of model, engine, LoRA, and DFlash is measured separately. Four cloud models, Claude Opus 5.6, Claude Sonnet 5.6, Claude Haiku 5.5, and GPT-6 Luna, took the same questions for comparison.
+How many of 123 Korean-language questions can open-weight models solve on a single Mac Studio? Each combination of model, engine, LoRA, and DFlash is measured separately. Five cloud models, Claude Opus 5.6, Claude Sonnet 5.6, Claude Haiku 5.5, GPT-6 Luna, and GPT-6.1 Terra, took the same questions for comparison.
 
 ## Results
 
@@ -23,13 +23,14 @@ How many of 123 Korean-language questions can open-weight models solve on a sing
 | 11 | **Claude Haiku 5.5** | medium | Anthropic Cloud | — | — | **118** / 123 | 34 min | 198.4 ‡ | — |
 | 12 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **118** / 123 | 7 h 58 min | 44.4 | 271.3 GiB (53.0%) |
 | 13 | **Claude Sonnet 5.6** | medium | Anthropic Cloud | — | — | **115** / 123 | 11 min | 103.5 ‡ | — |
-| 14 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11 h 36 min | 31.3 | 238.4 GiB (46.6%) |
-| 15 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
-| 16 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **107** / 123 | 1 h 4 min | 39.8 ‡ | — |
-| 17 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **103** / 123 | 33 min | 38.1 ‡ | — |
-| 18 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
-| 19 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25 min | 37.9 ‡ | — |
-| 20 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
+| 14 | **GPT-6.1 Terra** | medium | OpenAI Cloud | — | — | **115** / 123 | 13 min | 28.5 ‡ | — |
+| 15 | **Mistral 5 Flash**<br>MXFP4 | max | llama.cpp | — | — | **114** / 123 | 11 h 36 min | 31.3 | 238.4 GiB (46.6%) |
+| 16 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **113** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
+| 17 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **107** / 123 | 1 h 4 min | 39.8 ‡ | — |
+| 18 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **103** / 123 | 33 min | 38.1 ‡ | — |
+| 19 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **103** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
+| 20 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **99** / 123 | 25 min | 37.9 ‡ | — |
+| 21 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **91** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
 
 Sorted by questions passed; ties go to the shorter total time, then the higher tok/s. Memory is the server process RSS and its share of 512 GiB. Total time sums the response times of attempted questions, excluding model loading and DeepSeek's manually stopped L5-23. Effort is the reasoning setting sent to the model; names and meanings differ by model, so they are not directly comparable. ‡ Output tokens divided by total response time: it includes queueing and network time for cloud models and prompt processing for muse-inference, so it is not directly comparable with the decode speed of the other local configurations.
 
@@ -53,12 +54,13 @@ For reference: answers whose content matches the key but whose format was wrong 
 | 12 | **Muse Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse-inference | — | ✅ | **119** / 123 | 2 h 43 min | 108.3 ‡ | 19.4 GiB (3.8%) |
 | 13 | **Muse Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | ✅ | **119** / 123 | 5 h 1 min | 79.9 | 40.9 GiB (8.0%) |
 | 14 | **DeepSeek V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | — | **119** / 123 | 7 h 58 min | 44.4 | 271.3 GiB (53.0%) |
-| 15 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
-| 16 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **111** / 123 | 1 h 4 min | 39.8 ‡ | — |
-| 17 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
-| 18 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **106** / 123 | 33 min | 38.1 ‡ | — |
-| 19 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25 min | 37.9 ‡ | — |
-| 20 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
+| 15 | **GPT-6.1 Terra** | medium | OpenAI Cloud | — | — | **116** / 123 | 13 min | 28.5 ‡ | — |
+| 16 | **Qwen3.8 Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | — | **114** / 123 | 18 h 32 min | 58.4 | 162.7 GiB (31.8%) |
+| 17 | **GPT-6 Luna** | xhigh | OpenAI Cloud | — | — | **111** / 123 | 1 h 4 min | 39.8 ‡ | — |
+| 18 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | llama.cpp | ✅ | — | **109** / 123 | 8 h 54 min | 95.1 | 51.3 GiB (10.0%) |
+| 19 | **GPT-6 Luna** | high | OpenAI Cloud | — | — | **106** / 123 | 33 min | 38.1 ‡ | — |
+| 20 | **GPT-6 Luna** | medium | OpenAI Cloud | — | — | **102** / 123 | 25 min | 37.9 ‡ | — |
+| 21 | **Qwen4 35B A3B**<br>Q4_K_M | xhigh | Splash 1.8.1 | ✅ | ✅ | **97** / 123 | 1 h 16 min | 361.8 | 15.8 GiB (3.1%) |
 
 ### Open-weight ranking
 
@@ -111,13 +113,14 @@ Cloud models removed; only configurations run on this Mac, re-ranked.
 | 11 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
 | 12 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
 | 13 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
-| 14 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
-| 15 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 16 | GPT-6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
-| 17 | GPT-6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
-| 18 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
-| 19 | GPT-6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
-| 20 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
+| 14 | GPT-6.1 Terra | OpenAI Cloud | 115/123 | 7 | 1 | 0 | **8** |
+| 15 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 16 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
+| 17 | GPT-6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
+| 18 | GPT-6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
+| 19 | Qwen4 35B A3B + LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 20 | GPT-6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
+| 21 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 ### Scores by area
 
@@ -138,13 +141,14 @@ Every configuration attempted all 123 questions.
 | 11 | Claude Haiku 5.5 (medium) | medium | 53/53 | 38/40 | 15/15 | 12/15 | **118/123** | 34 min | 198.4 ‡ |
 | 12 | DeepSeek V4.1 Flash 12.14 | max | 52/53 | 38/40 | 15/15 | 13/15 | **118/123** | 7 h 58 min | 44.4 |
 | 13 | Claude Sonnet 5.6 (medium) | medium | 48/53 | 38/40 | 15/15 | 14/15 | **115/123** | 11 min | 103.5 ‡ |
-| 14 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
-| 15 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
-| 16 | GPT-6 Luna (xhigh) | xhigh | 50/53 | 32/40 | 15/15 | 10/15 | **107/123** | 1 h 4 min | 39.8 ‡ |
-| 17 | GPT-6 Luna (high) | high | 50/53 | 27/40 | 15/15 | 11/15 | **103/123** | 33 min | 38.1 ‡ |
-| 18 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
-| 19 | GPT-6 Luna (medium) | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
-| 20 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
+| 14 | GPT-6.1 Terra | medium | 53/53 | 33/40 | 15/15 | 14/15 | **115/123** | 13 min | 28.5 ‡ |
+| 15 | Mistral 5 Flash | max | 53/53 | 39/40 | 15/15 | 7/15 | **114/123** | 11 h 36 min | 31.3 |
+| 16 | Qwen3.8 Flash Next | xhigh | 47/53 | 37/40 | 15/15 | 14/15 | **113/123** | 18 h 32 min | 58.4 |
+| 17 | GPT-6 Luna (xhigh) | xhigh | 50/53 | 32/40 | 15/15 | 10/15 | **107/123** | 1 h 4 min | 39.8 ‡ |
+| 18 | GPT-6 Luna (high) | high | 50/53 | 27/40 | 15/15 | 11/15 | **103/123** | 33 min | 38.1 ‡ |
+| 19 | Qwen4 35B A3B + LoRA | xhigh | 46/53 | 33/40 | 14/15 | 10/15 | **103/123** | 8 h 54 min | 95.1 |
+| 20 | GPT-6 Luna (medium) | medium | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
+| 21 | Qwen4 35B A3B + LoRA + DFlash | xhigh | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
 
 ### Details
 
@@ -175,7 +179,7 @@ Reasoning, summary, and classification answers must match the expected JSON in b
 
 - **Hardware:** Mac Studio M5 Ultra with 512 GiB of unified memory
 - **Attempts:** one per question, in a fresh conversation without tools; local models run at temperature 0 and seed 42
-- **Cloud models:** Claude Opus 5.6, Sonnet 5.6, and Haiku 5.5 were called through an Anthropic subscription and GPT-6 Luna through an OpenAI subscription, with no temperature or seed set. The one-line default system prompt that subscription calls require was included. The benchmark requests contained no answers or grading tests.
+- **Cloud models:** Claude Opus 5.6, Sonnet 5.6, and Haiku 5.5 were called through an Anthropic subscription and GPT-6 Luna and GPT-6.1 Terra through an OpenAI subscription, with no temperature or seed set. The one-line default system prompt that subscription calls require was included. The benchmark requests contained no answers or grading tests.
 - **Merging:** configurations tested in several batches are combined without counting any question twice
 - **Caveat:** with a single attempt, a gap of one or two questions may be chance. Output caps and context lengths also differ between configurations
 
