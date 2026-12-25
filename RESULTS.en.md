@@ -37,6 +37,37 @@ Every table follows the leaderboard order. Scores are `passed/attempted` out of 
 | 23 | GPT-6 Luna (medium) | medium | OpenAI Cloud | 48/53 | 26/40 | 15/15 | 10/15 | **99/123** | 25 min | 37.9 ‡ |
 | 24 | Qwen4 35B A3B + LoRA + DFlash | xhigh | Splash 1.8.1 | 43/53 | 28/40 | 12/15 | 8/15 | **91/123** | 1 h 16 min | 361.8 |
 
+### Format errors by area
+
+`14 (+1)/15` means 14 of 15 passed, plus one more answer whose content matched the key but whose format was wrong. Ranks follow passes.
+
+| Rank | Configuration | Coding | Reasoning | Summary | Classification | Passed | Format error | With format errors accepted |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Claude Opus 5.6 (high) | 53/53 | 40/40 | 15/15 | 15/15 | 123 | 0 | 123 |
+| 🥈 | Claude Sonnet 5.6 (xhigh) | 53/53 | 40/40 | 15/15 | 15/15 | 123 | 0 | 123 |
+| 🥉 | Claude Opus 5.6 (medium) | 53/53 | 39/40 | 15/15 | 15/15 | 122 | 0 | 122 |
+| 4 | GPT-6.1 Terra (xhigh) | 53/53 | 40/40 | 15/15 | 13/15 | 121 | 0 | 121 |
+| 5 | Muse Glimmer 1.5 | 53/53 | 39/40 | 15/15 | 14/15 | 121 | 0 | 121 |
+| 6 | GPT-6.2 Sol | 53/53 | 38/40 | 15/15 | 14 (+1)/15 | 120 | 1 | 121 |
+| 7 | Mistral 5 Nano | 53/53 | 39/40 | 15/15 | 13 (+1)/15 | 120 | 1 | 121 |
+| 8 | Claude Haiku 5.5 (high) | 53/53 | 38 (+1)/40 | 15/15 | 13 (+1)/15 | 119 | 2 | 121 |
+| 9 | Claude Haiku 5.5 (xhigh) | 53/53 | 38/40 | 15/15 | 13 (+1)/15 | 119 | 1 | 120 |
+| 10 | Muse Glimmer 1.5 + DFlash (muse-inference) | 51/53 | 38/40 | 15/15 | 15/15 | 119 | 0 | 119 |
+| 11 | Muse Glimmer 1.5 + DFlash | 50/53 | 39/40 | 15/15 | 15/15 | 119 | 0 | 119 |
+| 12 | Claude Sonnet 5.6 (high) | 50 (+3)/53 | 40/40 | 15/15 | 13/15 | 118 | 3 | 121 |
+| 13 | Claude Haiku 5.5 (medium) | 53/53 | 38 (+1)/40 | 15/15 | 12 (+2)/15 | 118 | 3 | 121 |
+| 14 | DeepSeek V4.1 Flash 12.14 | 52/53 | 38/40 | 15/15 | 13 (+1)/15 | 118 | 1 | 119 |
+| 15 | Claude Sonnet 5.6 (medium) | 48 (+5)/53 | 38/40 | 15/15 | 14 (+1)/15 | 115 | 6 | 121 |
+| 16 | GPT-6.1 Terra (medium) | 53/53 | 33/40 | 15/15 | 14 (+1)/15 | 115 | 1 | 116 |
+| 17 | GPT-6.1 Terra (high) | 52/53 | 34/40 | 15/15 | 13 (+2)/15 | 114 | 2 | 116 |
+| 18 | Mistral 5 Flash | 53/53 | 39 (+1)/40 | 15/15 | 7 (+8)/15 | 114 | 9 | 123 |
+| 19 | Qwen3.8 Flash Next | 47/53 | 37/40 | 15/15 | 14 (+1)/15 | 113 | 1 | 114 |
+| 20 | GPT-6 Luna (xhigh) | 50/53 | 32/40 | 15/15 | 10 (+4)/15 | 107 | 4 | 111 |
+| 21 | GPT-6 Luna (high) | 50/53 | 27/40 | 15/15 | 11 (+3)/15 | 103 | 3 | 106 |
+| 22 | Qwen4 35B A3B + LoRA | 46 (+1)/53 | 33 (+1)/40 | 14 (+1)/15 | 10 (+3)/15 | 103 | 6 | 109 |
+| 23 | GPT-6 Luna (medium) | 48/53 | 26/40 | 15/15 | 10 (+3)/15 | 99 | 3 | 102 |
+| 24 | Qwen4 35B A3B + LoRA + DFlash | 43 (+2)/53 | 28 (+1)/40 | 12 (+1)/15 | 8 (+2)/15 | 91 | 6 | 97 |
+
 ## Scores by difficulty
 
 L1 is the easiest level and L5 the hardest.
