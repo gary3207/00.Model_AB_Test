@@ -19,7 +19,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 7 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | **120** | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
 | 8 | **Claude**<br>**Haiku 5.5** | high | Anthropic<br>Cloud | — | **119** | 42⁠분 | 179.7 ‡ | — |
 | 9 | **Claude**<br>**Haiku 5.5** | xhigh | Anthropic<br>Cloud | — | **119** | 59⁠분 | 194.2 ‡ | — |
-| 10 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 10 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑<br>inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
 | 11 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | DFlash | **119** | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
 | 12 | **Claude**<br>**Sonnet 5.6** | high | Anthropic<br>Cloud | — | **118** | 14⁠분 | 116.6 ‡ | — |
 | 13 | **Claude**<br>**Haiku 5.5** | medium | Anthropic<br>Cloud | — | **118** | 34⁠분 | 198.4 ‡ | — |
@@ -56,7 +56,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 11 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | **121** | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
 | 12 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | **121** | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
 | 13 | **Claude**<br>**Haiku 5.5** | xhigh | Anthropic<br>Cloud | — | **120** | 59⁠분 | 194.2 ‡ | — |
-| 14 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 14 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑<br>inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
 | 15 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | DFlash | **119** | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
 | 16 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | **119** | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
 | 17 | **GPT‑6.1**<br>**Terra** | medium | OpenAI<br>Cloud | — | **116** | 13⁠분 | 28.5 ‡ | — |
@@ -76,7 +76,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | **121** | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
 | 🥈 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | **120** | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
-| 🥉 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 🥉 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑<br>inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
 | 4 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | DFlash | **119** | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
 | 5 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | **118** | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
 | 6 | **Mistral**<br>**5 Flash**<br>MXFP4 | max | llama.cpp | — | **114** | 11⁠시⁠간<br>36⁠분 | 31.3 | 238.4 GiB<br>(46.6%) |
@@ -91,7 +91,7 @@ Mac Studio 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 123�
 | 🥇 | **Mistral**<br>**5 Flash**<br>MXFP4 | max | llama.cpp | — | **123** | 11⁠시⁠간<br>36⁠분 | 31.3 | 238.4 GiB<br>(46.6%) |
 | 🥈 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | — | **121** | 5⁠시⁠간<br>29⁠분 | 46.1 | 39.2 GiB<br>(7.7%) |
 | 🥉 | **Mistral**<br>**5 Nano**<br>MXFP4 | max | llama.cpp | — | **121** | 8⁠시⁠간<br>58⁠분 | 78.6 | 67.8 GiB<br>(13.2%) |
-| 4 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 4 | **Muse**<br>**Glimmer 1.5**<br>INT4 · KV 4bit | xhigh | muse‑<br>inference | DFlash | **119** | 2⁠시⁠간<br>43⁠분 | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
 | 5 | **Muse**<br>**Glimmer 1.5**<br>UD-Q4_K_XL | xhigh | llama.cpp | DFlash | **119** | 5⁠시⁠간<br>1⁠분 | 79.9 | 40.9 GiB<br>(8.0%) |
 | 6 | **DeepSeek**<br>**V4.1 Flash 12.14**<br>UD-Q2_K_XL | max | llama.cpp | — | **119** | 7⁠시⁠간<br>58⁠분 | 44.4 | 271.3 GiB<br>(53.0%) |
 | 7 | **Qwen3.8**<br>**Flash Next**<br>Q8_0 | xhigh | llama.cpp | — | **114** | 18⁠시⁠간<br>32⁠분 | 58.4 | 162.7 GiB<br>(31.8%) |
