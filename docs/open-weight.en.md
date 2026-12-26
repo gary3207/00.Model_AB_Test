@@ -30,70 +30,70 @@ Memory is the server process RSS and its share of 512 GiB. Total time sums the r
 
 The number under each heading is the question count.
 
-| Rank | Configuration | Effort | Coding<br>53 | Reasoning<br>40 | Summary<br>15 | Classification<br>15 | Overall<br>123 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | xhigh | 53 | 39 | 15 | 14 | **121** |
-| 🥈 | Mistral 5 Nano | max | 53 | 39 | 15 | 13 (+1) | **120** (+1) |
-| 🥉 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | 51 | 38 | 15 | 15 | **119** |
-| 4 | Muse Glimmer 1.5<br>+ DFlash | xhigh | 50 | 39 | 15 | 15 | **119** |
-| 5 | DeepSeek V4.1 Flash 12.14 | max | 52 | 38 | 15 | 13 (+1) | **118** (+1) |
-| 6 | Mistral 5 Flash | max | 53 | 39 (+1) | 15 | 7 (+8) | **114** (+9) |
-| 7 | Qwen3.8 Flash Next | xhigh | 47 | 37 | 15 | 14 (+1) | **113** (+1) |
-| 8 | Qwen4 35B A3B<br>+ LoRA | xhigh | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** (+6) |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** (+6) |
+| Rank | Configuration | Effort | Coding<br>53 | Reasoning<br>40 | Summary<br>15 | Classification<br>15 | Overall<br>123 | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | xhigh | 53 | 39 | 15 | 14 | **121** | 46.1 |
+| 🥈 | Mistral 5 Nano | max | 53 | 39 | 15 | 13 (+1) | **120** (+1) | 78.6 |
+| 🥉 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | 51 | 38 | 15 | 15 | **119** | 108.3 ‡ |
+| 4 | Muse Glimmer 1.5<br>+ DFlash | xhigh | 50 | 39 | 15 | 15 | **119** | 79.9 |
+| 5 | DeepSeek V4.1 Flash 12.14 | max | 52 | 38 | 15 | 13 (+1) | **118** (+1) | 44.4 |
+| 6 | Mistral 5 Flash | max | 53 | 39 (+1) | 15 | 7 (+8) | **114** (+9) | 31.3 |
+| 7 | Qwen3.8 Flash Next | xhigh | 47 | 37 | 15 | 14 (+1) | **113** (+1) | 58.4 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | xhigh | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** (+6) | 95.1 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** (+6) | 361.8 |
 
 ## Coding ranking
 
-| Rank | Configuration | Engine | Passed / 53 | Time |
-| --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | llama.cpp | **53** | 2 h 45 min |
-| 🥈 | Mistral 5 Nano | llama.cpp | **53** | 4 h 59 min |
-| 🥉 | Mistral 5 Flash | llama.cpp | **53** | 6 h 45 min |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **52** | 6 h 16 min |
-| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **51** | 1 h 29 min |
-| 6 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **50** | 1 h 37 min |
-| 7 | Qwen3.8 Flash Next | llama.cpp | **47** | 13 h 23 min |
-| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **46** (+1) | 4 h 13 min |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **43** (+2) | 36 min |
+| Rank | Configuration | Engine | Passed / 53 | Time | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | llama.cpp | **53** | 2 h 45 min | 46.0 |
+| 🥈 | Mistral 5 Nano | llama.cpp | **53** | 4 h 59 min | 77.5 |
+| 🥉 | Mistral 5 Flash | llama.cpp | **53** | 6 h 45 min | 31.0 |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **52** | 6 h 16 min | 44.4 |
+| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **51** | 1 h 29 min | 92.7 ‡ |
+| 6 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **50** | 1 h 37 min | 75.5 |
+| 7 | Qwen3.8 Flash Next | llama.cpp | **47** | 13 h 23 min | 57.8 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **46** (+1) | 4 h 13 min | 95.0 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **43** (+2) | 36 min | 375.1 |
 
 ## Reasoning ranking
 
-| Rank | Configuration | Engine | Passed / 40 | Time |
-| --- | --- | --- | --- | --- |
-| 🥇 | Mistral 5 Flash | llama.cpp | **39** (+1) | 4 h 31 min |
-| 🥈 | Muse Glimmer 1.5 | llama.cpp | **39** | 2 h 24 min |
-| 🥉 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **39** | 3 h 12 min |
-| 4 | Mistral 5 Nano | llama.cpp | **39** | 3 h 39 min |
-| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **38** | 1 h 6 min |
-| 6 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **38** | 1 h 28 min |
-| 7 | Qwen3.8 Flash Next | llama.cpp | **37** | 4 h 46 min |
-| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **33** (+1) | 4 h 26 min |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **28** (+1) | 36 min |
+| Rank | Configuration | Engine | Passed / 40 | Time | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Mistral 5 Flash | llama.cpp | **39** (+1) | 4 h 31 min | 31.2 |
+| 🥈 | Muse Glimmer 1.5 | llama.cpp | **39** | 2 h 24 min | 46.1 |
+| 🥉 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **39** | 3 h 12 min | 83.0 |
+| 4 | Mistral 5 Nano | llama.cpp | **39** | 3 h 39 min | 78.6 |
+| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **38** | 1 h 6 min | 119.6 ‡ |
+| 6 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **38** | 1 h 28 min | 44.3 |
+| 7 | Qwen3.8 Flash Next | llama.cpp | **37** | 4 h 46 min | 58.7 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **33** (+1) | 4 h 26 min | 95.2 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **28** (+1) | 36 min | 317.3 |
 
 ## Summary ranking
 
-| Rank | Configuration | Engine | Passed / 15 | Time |
-| --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 3 min |
-| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 5 min |
-| 🥉 | Mistral 5 Nano | llama.cpp | **15** | 5 min |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **15** | 6 min |
-| 5 | Muse Glimmer 1.5 | llama.cpp | **15** | 8 min |
-| 6 | Qwen3.8 Flash Next | llama.cpp | **15** | 8 min |
-| 7 | Mistral 5 Flash | llama.cpp | **15** | 9 min |
-| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **14** (+1) | 5 min |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **12** (+1) | 1 min |
+| Rank | Configuration | Engine | Passed / 15 | Time | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 3 min | 118.8 ‡ |
+| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 5 min | 82.6 |
+| 🥉 | Mistral 5 Nano | llama.cpp | **15** | 5 min | 79.9 |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **15** | 6 min | 44.6 |
+| 5 | Muse Glimmer 1.5 | llama.cpp | **15** | 8 min | 46.2 |
+| 6 | Qwen3.8 Flash Next | llama.cpp | **15** | 8 min | 58.3 |
+| 7 | Mistral 5 Flash | llama.cpp | **15** | 9 min | 31.6 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **14** (+1) | 5 min | 95.1 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **12** (+1) | 1 min | 361.4 |
 
 ## Classification ranking
 
-| Rank | Configuration | Engine | Passed / 15 | Time |
-| --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 5 min |
-| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 7 min |
-| 🥉 | Qwen3.8 Flash Next | llama.cpp | **14** (+1) | 14 min |
-| 4 | Muse Glimmer 1.5 | llama.cpp | **14** | 12 min |
-| 5 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **13** (+1) | 8 min |
-| 6 | Mistral 5 Nano | llama.cpp | **13** (+1) | 16 min |
-| 7 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **10** (+3) | 10 min |
-| 8 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **8** (+2) | 3 min |
-| 9 | Mistral 5 Flash | llama.cpp | **7** (+8) | 11 min |
+| Rank | Configuration | Engine | Passed / 15 | Time | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 5 min | 114.4 ‡ |
+| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 7 min | 81.5 |
+| 🥉 | Qwen3.8 Flash Next | llama.cpp | **14** (+1) | 14 min | 58.4 |
+| 4 | Muse Glimmer 1.5 | llama.cpp | **14** | 12 min | 46.3 |
+| 5 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **13** (+1) | 8 min | 44.7 |
+| 6 | Mistral 5 Nano | llama.cpp | **13** (+1) | 16 min | 79.1 |
+| 7 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **10** (+3) | 10 min | 95.2 |
+| 8 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **8** (+2) | 3 min | 316.9 |
+| 9 | Mistral 5 Flash | llama.cpp | **7** (+8) | 11 min | 31.6 |

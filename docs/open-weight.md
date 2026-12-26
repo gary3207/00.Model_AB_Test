@@ -30,70 +30,70 @@
 
 영역 제목 아래 숫자는 문항 수입니다.
 
-| 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 코⁠딩⁠<br>53 | 추⁠론⁠<br>40 | 요⁠약⁠<br>15 | 분⁠류⁠<br>15 | 전⁠체⁠<br>123 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | xhigh | 53 | 39 | 15 | 14 | **121** |
-| 🥈 | Mistral 5 Nano | max | 53 | 39 | 15 | 13 (+1) | **120** (+1) |
-| 🥉 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | 51 | 38 | 15 | 15 | **119** |
-| 4 | Muse Glimmer 1.5<br>+ DFlash | xhigh | 50 | 39 | 15 | 15 | **119** |
-| 5 | DeepSeek V4.1 Flash 12.14 | max | 52 | 38 | 15 | 13 (+1) | **118** (+1) |
-| 6 | Mistral 5 Flash | max | 53 | 39 (+1) | 15 | 7 (+8) | **114** (+9) |
-| 7 | Qwen3.8 Flash Next | xhigh | 47 | 37 | 15 | 14 (+1) | **113** (+1) |
-| 8 | Qwen4 35B A3B<br>+ LoRA | xhigh | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** (+6) |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** (+6) |
+| 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 코⁠딩⁠<br>53 | 추⁠론⁠<br>40 | 요⁠약⁠<br>15 | 분⁠류⁠<br>15 | 전⁠체⁠<br>123 | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | xhigh | 53 | 39 | 15 | 14 | **121** | 46.1 |
+| 🥈 | Mistral 5 Nano | max | 53 | 39 | 15 | 13 (+1) | **120** (+1) | 78.6 |
+| 🥉 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | xhigh | 51 | 38 | 15 | 15 | **119** | 108.3 ‡ |
+| 4 | Muse Glimmer 1.5<br>+ DFlash | xhigh | 50 | 39 | 15 | 15 | **119** | 79.9 |
+| 5 | DeepSeek V4.1 Flash 12.14 | max | 52 | 38 | 15 | 13 (+1) | **118** (+1) | 44.4 |
+| 6 | Mistral 5 Flash | max | 53 | 39 (+1) | 15 | 7 (+8) | **114** (+9) | 31.3 |
+| 7 | Qwen3.8 Flash Next | xhigh | 47 | 37 | 15 | 14 (+1) | **113** (+1) | 58.4 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | xhigh | 46 (+1) | 33 (+1) | 14 (+1) | 10 (+3) | **103** (+6) | 95.1 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | xhigh | 43 (+2) | 28 (+1) | 12 (+1) | 8 (+2) | **91** (+6) | 361.8 |
 
 ## 코딩 순위
 
-| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 53 | 소⁠요⁠시⁠간 |
-| --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5 | llama.cpp | **53** | 2⁠시⁠간 45⁠분 |
-| 🥈 | Mistral 5 Nano | llama.cpp | **53** | 4⁠시⁠간 59⁠분 |
-| 🥉 | Mistral 5 Flash | llama.cpp | **53** | 6⁠시⁠간 45⁠분 |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **52** | 6⁠시⁠간 16⁠분 |
-| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **51** | 1⁠시⁠간 29⁠분 |
-| 6 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **50** | 1⁠시⁠간 37⁠분 |
-| 7 | Qwen3.8 Flash Next | llama.cpp | **47** | 13⁠시⁠간 23⁠분 |
-| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **46** (+1) | 4⁠시⁠간 13⁠분 |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **43** (+2) | 36⁠분 |
+| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 53 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5 | llama.cpp | **53** | 2⁠시⁠간 45⁠분 | 46.0 |
+| 🥈 | Mistral 5 Nano | llama.cpp | **53** | 4⁠시⁠간 59⁠분 | 77.5 |
+| 🥉 | Mistral 5 Flash | llama.cpp | **53** | 6⁠시⁠간 45⁠분 | 31.0 |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **52** | 6⁠시⁠간 16⁠분 | 44.4 |
+| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **51** | 1⁠시⁠간 29⁠분 | 92.7 ‡ |
+| 6 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **50** | 1⁠시⁠간 37⁠분 | 75.5 |
+| 7 | Qwen3.8 Flash Next | llama.cpp | **47** | 13⁠시⁠간 23⁠분 | 57.8 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **46** (+1) | 4⁠시⁠간 13⁠분 | 95.0 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **43** (+2) | 36⁠분 | 375.1 |
 
 ## 추론 순위
 
-| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 40 | 소⁠요⁠시⁠간 |
-| --- | --- | --- | --- | --- |
-| 🥇 | Mistral 5 Flash | llama.cpp | **39** (+1) | 4⁠시⁠간 31⁠분 |
-| 🥈 | Muse Glimmer 1.5 | llama.cpp | **39** | 2⁠시⁠간 24⁠분 |
-| 🥉 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **39** | 3⁠시⁠간 12⁠분 |
-| 4 | Mistral 5 Nano | llama.cpp | **39** | 3⁠시⁠간 39⁠분 |
-| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **38** | 1⁠시⁠간 6⁠분 |
-| 6 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **38** | 1⁠시⁠간 28⁠분 |
-| 7 | Qwen3.8 Flash Next | llama.cpp | **37** | 4⁠시⁠간 46⁠분 |
-| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **33** (+1) | 4⁠시⁠간 26⁠분 |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **28** (+1) | 36⁠분 |
+| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 40 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Mistral 5 Flash | llama.cpp | **39** (+1) | 4⁠시⁠간 31⁠분 | 31.2 |
+| 🥈 | Muse Glimmer 1.5 | llama.cpp | **39** | 2⁠시⁠간 24⁠분 | 46.1 |
+| 🥉 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **39** | 3⁠시⁠간 12⁠분 | 83.0 |
+| 4 | Mistral 5 Nano | llama.cpp | **39** | 3⁠시⁠간 39⁠분 | 78.6 |
+| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **38** | 1⁠시⁠간 6⁠분 | 119.6 ‡ |
+| 6 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **38** | 1⁠시⁠간 28⁠분 | 44.3 |
+| 7 | Qwen3.8 Flash Next | llama.cpp | **37** | 4⁠시⁠간 46⁠분 | 58.7 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **33** (+1) | 4⁠시⁠간 26⁠분 | 95.2 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **28** (+1) | 36⁠분 | 317.3 |
 
 ## 요약 순위
 
-| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 15 | 소⁠요⁠시⁠간 |
-| --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 3⁠분 |
-| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 5⁠분 |
-| 🥉 | Mistral 5 Nano | llama.cpp | **15** | 5⁠분 |
-| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **15** | 6⁠분 |
-| 5 | Muse Glimmer 1.5 | llama.cpp | **15** | 8⁠분 |
-| 6 | Qwen3.8 Flash Next | llama.cpp | **15** | 8⁠분 |
-| 7 | Mistral 5 Flash | llama.cpp | **15** | 9⁠분 |
-| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **14** (+1) | 5⁠분 |
-| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **12** (+1) | 1⁠분 |
+| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 15 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 3⁠분 | 118.8 ‡ |
+| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 5⁠분 | 82.6 |
+| 🥉 | Mistral 5 Nano | llama.cpp | **15** | 5⁠분 | 79.9 |
+| 4 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **15** | 6⁠분 | 44.6 |
+| 5 | Muse Glimmer 1.5 | llama.cpp | **15** | 8⁠분 | 46.2 |
+| 6 | Qwen3.8 Flash Next | llama.cpp | **15** | 8⁠분 | 58.3 |
+| 7 | Mistral 5 Flash | llama.cpp | **15** | 9⁠분 | 31.6 |
+| 8 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **14** (+1) | 5⁠분 | 95.1 |
+| 9 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **12** (+1) | 1⁠분 | 361.4 |
 
 ## 분류 순위
 
-| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 15 | 소⁠요⁠시⁠간 |
-| --- | --- | --- | --- | --- |
-| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 5⁠분 |
-| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 7⁠분 |
-| 🥉 | Qwen3.8 Flash Next | llama.cpp | **14** (+1) | 14⁠분 |
-| 4 | Muse Glimmer 1.5 | llama.cpp | **14** | 12⁠분 |
-| 5 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **13** (+1) | 8⁠분 |
-| 6 | Mistral 5 Nano | llama.cpp | **13** (+1) | 16⁠분 |
-| 7 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **10** (+3) | 10⁠분 |
-| 8 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **8** (+2) | 3⁠분 |
-| 9 | Mistral 5 Flash | llama.cpp | **7** (+8) | 11⁠분 |
+| 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 15 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | **15** | 5⁠분 | 114.4 ‡ |
+| 🥈 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | **15** | 7⁠분 | 81.5 |
+| 🥉 | Qwen3.8 Flash Next | llama.cpp | **14** (+1) | 14⁠분 | 58.4 |
+| 4 | Muse Glimmer 1.5 | llama.cpp | **14** | 12⁠분 | 46.3 |
+| 5 | DeepSeek V4.1 Flash 12.14 | llama.cpp | **13** (+1) | 8⁠분 | 44.7 |
+| 6 | Mistral 5 Nano | llama.cpp | **13** (+1) | 16⁠분 | 79.1 |
+| 7 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | **10** (+3) | 10⁠분 | 95.2 |
+| 8 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | **8** (+2) | 3⁠분 | 316.9 |
+| 9 | Mistral 5 Flash | llama.cpp | **7** (+8) | 11⁠분 | 31.6 |
