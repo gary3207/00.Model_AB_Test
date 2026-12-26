@@ -26,7 +26,7 @@
 
 - **장비:** Mac Studio M5 Ultra, 통합 메모리 512 GiB
 - **풀이:** 문항마다 새 대화에서 도구 없이 한 번만 풉니다. 로컬 모델은 temperature 0, seed 42입니다.
-- **클라우드 모델:** Claude Opus 5.6, Sonnet 5.6, Haiku 5.5는 Anthropic 구독, GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol은 OpenAI 구독으로 호출했습니다. temperature와 seed는 지정하지 않았고, 구독 호출에 필요한 한 줄짜리 기본 시스템 문구가 함께 들어갔습니다. 측정 요청에는 정답이나 채점 테스트를 넣지 않았습니다.
+- **클라우드 모델:** Claude Opus 5.6, Sonnet 5.6, Haiku 5.5는 Anthropic 구독, GPT-6 Luna, GPT-6.1 Terra, GPT-6.2 Sol, GPT-6.3 Astra는 OpenAI 구독으로 호출했습니다. temperature와 seed는 지정하지 않았고, 구독 호출에 필요한 한 줄짜리 기본 시스템 문구가 함께 들어갔습니다. 측정 요청에는 정답이나 채점 테스트를 넣지 않았습니다.
 - **합산:** 문항을 나눠 실행한 구성은 겹치는 문항 없이 결과를 더했습니다.
 - **해석:** 한 번씩만 풀었으므로 1~2문항 차이는 우연일 수 있습니다. 구성마다 출력 한도와 문맥 길이도 조금씩 다릅니다.
 

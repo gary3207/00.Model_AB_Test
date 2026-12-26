@@ -83,7 +83,7 @@ Ranked by **fully correct answers → correct answers in the wrong format → sh
 | 🥈 | GPT‑6.2 Sol (high) | 53 | 40 | 15 | 15 | **123** | 20 min | — |
 | 🥉 | Claude Sonnet 5.6 (xhigh) | 53 | 40 | 15 | 15 | **123** | 21 min | — |
 | 4 | Claude Opus 5.6 (medium) | 53 | 39 | 15 | 15 | **122** | 13 min | — |
-| 5 | GPT‑6.1 Terra (xhigh) | 53 | 40 | 15 | 13 | **121** | 24 min | — |
+| 5 | GPT‑6.3 Astra | 53 | 38 | 15 | 15 | **121** | 18 min | — |
 
 ### Coding top 5
 
@@ -93,9 +93,9 @@ Ranked by **fully correct answers → correct answers in the wrong format → sh
 | 🥈 | GPT‑6.1 Terra (medium) | **53** | 6 min |
 | 🥉 | GPT‑6.2 Sol (medium) | **53** | 7 min |
 | 4 | Claude Opus 5.6 (high) | **53** | 7 min |
-| 5 | Claude Haiku 5.5 (medium) | **53** | 9 min |
+| 5 | GPT‑6.3 Astra | **53** | 8 min |
 
-13 configurations score full marks, so time decides the order. → [Full coding ranking](docs/overall.en.md#coding-ranking)
+14 configurations score full marks, so time decides the order. → [Full coding ranking](docs/overall.en.md#coding-ranking)
 
 ### Reasoning top 5
 
@@ -119,7 +119,7 @@ Ranked by **fully correct answers → correct answers in the wrong format → sh
 | 4 | Claude Sonnet 5.6 (high) | **15** | 39 s |
 | 5 | GPT‑6.1 Terra (medium) | **15** | 48 s |
 
-23 configurations score full marks, so time decides the order. → [Full summary ranking](docs/overall.en.md#summary-ranking)
+24 configurations score full marks, so time decides the order. → [Full summary ranking](docs/overall.en.md#summary-ranking)
 
 ### Classification top 5
 
@@ -129,9 +129,9 @@ Ranked by **fully correct answers → correct answers in the wrong format → sh
 | 🥈 | Claude Opus 5.6 (high) | **15** | 42 s |
 | 🥉 | Claude Sonnet 5.6 (xhigh) | **15** | 1 min |
 | 4 | GPT‑6.2 Sol (high) | **15** | 1 min |
-| 5 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | **15** | 5 min |
+| 5 | GPT‑6.3 Astra | **15** | 1 min |
 
-6 configurations score full marks, so time decides the order. → [Full classification ranking](docs/overall.en.md#classification-ranking)
+7 configurations score full marks, so time decides the order. → [Full classification ranking](docs/overall.en.md#classification-ranking)
 
 ## Documents
 
@@ -144,4 +144,4 @@ Ranked by **fully correct answers → correct answers in the wrong format → sh
 | [Why answers failed](docs/failures.en.md) | Wrong-answer and format-error counts, with the cause of each failure |
 | [Benchmark and method](docs/method.en.md) | Question mix, grading rules, measurement conditions |
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26

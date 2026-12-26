@@ -16,27 +16,28 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | 🥈 | GPT‑6.2 Sol (high) | OpenAI Cloud | 123/123 | 0 | 0 | 0 | **0** |
 | 🥉 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | 123/123 | 0 | 0 | 0 | **0** |
 | 4 | Claude Opus 5.6 (medium) | Anthropic Cloud | 122/123 | 1 | 0 | 0 | **1** |
-| 5 | GPT‑6.1 Terra (xhigh) | OpenAI Cloud | 121/123 | 2 | 0 | 0 | **2** |
-| 6 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
-| 7 | GPT‑6.2 Sol (medium) | OpenAI Cloud | 120/123 | 2 | 1 | 0 | **3** |
-| 8 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
-| 9 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
-| 10 | Claude Haiku 5.5 (xhigh) | Anthropic Cloud | 119/123 | 2 | 1 | 1 | **4** |
-| 11 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | 119/123 | 4 | 0 | 0 | **4** |
-| 12 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | 119/123 | 3 | 0 | 1 | **4** |
-| 13 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
-| 14 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
-| 15 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
-| 16 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
-| 17 | GPT‑6.1 Terra (medium) | OpenAI Cloud | 115/123 | 7 | 1 | 0 | **8** |
-| 18 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
-| 19 | GPT‑6.1 Terra (high) | OpenAI Cloud | 114/123 | 7 | 2 | 0 | **9** |
-| 20 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
-| 21 | GPT‑6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
-| 22 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
-| 23 | GPT‑6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
-| 24 | GPT‑6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
-| 25 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
+| 5 | GPT‑6.3 Astra | OpenAI Cloud | 121/123 | 2 | 0 | 0 | **2** |
+| 6 | GPT‑6.1 Terra (xhigh) | OpenAI Cloud | 121/123 | 2 | 0 | 0 | **2** |
+| 7 | Muse Glimmer 1.5 | llama.cpp | 121/123 | 2 | 0 | 0 | **2** |
+| 8 | GPT‑6.2 Sol (medium) | OpenAI Cloud | 120/123 | 2 | 1 | 0 | **3** |
+| 9 | Mistral 5 Nano | llama.cpp | 120/123 | 1 | 1 | 1 | **3** |
+| 10 | Claude Haiku 5.5 (high) | Anthropic Cloud | 119/123 | 1 | 2 | 1 | **4** |
+| 11 | Claude Haiku 5.5 (xhigh) | Anthropic Cloud | 119/123 | 2 | 1 | 1 | **4** |
+| 12 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference | 119/123 | 4 | 0 | 0 | **4** |
+| 13 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp | 119/123 | 3 | 0 | 1 | **4** |
+| 14 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
+| 15 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 118/123 | 2 | 3 | 0 | **5** |
+| 16 | DeepSeek V4.1 Flash 12.14 | llama.cpp | 118/123 | 2 | 1 | 2 | **5** |
+| 17 | Claude Sonnet 5.6 (medium) | Anthropic Cloud | 115/123 | 2 | 6 | 0 | **8** |
+| 18 | GPT‑6.1 Terra (medium) | OpenAI Cloud | 115/123 | 7 | 1 | 0 | **8** |
+| 19 | Mistral 5 Flash | llama.cpp | 114/123 | 0 | 9 | 0 | **9** |
+| 20 | GPT‑6.1 Terra (high) | OpenAI Cloud | 114/123 | 7 | 2 | 0 | **9** |
+| 21 | Qwen3.8 Flash Next | llama.cpp | 113/123 | 2 | 1 | 7 | **10** |
+| 22 | GPT‑6 Luna (xhigh) | OpenAI Cloud | 107/123 | 12 | 4 | 0 | **16** |
+| 23 | Qwen4 35B A3B<br>+ LoRA | llama.cpp | 103/123 | 11 | 6 | 3 | **20** |
+| 24 | GPT‑6 Luna (high) | OpenAI Cloud | 103/123 | 17 | 3 | 0 | **20** |
+| 25 | GPT‑6 Luna (medium) | OpenAI Cloud | 99/123 | 21 | 3 | 0 | **24** |
+| 26 | Qwen4 35B A3B<br>+ LoRA<br>+ DFlash | Splash 1.8.1 | 91/123 | 24 | 6 | 2 | **32** |
 
 <details>
 <summary><b>Claude Opus 5.6 (medium)</b> · Anthropic Cloud · 1 failed</summary>
@@ -44,6 +45,16 @@ Causes were confirmed by comparing answers with the key or rerunning the submitt
 | Question | Area | Type | Cause |
 | --- | --- | --- | --- |
 | L3-12 | Reasoning | Wrong answer | It queued the job that had just run ahead of one arriving at the same moment, so the later slices and completion order were wrong. |
+
+</details>
+
+<details>
+<summary><b>GPT-6.3 Astra</b> · OpenAI Cloud · 2 failed</summary>
+
+| Question | Area | Type | Cause |
+| --- | --- | --- | --- |
+| L5-16 | Reasoning | Wrong answer | The minimal counterexample and terminal strings were right, but both history counts were too low. |
+| L5-32 | Reasoning | Wrong answer | The minimum length and lexicographic extremes were right, but the number of distinct shortest signals was incorrectly counted as six. |
 
 </details>
 
