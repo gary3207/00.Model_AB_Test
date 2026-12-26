@@ -21,9 +21,9 @@ tok/s is the median per-question generation speed, for both overall and per-area
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | Muse Glimmer 1.5 | 53 | 39 | 15 | 14 | **121** | 5 h<br>29 min | 46.1 | 39.2 GiB<br>(7.7%) |
 | 🥈 | Mistral 5 Nano | 53 | 39 | 15 | 13 (+1) | **120** (+1) | 8 h<br>58 min | 78.6 | 67.8 GiB<br>(13.2%) |
-| 🥉 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | 51 | 38 | 15 | 15 | **119** | 2 h<br>43 min | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
+| 🥉 | Muse Glimmer 1.5<br>+ DFlash<br>(muse‑inference) | 51 | 38 | 15 | 15 | **119** | 2 h<br>43 min | 108.3 ‡ | 19.4 GiB<br>(3.8%) |
 | 4 | Muse Glimmer 1.5<br>+ DFlash | 50 | 39 | 15 | 15 | **119** | 5 h<br>1 min | 79.9 | 40.9 GiB<br>(8.0%) |
-| 5 | DeepSeek V4.1 Flash 12.14 | 52 | 38 | 15 | 13 (+1) | **118** (+1) | 7 h<br>58 min | 44.4 | 271.3 GiB<br>(53.0%) |
+| 5 | DeepSeek V4.1<br>Flash 12.14 | 52 | 38 | 15 | 13 (+1) | **118** (+1) | 7 h<br>58 min | 44.4 | 271.3 GiB<br>(53.0%) |
 
 ### Coding top 5
 
@@ -81,11 +81,11 @@ tok/s is the median per-question generation speed, for both overall and per-area
 
 | Rank | Configuration | Coding<br>53 | Reasoning<br>40 | Summary<br>15 | Classification<br>15 | Overall<br>123 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | Claude Opus 5.6 (high) | 53 | 40 | 15 | 15 | **123** | 15 min | 67.7 ‡ | — |
-| 🥈 | GPT‑6.2 Sol (high) | 53 | 40 | 15 | 15 | **123** | 20 min | 25.4 ‡ | — |
-| 🥉 | Claude Sonnet 5.6 (xhigh) | 53 | 40 | 15 | 15 | **123** | 21 min | 136.2 ‡ | — |
-| 4 | GPT‑6.3 Astra (high) | 53 | 40 | 15 | 15 | **123** | 26 min | 17.3 ‡ | — |
-| 5 | Claude Opus 5.6 (medium) | 53 | 39 | 15 | 15 | **122** | 13 min | 63.7 ‡ | — |
+| 🥇 | Claude Opus 5.6<br>(high) | 53 | 40 | 15 | 15 | **123** | 15 min | 67.7 ‡ | — |
+| 🥈 | GPT‑6.2 Sol<br>(high) | 53 | 40 | 15 | 15 | **123** | 20 min | 25.4 ‡ | — |
+| 🥉 | Claude Sonnet 5.6<br>(xhigh) | 53 | 40 | 15 | 15 | **123** | 21 min | 136.2 ‡ | — |
+| 4 | GPT‑6.3 Astra<br>(high) | 53 | 40 | 15 | 15 | **123** | 26 min | 17.3 ‡ | — |
+| 5 | Claude Opus 5.6<br>(medium) | 53 | 39 | 15 | 15 | **122** | 13 min | 63.7 ‡ | — |
 
 ### Coding top 5
 
