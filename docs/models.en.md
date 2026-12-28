@@ -1,0 +1,20 @@
+[한국어](models.md) · English
+
+# Model details
+
+[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · [Reasoning rankings](reasoning.en.md) · [Summary rankings](summary.en.md) · [Classification rankings](classification.en.md) · **Model details** · [Difficulty, speed and memory](performance.en.md) · [v4.2 scores by round](../ROUND_RESULTS.en.md) · [Benchmark and method](method.en.md)
+
+Configurations that finished all 3 rounds link to their detail page.
+
+| Configuration | Engine | Effort | Passed / 170 | Overall rank | Status |
+| --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | xhigh | **135** (+10) | 🥇 | Done |
+| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | No results yet |
+| Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | xhigh | — | — | No results yet |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | No results yet |
+| Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |
+| Mistral 5 Nano | llama.cpp b13494 | max | — | — | No results yet |
+| Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | No results yet |
+| Mistral 5 Flash | llama.cpp b13494 | max | — | — | No results yet |
+| DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | No results yet |
+| GPT‑6 Luna (medium) | OpenAI Cloud | medium | — | — | Provisional (2/3) |

@@ -2,38 +2,53 @@
 
 # Korean coding and reasoning benchmark for local AI models (v4.2)
 
-How many of 170 Korean-language questions open-weight configurations solve on one Mac Studio M5 Ultra (512 GiB). Each runs 3 rounds; a question counts when it passes at least 2 of them. Only finished configurations are listed: 1/9.
+How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 1/9 local and 0/1 cloud so far.
 
-## Ranking
+- **Best open-weight model:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.en.md), 135 of 170 passed
+- **Best overall (cloud included):** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.en.md), 135 of 170 passed
 
-Ranked by: majority passes → format verdicts (more ranks higher) → shorter time → higher tok/s
+Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
 
-| Rank | Configuration | Engine | Coding 60 | Reasoning 50 | Summary 30 | Classification 30 | Total 170 | R1 | R2 | R3 | Passed 3/3 | Format verdicts |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 52 | 28 | 29 | 26 | **135** | 128 | 130 | 130 | 94 | 12 |
+## Open-weight rankings
 
-## Majority passes by level
+### Top 5
 
-| Rank | Configuration | Engine | L1 18 | L2 20 | L3 24 | L4 33 | L5 48 | L6 27 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 18 | 18 | 22 | 25 | 33 | 19 |
+| Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
 
-## Speed and memory
+→ [Full tables](docs/open-weight.en.md)
 
-| Rank | Configuration | Engine | Time, 3 rounds | tok/s | Server RSS | System wired |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 10.4 h | 275.9 | 39 GiB | 72 GiB |
+## Overall rankings (cloud included)
 
-## Run conditions
+### Top 5
 
-| Rank | Configuration | Engine | Sampling | Reasoning effort |
-| --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | temperature=1.0, top_p=0.95, top_k=20, min_p=0, presence_penalty=0, repetition_penalty=1.0 | xhigh |
+| Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
 
-## Method
+→ [Full tables](docs/overall.en.md)
 
-- One fresh, tool-free request per question. Recommended sampling per model, seeds 42/43/44, 393,216 output tokens, 10,800 s limit.
-- Code must pass public, hidden and scale tests; other answers must match the expected JSON in value, type and array order.
-- Format verdicts are automatic counts over 3 rounds; content was not checked by hand.
-- tok/s is the median per-question generation speed.
-- Questions, answers, tests and responses are not published. Not comparable with the earlier 123-question results.
+## Best by area
+
+| Area | Best open-weight | Best overall | Details |
+| --- | --- | --- | --- |
+| Coding | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**52** (+1) / 60 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**52** (+1) / 60 | [Full ranking](docs/coding.en.md) |
+| Reasoning | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**28** (+8) / 50 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**28** (+8) / 50 | [Full ranking](docs/reasoning.en.md) |
+| Summary | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**29** / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**29** / 30 | [Full ranking](docs/summary.en.md) |
+| Classification | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**26** (+1) / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**26** (+1) / 30 | [Full ranking](docs/classification.en.md) |
+
+## Details
+
+- [Open-weight rankings](docs/open-weight.en.md): Rankings and area scores for configurations run on this Mac
+- [Overall rankings (cloud included)](docs/overall.en.md): The same tables with cloud models included
+- [Coding rankings](docs/coding.en.md): Open-weight and overall rankings for coding questions only, with scores by level
+- [Reasoning rankings](docs/reasoning.en.md): Open-weight and overall rankings for reasoning questions only, with scores by level
+- [Summary rankings](docs/summary.en.md): Open-weight and overall rankings for summary questions only, with scores by level
+- [Classification rankings](docs/classification.en.md): Open-weight and overall rankings for classification questions only, with scores by level
+- [Model details](docs/models.en.md): Per configuration: scores by round, failure types, run settings, result for each question number
+- [Difficulty, speed and memory](docs/performance.en.md): Scores by level, tok/s, total time, memory
+- [v4.2 scores by round](ROUND_RESULTS.en.md): Scores by round, including configurations still in progress
+- [Benchmark and method](docs/method.en.md): Question mix, grading, what majority and format errors mean, measurement conditions
+
+Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB.

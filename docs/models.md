@@ -1,0 +1,20 @@
+한국어 · [English](models.en.md)
+
+# 모델별 상세
+
+[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · [코딩 순위](coding.md) · [추론 순위](reasoning.md) · [요약 순위](summary.md) · [분류 순위](classification.md) · **모델별 상세** · [난이도·속도·메모리](performance.md) · [v4.2 회차별 점수](../ROUND_RESULTS.md) · [시험 내용과 측정 방법](method.md)
+
+3회를 마친 구성은 이름을 누르면 상세 페이지로 이동합니다.
+
+| 구⁠성 | 엔⁠진 | 추⁠론 강⁠도 | 통⁠과 / 170 | 전⁠체 순⁠위 | 상⁠태 |
+| --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | xhigh | **135** (+10) | 🥇 | 3⁠회 완⁠료 |
+| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | 결⁠과 없⁠음 |
+| Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | xhigh | — | — | 결⁠과 없⁠음 |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
+| Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
+| Mistral 5 Nano | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
+| Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | 결⁠과 없⁠음 |
+| Mistral 5 Flash | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
+| DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
+| GPT‑6 Luna (medium) | OpenAI Cloud | medium | — | — | 잠⁠정 (2/3⁠회⁠) |

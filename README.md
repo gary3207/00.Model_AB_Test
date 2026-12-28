@@ -2,38 +2,53 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험 (v4.2)
 
-Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 구성이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 구성마다 3회 풀고 문항별 다수결(2회 이상 통과)로 셉니다. 시험이 끝난 구성만 올리며 지금은 1/9개입니다.
+Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 0/1개입니다.
 
-## 순위
+- **Open Weight 1위:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
+- **전체 1위(클라우드 포함):** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
 
-순위: 다수결 통과 → 형식 판정 수(많을수록 위) → 소요시간(짧은 순) → tok/s(빠른 순)
+순위는 **다수결 통과 수 → 형식만 틀린 정답 수 → 소요시간(짧은 순) → tok/s(빠른 순)**입니다. `(+10)`은 내용은 정답인데 제출 형식만 틀려, 형식까지 인정하면 통과할 문항이 10개 더 있다는 뜻입니다. 통과 수에는 넣지 않습니다.
 
-| 순위 | 구성 | 엔진 | 코딩 60 | 추론 50 | 요약 30 | 분류 30 | 전체 170 | 1회 | 2회 | 3회 | 3/3 통과 | 형식 판정 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 52 | 28 | 29 | 26 | **135** | 128 | 130 | 130 | 94 | 12 |
+## Open Weight 순위
 
-## 난이도별 다수결 통과
+### 종합 Top 5
 
-| 순위 | 구성 | 엔진 | 하 18 | 중하 20 | 중 24 | 중상 33 | 상 48 | 최상 27 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 18 | 18 | 22 | 25 | 33 | 19 |
+| 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
 
-## 속도와 메모리
+→ [전체 표 보기](docs/open-weight.md)
 
-| 순위 | 구성 | 엔진 | 3회 총 시간 | tok/s | 서버 RSS | 시스템 wired |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | 10.4시간 | 275.9 | 39 GiB | 72 GiB |
+## 전체 순위 (클라우드 포함)
 
-## 실행 조건
+### 종합 Top 5
 
-| 순위 | 구성 | 엔진 | 샘플링 | 추론 강도 |
-| --- | --- | --- | --- | --- |
-| 1 | Qwen4 35B A3B + LoRA + DFlash | Splash 1.8.1 | temperature=1.0, top_p=0.95, top_k=20, min_p=0, presence_penalty=0, repetition_penalty=1.0 | xhigh |
+| 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
 
-## 측정 방법
+→ [전체 표 보기](docs/overall.md)
 
-- 문항마다 새 대화에서 도구 없이 한 번 풉니다. 모델별 권장 샘플링, seed 42·43·44, 출력 상한 393,216토큰, 요청 제한 10,800초입니다.
-- 코딩은 공개·비공개·규모 사례를 모두 통과해야 하고, 그 밖의 문항은 정답 JSON과 값·타입·배열 순서가 같아야 합니다.
-- 형식 판정은 3회 합계 자동 채점 상태 수이며, 내용이 맞는지 따로 확인한 값이 아닙니다.
-- tok/s는 문항별 생성 속도의 중앙값입니다.
-- 문제·정답·테스트·응답은 공개하지 않습니다. 이전 123문항 결과와는 비교할 수 없습니다.
+## 영역별 1위
+
+| 영⁠역 | Open Weight 1⁠위 | 전⁠체 1⁠위 | 상⁠세 |
+| --- | --- | --- | --- |
+| 코⁠딩 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**52** (+1) / 60 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**52** (+1) / 60 | [상세 순위](docs/coding.md) |
+| 추⁠론 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**28** (+8) / 50 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**28** (+8) / 50 | [상세 순위](docs/reasoning.md) |
+| 요⁠약 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**29** / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**29** / 30 | [상세 순위](docs/summary.md) |
+| 분⁠류 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**26** (+1) / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**26** (+1) / 30 | [상세 순위](docs/classification.md) |
+
+## 자세히 보기
+
+- [Open Weight 순위](docs/open-weight.md): 이 Mac에서 돌린 구성만 매긴 종합 순위와 영역별 점수
+- [전체 순위 (클라우드 포함)](docs/overall.md): 클라우드 모델까지 넣은 종합 순위와 영역별 점수
+- [코딩 순위](docs/coding.md): 코딩 문항만의 Open Weight·전체 순위와 난이도별 점수
+- [추론 순위](docs/reasoning.md): 추론 문항만의 Open Weight·전체 순위와 난이도별 점수
+- [요약 순위](docs/summary.md): 요약 문항만의 Open Weight·전체 순위와 난이도별 점수
+- [분류 순위](docs/classification.md): 분류 문항만의 Open Weight·전체 순위와 난이도별 점수
+- [모델별 상세](docs/models.md): 구성마다 회차별 점수, 틀린 유형, 실행 조건, 문항 번호별 통과 여부
+- [난이도·속도·메모리](docs/performance.md): 난이도별 점수, tok/s, 총 소요시간, 메모리
+- [v4.2 회차별 점수](ROUND_RESULTS.md): 진행 중인 구성까지 포함한 회차별 점수
+- [시험 내용과 측정 방법](docs/method.md): 문항 구성, 채점 기준, 다수결과 형식 오류의 뜻, 측정 조건
+
+소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다.
