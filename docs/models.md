@@ -8,7 +8,7 @@
 
 | 구⁠성 | 엔⁠진 | 추⁠론 강⁠도 | 통⁠과 / 170 | 전⁠체 순⁠위 | 상⁠태 |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | xhigh | **135** (+10) | 🥇 | 3⁠회 완⁠료 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | xhigh | **135** (+10) | 🥈 | 3⁠회 완⁠료 |
 | Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | 잠⁠정 (1/3⁠회⁠) |
 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | xhigh | — | — | 결⁠과 없⁠음 |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
@@ -17,7 +17,7 @@
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | 결⁠과 없⁠음 |
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | medium | **120** (+3) | 🥉 | 3⁠회 완⁠료 |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | OpenAI Cloud | high | **129** (+2) | 🥈 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | medium | **120** (+3) | 4 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | OpenAI Cloud | high | **129** (+2) | 🥉 | 3⁠회 완⁠료 |
 | GPT‑6 Luna (xhigh) | OpenAI Cloud | xhigh | — | — | 잠⁠정 (2/3⁠회⁠) |
-| Claude Haiku 5.5 (medium) | Anthropic Cloud | medium | — | — | 잠⁠정 (2/3⁠회⁠) |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | Anthropic Cloud | medium | **159** (+4) | 🥇 | 3⁠회 완⁠료 |

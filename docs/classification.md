@@ -74,9 +74,10 @@
 
 | 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 통⁠과 / 30 | 1⁠회 | 2⁠회 | 3⁠회 | 3/3 통⁠과 | 형⁠식⁠만 틀⁠림 | 실⁠제 오⁠답 | 답 미⁠완⁠성 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **20** (+2) | 20 | 17 | 21 | 12 | 6 | 26 | 0 |
-| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **16** (+3) | 17 | 16 | 17 | 12 | 6 | 34 | 0 |
+| 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **28** | 28 | 29 | 27 | 26 | 0 | 6 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **20** (+2) | 20 | 17 | 21 | 12 | 6 | 26 | 0 |
+| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **16** (+3) | 17 | 16 | 17 | 12 | 6 | 34 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -84,17 +85,19 @@
 
 | 순⁠위 | 구⁠성 | 3⁠회 합⁠계 | 1⁠회 | 2⁠회 | 3⁠회 | 문⁠항 평⁠균 | 문⁠항 중⁠앙⁠값 | 가⁠장 긴 문⁠항 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 52⁠분 | 17⁠분 | 17⁠분 | 18⁠분 | 34.5⁠초 | 11.2⁠초 | 6⁠분 15⁠초<br>(L6-27) | 253.2 |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 26⁠분 | 9⁠분 | 9⁠분 | 8⁠분 | 17.4⁠초 | 11.5⁠초 | 1⁠분 33⁠초<br>(L6-27) | 29.9 ‡ |
-| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 19⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.6⁠초 | 11.1⁠초 | 38.0⁠초<br>(L6-26) | 29.6 ‡ |
+| 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 30⁠분 | 10⁠분 | 11⁠분 | 9⁠분 | 19.8⁠초 | 7.3⁠초 | 4⁠분 52⁠초<br>(L6-26) | 188.1 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 52⁠분 | 17⁠분 | 17⁠분 | 18⁠분 | 34.5⁠초 | 11.2⁠초 | 6⁠분 15⁠초<br>(L6-27) | 253.2 |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 26⁠분 | 9⁠분 | 9⁠분 | 8⁠분 | 17.4⁠초 | 11.5⁠초 | 1⁠분 33⁠초<br>(L6-27) | 29.9 ‡ |
+| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 19⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.6⁠초 | 11.1⁠초 | 38.0⁠초<br>(L6-26) | 29.6 ‡ |
 
 ### 출력 토큰
 
 | 순⁠위 | 구⁠성 | 3⁠회 합⁠계 | 문⁠항 평⁠균 | 문⁠항 중⁠앙⁠값 | 최⁠대 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 812,354 | 9,026 | 3,118 | 114,613 |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 60,287 | 670 | 358 | 4,980 |
-| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 39,289 | 437 | 332 | 1,353 |
+| 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 415,810 | 4,620 | 1,308 | 64,981 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 812,354 | 9,026 | 3,118 | 114,613 |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 60,287 | 670 | 358 | 4,980 |
+| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 39,289 | 437 | 332 | 1,353 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
 
@@ -104,6 +107,7 @@
 
 | 구⁠성 | L1 · 하⁠<br>3 | L2 · 중⁠하⁠<br>3 | L3 · 중⁠<br>3 | L4 · 중⁠상⁠<br>7 | L5 · 상⁠<br>7 | L6 · 최⁠상⁠<br>7 | 합⁠계⁠<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 3 | 3 | 3 | 6 | 6 | 7 | 28 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 2 | 3 | 5 (+1) | 6 | 7 | 26 (+1) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 3 | 3 | 3 | 6 | 2 (+2) | 3 | 20 (+2) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 3 | 3 | 2 | 3 (+2) | 5 (+1) | 0 | 16 (+3) |
@@ -114,6 +118,7 @@
 
 | 구⁠성 | L1 · 하⁠<br>3 | L2 · 중⁠하⁠<br>3 | L3 · 중⁠<br>3 | L4 · 중⁠상⁠<br>7 | L5 · 상⁠<br>7 | L6 · 최⁠상⁠<br>7 | 합⁠계⁠<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 3 | 3 | 3 | 5 | 6 | 6 | 26 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 2 | 2 | 3 | 2 | 4 | 4 | 17 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 3 | 3 | 3 | 3 | 0 | 0 | 12 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 3 | 3 | 2 | 2 | 2 | 0 | 12 |
