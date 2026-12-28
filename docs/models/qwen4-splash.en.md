@@ -13,46 +13,79 @@
 | Majority passes | **135** (+10) / 170 |
 | Passed all 3 rounds | 94 |
 | Total time (3 rounds) | 10 h 24 min |
+| Mean / median per question | 1 min 13 s / 14.8 s |
+| Longest question | 18 min 6 s (L5-26) |
 | tok/s | 275.9 |
+| Output tokens: total / mean / maximum | 10,005,058 / 19,618 / 393,216 |
 | Peak server RSS | 38.5 GiB<br>(7.5%) |
 | Peak system wired | 71.9 GiB<br>(14.0%) |
 
 ## Results by round
 
-| Round | Passed | Format only | Wrong | Unfinished |
-| --- | --- | --- | --- | --- |
-| R1 | **128** | 7 | 35 | 0 |
-| R2 | **130** | 9 | 30 | 1 |
-| R3 | **130** | 8 | 32 | 0 |
+| Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R1 | **128** | 7 | 35 | 0 | 3 h 21 min | 3,252,634 | 36.5 GiB | 70.3 GiB |
+| R2 | **130** | 9 | 30 | 1 | 3 h 33 min | 3,445,986 | 38.5 GiB | 71.9 GiB |
+| R3 | **130** | 8 | 32 | 0 | 3 h 30 min | 3,306,438 | 37.1 GiB | 70.5 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
 ## Scores by area
 
-| Area | Passed | Questions | R1 | R2 | R3 | Passed 3/3 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Coding | **52** (+1) | 60 | 48 | 51 | 48 | 36 |
-| Reasoning | **28** (+8) | 50 | 30 | 29 | 31 | 20 |
-| Summary | **29** | 30 | 24 | 27 | 29 | 21 |
-| Classification | **26** (+1) | 30 | 26 | 23 | 22 | 17 |
+| Area | Passed | Questions | R1 | R2 | R3 | Passed 3/3 | Time | Mean / question | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Coding | **52** (+1) | 60 | 48 | 51 | 48 | 36 | 4 h 50 min | 1 min 37 s | 308.3 |
+| Reasoning | **28** (+8) | 50 | 30 | 29 | 31 | 20 | 4 h 17 min | 1 min 43 s | 253.6 |
+| Summary | **29** | 30 | 24 | 27 | 29 | 21 | 26 min | 17.2 s | 266.9 |
+| Classification | **26** (+1) | 30 | 26 | 23 | 22 | 17 | 52 min | 34.5 s | 253.2 |
 
 ## Scores by level
 
-| Level | Passed | Questions | R1 | R2 | R3 | Passed 3/3 |
-| --- | --- | --- | --- | --- | --- | --- |
-| L1 | **18** | 18 | 18 | 18 | 16 | 16 |
-| L2 | **18** (+1) | 20 | 18 | 17 | 19 | 16 |
-| L3 | **22** (+1) | 24 | 17 | 21 | 20 | 12 |
-| L4 | **25** (+5) | 33 | 28 | 22 | 23 | 17 |
-| L5 | **33** (+2) | 48 | 32 | 31 | 35 | 23 |
-| L6 | **19** (+1) | 27 | 15 | 21 | 17 | 10 |
+| Level | Passed | Questions | R1 | R2 | R3 | Passed 3/3 | Time | Mean / question | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L1 | **18** | 18 | 18 | 18 | 16 | 16 | 1 min | 1.3 s | 324.0 |
+| L2 | **18** (+1) | 20 | 18 | 17 | 19 | 16 | 3 min | 2.6 s | 315.1 |
+| L3 | **22** (+1) | 24 | 17 | 21 | 20 | 12 | 12 min | 9.8 s | 279.2 |
+| L4 | **25** (+5) | 33 | 28 | 22 | 23 | 17 | 35 min | 21.2 s | 264.3 |
+| L5 | **33** (+2) | 48 | 32 | 31 | 35 | 23 | 4 h 54 min | 2 min 2 s | 262.9 |
+| L6 | **19** (+1) | 27 | 15 | 21 | 17 | 10 | 4 h 40 min | 3 min 27 s | 251.0 |
 
 ## Run settings
 
-- Engine: Splash 1.8.1
-- Effort: xhigh
-- Sampling: temperature=1.0, top_p=0.95, top_k=20, min_p=0, presence_penalty=0, repetition_penalty=1.0
-- seed: 42/43/44
+| Item | Value |
+| --- | --- |
+| Quantization | Q4_K_M |
+| Engine | Splash 1.8.1 |
+| Effort | xhigh |
+| Context | 1,000,000 |
+| Output cap | 393,216 |
+| KV cache | int8 |
+| LoRA | on |
+| DFlash | on |
+| Memory limit | 72G |
+| temperature | 1.0 |
+| top_p | 0.95 |
+| top_k | 20 |
+| min_p | 0 |
+| presence_penalty | 0 |
+| repeat_penalty | 1.0 |
+| seed | 42/43/44 |
+
+### Model files
+
+| Repository | Revision | Files |
+| --- | --- | --- |
+| `ggml-org/Qwen4-35B-A3B-GGUF` | `06c1bf24` | `Qwen4-35B-A3B-Q4_K_M-*` |
+| `LPFchan/Qwen4-35B-A3B-Multilingual-Fix-LoRA` | `2e357d5` | `qwen4-35b-a3b-multilingual-fix.gguf`, `peft/*` |
+| `incoai/Qwen4-35B-A3B-DFlash2` | `c5a91526` | `config.json`, `model.safetensors` |
+
+### Server arguments
+
+File paths are shortened to names.
+
+```text
+splash serve --model unsloth/Qwen4-35B-A3B-GGUF --model-dir Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --draft-model Qwen4-35B-A3B-DFlash2 --served-model-name Qwen4-35B-A3B --announce-served-name --host 127.0.0.1 --port 8096 --no-webui --max-memory 72G --max-context 1000000 --max-concurrent-requests 1 --lora peft --language-only
+```
 
 ## Results by question
 

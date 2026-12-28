@@ -4,23 +4,91 @@
 
 [← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · [Reasoning rankings](reasoning.en.md) · [Summary rankings](summary.en.md) · **Classification rankings** · [Model details](models.en.md) · [Difficulty, speed and memory](performance.en.md) · [v4.2 scores by round](../ROUND_RESULTS.en.md) · [Benchmark and method](method.en.md)
 
-Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed. This page uses only the scores and times for this area.
+Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed. Scores, times, and tokens on this page cover only this area.
 
 ## Open-weight rankings
 
-| Rank | Configuration | Engine | Passed / 30 | R1 | R2 | R3 | Time | tok/s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | **26** (+1) | 26 | 23 | 22 | 52 min | 253.2 |
+### Scores
+
+| Rank | Configuration | Effort | Passed / 30 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
+
+Format only, wrong, and unfinished are totals over the 3 rounds.
+
+### Time and speed
+
+| Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 52 min | 17 min | 17 min | 18 min | 34.5 s | 11.2 s | 6 min 15 s<br>(L6-27) | 253.2 |
+
+### Output tokens
+
+| Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 812,354 | 9,026 | 3,118 | 114,613 |
+
+Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
+
+### Memory
+
+| Configuration | Peak server RSS | R1 RSS | R2 RSS | R3 RSS | Peak system wired |
+| --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
+
+In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples over the full 170-question run, because memory cannot be split by area. Wired is system-wide, so do not add it to RSS.
+
+### Run settings
+
+| Configuration | Quantization | Engine | Effort | Context | Output cap | KV cache | LoRA | DFlash | Memory limit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | on | on | 72G |
+
+### Sampling
+
+| Configuration | temperature | top_p | top_k | min_p | presence_penalty | repeat_penalty | seed |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
+
+Open a configuration for its model files, revisions, and server arguments.
+
+### Majority passes by level
+
+| Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 2 | 3 | 5 (+1) | 6 | 7 |
 
 ## Overall rankings (cloud included)
 
-| Rank | Configuration | Engine | Passed / 30 | R1 | R2 | R3 | Time | tok/s |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | **26** (+1) | 26 | 23 | 22 | 52 min | 253.2 |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | OpenAI Cloud | **20** (+2) | 20 | 17 | 21 | 26 min | 29.9 ‡ |
-| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | OpenAI Cloud | **16** (+3) | 17 | 16 | 17 | 19 min | 29.6 ‡ |
+### Scores
 
-## Majority passes by level
+| Rank | Configuration | Effort | Passed / 30 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
+| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **20** (+2) | 20 | 17 | 21 | 12 | 6 | 26 | 0 |
+| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **16** (+3) | 17 | 16 | 17 | 12 | 6 | 34 | 0 |
+
+Format only, wrong, and unfinished are totals over the 3 rounds.
+
+### Time and speed
+
+| Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 52 min | 17 min | 17 min | 18 min | 34.5 s | 11.2 s | 6 min 15 s<br>(L6-27) | 253.2 |
+| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 26 min | 9 min | 9 min | 8 min | 17.4 s | 11.5 s | 1 min 33 s<br>(L6-27) | 29.9 ‡ |
+| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 19 min | 6 min | 6 min | 6 min | 12.6 s | 11.1 s | 38.0 s<br>(L6-26) | 29.6 ‡ |
+
+### Output tokens
+
+| Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 812,354 | 9,026 | 3,118 | 114,613 |
+| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 60,287 | 670 | 358 | 4,980 |
+| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 39,289 | 437 | 332 | 1,353 |
+
+Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
+
+### Majority passes by level
 
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 |
 | --- | --- | --- | --- | --- | --- | --- |

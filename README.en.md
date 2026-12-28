@@ -9,51 +9,17 @@ How many of 170 Korean-language questions can open-weight models solve on a sing
 
 Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
 
-## Open-weight rankings
+## Overall rankings
 
-### Overall Top 5
+### Open Weight Top 5
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
 
-→ [Full tables](docs/open-weight.en.md)
+→ [Overall details: Open Weight](docs/open-weight.en.md)
 
-### Coding Top 5
-
-| Rank | Configuration | Passed / 60 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 |
-
-→ [Full coding ranking](docs/coding.en.md)
-
-### Reasoning Top 5
-
-| Rank | Configuration | Passed / 50 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 |
-
-→ [Full reasoning ranking](docs/reasoning.en.md)
-
-### Summary Top 5
-
-| Rank | Configuration | Passed / 30 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 |
-
-→ [Full summary ranking](docs/summary.en.md)
-
-### Classification Top 5
-
-| Rank | Configuration | Passed / 30 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 |
-
-→ [Full classification ranking](docs/classification.en.md)
-
-## Overall rankings (cloud included)
-
-### Overall Top 5
+### Overall Top 5 (cloud included)
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,56 +27,96 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2 h 53 min | 39.1 ‡ | — |
 | 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1 h 55 min | 38.2 ‡ | — |
 
-→ [Full tables](docs/overall.en.md)
+→ [Overall details: overall](docs/overall.en.md)
 
-### Coding Top 5
+## Coding rankings
 
-| Rank | Configuration | Passed / 60 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **57** | 56 min | 51.3 ‡ |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **50** | 41 min | 48.6 ‡ |
+### Open Weight Top 5
 
-→ [Full coding ranking](docs/coding.en.md)
+| Rank | Configuration | Passed / 60 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
 
-### Reasoning Top 5
+→ [Coding details: Open Weight](docs/coding.en.md#open-weight-rankings)
 
-| Rank | Configuration | Passed / 50 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 |
-| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **27** | 1 h 13 min | 42.8 ‡ |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **25** | 40 min | 41.2 ‡ |
+### Overall Top 5 (cloud included)
 
-→ [Full reasoning ranking](docs/reasoning.en.md)
+| Rank | Configuration | Passed / 60 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **57** | 56 min | 51.3 ‡ | — |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **50** | 41 min | 48.6 ‡ | — |
 
-### Summary Top 5
+→ [Coding details: overall](docs/coding.en.md#overall-rankings-cloud-included)
 
-| Rank | Configuration | Passed / 30 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **29** | 15 min | 24.7 ‡ |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **25** | 17 min | 25.3 ‡ |
+## Reasoning rankings
 
-→ [Full summary ranking](docs/summary.en.md)
+### Open Weight Top 5
 
-### Classification Top 5
+| Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 | 38.5 GiB (7.5%) |
 
-| Rank | Configuration | Passed / 30 | Time | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 |
-| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **20** (+2) | 26 min | 29.9 ‡ |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **16** (+3) | 19 min | 29.6 ‡ |
+→ [Reasoning details: Open Weight](docs/reasoning.en.md#open-weight-rankings)
 
-→ [Full classification ranking](docs/classification.en.md)
+### Overall Top 5 (cloud included)
+
+| Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 | 38.5 GiB (7.5%) |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **27** | 1 h 13 min | 42.8 ‡ | — |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **25** | 40 min | 41.2 ‡ | — |
+
+→ [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
+
+## Summary rankings
+
+### Open Weight Top 5
+
+| Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 | 38.5 GiB (7.5%) |
+
+→ [Summary details: Open Weight](docs/summary.en.md#open-weight-rankings)
+
+### Overall Top 5 (cloud included)
+
+| Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **29** | 15 min | 24.7 ‡ | — |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 | 38.5 GiB (7.5%) |
+| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **25** | 17 min | 25.3 ‡ | — |
+
+→ [Summary details: overall](docs/summary.en.md#overall-rankings-cloud-included)
+
+## Classification rankings
+
+### Open Weight Top 5
+
+| Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
+
+→ [Classification details: Open Weight](docs/classification.en.md#open-weight-rankings)
+
+### Overall Top 5 (cloud included)
+
+| Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **20** (+2) | 26 min | 29.9 ‡ | — |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **16** (+3) | 19 min | 29.6 ‡ | — |
+
+→ [Classification details: overall](docs/classification.en.md#overall-rankings-cloud-included)
 
 ## Details
 
-- [Open-weight rankings](docs/open-weight.en.md): Rankings and area scores for configurations run on this Mac
-- [Overall rankings (cloud included)](docs/overall.en.md): The same tables with cloud models included
-- [Coding rankings](docs/coding.en.md): Open-weight and overall rankings for coding questions only, with scores by level
-- [Reasoning rankings](docs/reasoning.en.md): Open-weight and overall rankings for reasoning questions only, with scores by level
-- [Summary rankings](docs/summary.en.md): Open-weight and overall rankings for summary questions only, with scores by level
-- [Classification rankings](docs/classification.en.md): Open-weight and overall rankings for classification questions only, with scores by level
+- [Open-weight rankings](docs/open-weight.en.md): Configurations run on this Mac: ranking, times, tokens, memory, and settings
+- [Overall rankings (cloud included)](docs/overall.en.md): Ranking, times, and tokens with cloud models included
+- [Coding rankings](docs/coding.en.md): Open-weight and overall rankings for coding questions only, with times, tokens, memory, and settings
+- [Reasoning rankings](docs/reasoning.en.md): Open-weight and overall rankings for reasoning questions only, with times, tokens, memory, and settings
+- [Summary rankings](docs/summary.en.md): Open-weight and overall rankings for summary questions only, with times, tokens, memory, and settings
+- [Classification rankings](docs/classification.en.md): Open-weight and overall rankings for classification questions only, with times, tokens, memory, and settings
 - [Model details](docs/models.en.md): Per configuration: scores by round, failure types, run settings, result for each question number
 - [Difficulty, speed and memory](docs/performance.en.md): Scores by level, tok/s, total time, memory
 - [v4.2 scores by round](ROUND_RESULTS.en.md): Scores by round, including configurations still in progress

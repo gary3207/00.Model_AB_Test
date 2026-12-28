@@ -13,46 +13,51 @@
 | Majority passes | **129** (+2) / 170 |
 | Passed all 3 rounds | 99 |
 | Total time (3 rounds) | 2 h 53 min |
+| Mean / median per question | 20.3 s / 12.4 s |
+| Longest question | 2 min 13 s (L6-09) |
 | tok/s | 39.1 ‡ |
+| Output tokens: total / mean / maximum | 466,404 / 915 / 7,161 |
 | Peak server RSS | — |
 | Peak system wired | — |
 
 ## Results by round
 
-| Round | Passed | Format only | Wrong | Unfinished |
-| --- | --- | --- | --- | --- |
-| R1 | **122** | 2 | 46 | 0 |
-| R2 | **120** | 3 | 47 | 0 |
-| R3 | **131** | 2 | 37 | 0 |
+| Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| R1 | **122** | 2 | 46 | 0 | 57 min | 155,106 | — | — |
+| R2 | **120** | 3 | 47 | 0 | 57 min | 153,012 | — | — |
+| R3 | **131** | 2 | 37 | 0 | 59 min | 158,286 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
 ## Scores by area
 
-| Area | Passed | Questions | R1 | R2 | R3 | Passed 3/3 |
-| --- | --- | --- | --- | --- | --- | --- |
-| Coding | **57** | 60 | 51 | 53 | 56 | 45 |
-| Reasoning | **27** | 50 | 25 | 26 | 29 | 19 |
-| Summary | **25** | 30 | 26 | 24 | 25 | 23 |
-| Classification | **20** (+2) | 30 | 20 | 17 | 21 | 12 |
+| Area | Passed | Questions | R1 | R2 | R3 | Passed 3/3 | Time | Mean / question | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Coding | **57** | 60 | 51 | 53 | 56 | 45 | 56 min | 18.6 s | 51.3 ‡ |
+| Reasoning | **27** | 50 | 25 | 26 | 29 | 19 | 1 h 13 min | 29.4 s | 42.8 ‡ |
+| Summary | **25** | 30 | 26 | 24 | 25 | 23 | 17 min | 11.4 s | 25.3 ‡ |
+| Classification | **20** (+2) | 30 | 20 | 17 | 21 | 12 | 26 min | 17.4 s | 29.9 ‡ |
 
 ## Scores by level
 
-| Level | Passed | Questions | R1 | R2 | R3 | Passed 3/3 |
-| --- | --- | --- | --- | --- | --- | --- |
-| L1 | **18** | 18 | 17 | 18 | 18 | 17 |
-| L2 | **20** | 20 | 20 | 20 | 20 | 20 |
-| L3 | **21** | 24 | 20 | 20 | 21 | 16 |
-| L4 | **29** | 33 | 27 | 26 | 28 | 21 |
-| L5 | **27** (+2) | 48 | 24 | 27 | 30 | 19 |
-| L6 | **14** | 27 | 14 | 9 | 14 | 6 |
+| Level | Passed | Questions | R1 | R2 | R3 | Passed 3/3 | Time | Mean / question | tok/s |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| L1 | **18** | 18 | 17 | 18 | 18 | 17 | 5 min | 5.6 s | 12.8 ‡ |
+| L2 | **20** | 20 | 20 | 20 | 20 | 20 | 6 min | 6.4 s | 23.1 ‡ |
+| L3 | **21** | 24 | 20 | 20 | 21 | 16 | 13 min | 10.7 s | 36.9 ‡ |
+| L4 | **29** | 33 | 27 | 26 | 28 | 21 | 27 min | 16.4 s | 37.8 ‡ |
+| L5 | **27** (+2) | 48 | 24 | 27 | 30 | 19 | 1 h 12 min | 30.0 s | 50.9 ‡ |
+| L6 | **14** | 27 | 14 | 9 | 14 | 6 | 49 min | 36.4 s | 46.5 ‡ |
 
 ## Run settings
 
-- Engine: OpenAI Cloud
-- Effort: high
-- Sampling: server defaults
-- seed: cannot be set
+| Item | Value |
+| --- | --- |
+| Engine | OpenAI Cloud |
+| Effort | high |
+| Sampling | server defaults |
+| seed | cannot be set |
 
 ## Results by question
 

@@ -9,51 +9,17 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 순위는 **다수결 통과 수 → 형식만 틀린 정답 수 → 소요시간(짧은 순) → tok/s(빠른 순)**입니다. `(+10)`은 내용은 정답인데 제출 형식만 틀려, 형식까지 인정하면 통과할 문항이 10개 더 있다는 뜻입니다. 통과 수에는 넣지 않습니다.
 
-## Open Weight 순위
+## 종합 순위
 
-### 종합 Top 5
+### Open Weight Top 5
 
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
 
-→ [전체 표 보기](docs/open-weight.md)
+→ [종합 Open Weight 상세 보기](docs/open-weight.md)
 
-### 코딩 Top 5
-
-| 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 |
-
-→ [코딩 전체 순위](docs/coding.md)
-
-### 추론 Top 5
-
-| 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 |
-
-→ [추론 전체 순위](docs/reasoning.md)
-
-### 요약 Top 5
-
-| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 |
-
-→ [요약 전체 순위](docs/summary.md)
-
-### 분류 Top 5
-
-| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 |
-
-→ [분류 전체 순위](docs/classification.md)
-
-## 전체 순위 (클라우드 포함)
-
-### 종합 Top 5
+### 전체 Top 5 (클라우드 포함)
 
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -61,56 +27,96 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2⁠시⁠간 53⁠분 | 39.1 ‡ | — |
 | 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1⁠시⁠간 55⁠분 | 38.2 ‡ | — |
 
-→ [전체 표 보기](docs/overall.md)
+→ [종합 전체 순위 상세 보기](docs/overall.md)
 
-### 코딩 Top 5
+## 코딩 순위
 
-| 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **50** | 41⁠분 | 48.6 ‡ |
+### Open Weight Top 5
 
-→ [코딩 전체 순위](docs/coding.md)
+| 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 | 38.5 GiB (7.5%) |
 
-### 추론 Top 5
+→ [코딩 Open Weight 상세 보기](docs/coding.md#open-weight-순위)
 
-| 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 |
-| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **27** | 1⁠시⁠간 13⁠분 | 42.8 ‡ |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **25** | 40⁠분 | 41.2 ‡ |
+### 전체 Top 5 (클라우드 포함)
 
-→ [추론 전체 순위](docs/reasoning.md)
+| 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ | — |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 | 38.5 GiB (7.5%) |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **50** | 41⁠분 | 48.6 ‡ | — |
 
-### 요약 Top 5
+→ [코딩 전체 순위 상세 보기](docs/coding.md#전체-순위-클라우드-포함)
 
-| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **25** | 17⁠분 | 25.3 ‡ |
+## 추론 순위
 
-→ [요약 전체 순위](docs/summary.md)
+### Open Weight Top 5
 
-### 분류 Top 5
+| 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 | 38.5 GiB (7.5%) |
 
-| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
-| --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 |
-| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **20** (+2) | 26⁠분 | 29.9 ‡ |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **16** (+3) | 19⁠분 | 29.6 ‡ |
+→ [추론 Open Weight 상세 보기](docs/reasoning.md#open-weight-순위)
 
-→ [분류 전체 순위](docs/classification.md)
+### 전체 Top 5 (클라우드 포함)
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 | 38.5 GiB (7.5%) |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **27** | 1⁠시⁠간 13⁠분 | 42.8 ‡ | — |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **25** | 40⁠분 | 41.2 ‡ | — |
+
+→ [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
+
+## 요약 순위
+
+### Open Weight Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
+
+→ [요약 Open Weight 상세 보기](docs/summary.md#open-weight-순위)
+
+### 전체 Top 5 (클라우드 포함)
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ | — |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
+| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **25** | 17⁠분 | 25.3 ‡ | — |
+
+→ [요약 전체 순위 상세 보기](docs/summary.md#전체-순위-클라우드-포함)
+
+## 분류 순위
+
+### Open Weight Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 | 38.5 GiB (7.5%) |
+
+→ [분류 Open Weight 상세 보기](docs/classification.md#open-weight-순위)
+
+### 전체 Top 5 (클라우드 포함)
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 | 38.5 GiB (7.5%) |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **20** (+2) | 26⁠분 | 29.9 ‡ | — |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **16** (+3) | 19⁠분 | 29.6 ‡ | — |
+
+→ [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)
 
 ## 자세히 보기
 
-- [Open Weight 순위](docs/open-weight.md): 이 Mac에서 돌린 구성만 매긴 종합 순위와 영역별 점수
-- [전체 순위 (클라우드 포함)](docs/overall.md): 클라우드 모델까지 넣은 종합 순위와 영역별 점수
-- [코딩 순위](docs/coding.md): 코딩 문항만의 Open Weight·전체 순위와 난이도별 점수
-- [추론 순위](docs/reasoning.md): 추론 문항만의 Open Weight·전체 순위와 난이도별 점수
-- [요약 순위](docs/summary.md): 요약 문항만의 Open Weight·전체 순위와 난이도별 점수
-- [분류 순위](docs/classification.md): 분류 문항만의 Open Weight·전체 순위와 난이도별 점수
+- [Open Weight 순위](docs/open-weight.md): 이 Mac에서 돌린 구성의 종합 순위, 시간, 토큰, 메모리, 설정값
+- [전체 순위 (클라우드 포함)](docs/overall.md): 클라우드 모델까지 넣은 종합 순위, 시간, 토큰
+- [코딩 순위](docs/coding.md): 코딩 문항만의 Open Weight·전체 순위, 시간, 토큰, 메모리, 설정값
+- [추론 순위](docs/reasoning.md): 추론 문항만의 Open Weight·전체 순위, 시간, 토큰, 메모리, 설정값
+- [요약 순위](docs/summary.md): 요약 문항만의 Open Weight·전체 순위, 시간, 토큰, 메모리, 설정값
+- [분류 순위](docs/classification.md): 분류 문항만의 Open Weight·전체 순위, 시간, 토큰, 메모리, 설정값
 - [모델별 상세](docs/models.md): 구성마다 회차별 점수, 틀린 유형, 실행 조건, 문항 번호별 통과 여부
 - [난이도·속도·메모리](docs/performance.md): 난이도별 점수, tok/s, 총 소요시간, 메모리
 - [v4.2 회차별 점수](ROUND_RESULTS.md): 진행 중인 구성까지 포함한 회차별 점수
