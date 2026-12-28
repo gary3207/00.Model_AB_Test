@@ -2,7 +2,7 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험 (v4.2)
 
-Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 0/1개입니다.
+Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 1/1개입니다.
 
 - **Open Weight 1위:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
 - **전체 1위(클라우드 포함):** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
@@ -26,6 +26,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
+| 🥈 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1⁠시⁠간 55⁠분 | 38.2 ‡ | — |
 
 → [전체 표 보기](docs/overall.md)
 
@@ -35,7 +36,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | --- | --- | --- | --- |
 | 코⁠딩 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**52** (+1) / 60 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**52** (+1) / 60 | [상세 순위](docs/coding.md) |
 | 추⁠론 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**28** (+8) / 50 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**28** (+8) / 50 | [상세 순위](docs/reasoning.md) |
-| 요⁠약 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**29** / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**29** / 30 | [상세 순위](docs/summary.md) |
+| 요⁠약 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**29** / 30 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md)<br>**29** / 30 | [상세 순위](docs/summary.md) |
 | 분⁠류 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**26** (+1) / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**26** (+1) / 30 | [상세 순위](docs/classification.md) |
 
 ## 자세히 보기

@@ -16,12 +16,14 @@
 
 | 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 30 | 1⁠회 | 2⁠회 | 3⁠회 | 소⁠요⁠시⁠간 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | **29** | 24 | 27 | 29 | 26⁠분 | 266.9 |
+| 🥇 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | **29** | 27 | 28 | 27 | 15⁠분 | 24.7 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | **29** | 24 | 27 | 29 | 26⁠분 | 266.9 |
 
 ## 난이도별 다수결 통과
 
 | 구⁠성 | L1 · 하⁠<br>3 | L2 · 중⁠하⁠<br>3 | L3 · 중⁠<br>3 | L4 · 중⁠상⁠<br>7 | L5 · 상⁠<br>7 | L6 · 최⁠상⁠<br>7 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 3 | 3 | 3 | 7 | 6 | 7 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 3 | 3 | 7 | 7 | 6 |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다.
