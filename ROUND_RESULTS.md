@@ -4,14 +4,14 @@
 
 [← 메인](README.md) · [Open Weight 순위](docs/open-weight.md) · [전체 순위 (클라우드 포함)](docs/overall.md) · [코딩 순위](docs/coding.md) · [추론 순위](docs/reasoning.md) · [요약 순위](docs/summary.md) · [분류 순위](docs/classification.md) · [모델별 상세](docs/models.md) · [난이도·속도·메모리](docs/performance.md) · **v4.2 회차별 점수** · [시험 내용과 측정 방법](docs/method.md)
 
-170문항을 모두 풀고 채점까지 끝난 회차의 통과 수입니다. 지금까지 36회 중 9회가 끝났습니다.
+170문항을 모두 풀고 채점까지 끝난 회차의 통과 수입니다. 지금까지 36회 중 10회가 끝났습니다.
 
 한 회차 점수는 잠정 결과이며 표의 순서는 순위와 무관합니다. 다수결은 3회 중 2회 이상 통과한 문항 수입니다([설명](#다수결이란)). 순위는 [Open Weight 순위](docs/open-weight.md)와 [전체 순위](docs/overall.md)에 있습니다.
 
 | 구⁠성 | 엔⁠진 | 1⁠회 | 2⁠회 | 3⁠회 | 다⁠수⁠결 | 상⁠태 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | Splash 1.8.1 | 128 | 130 | 130 | **135** (+10) | 3⁠회 완⁠료 |
-| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | 결⁠과 없⁠음 |
+| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | 132 | 미⁠완⁠료 | 미⁠완⁠료 | - | 잠⁠정 (1/3⁠회⁠) |
 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | 결⁠과 없⁠음 |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | 결⁠과 없⁠음 |
 | Muse Glimmer 1.5 | llama.cpp b13494 | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | 결⁠과 없⁠음 |
