@@ -27,13 +27,13 @@ Reasoning, summary, and classification answers must match the expected JSON in v
 
 Each question is answered 3 times and counts **only when at least 2 answers pass**. This reduces the effect of one lucky or unlucky round.
 
-| Example | R1 | R2 | R3 | Majority |
-| --- | --- | --- | --- | --- |
-| A | ○ | ○ | ○ | pass |
-| B | ○ | ✕ | ○ | pass |
-| C | ✕ | ○ | ✕ | fail |
+| Example | R1 | R2 | R3 | Majority | Unanimous (3/3) |
+| --- | --- | --- | --- | --- | --- |
+| A | ○ | ○ | ○ | pass | pass |
+| B | ○ | ✕ | ○ | pass | fail |
+| C | ✕ | ○ | ✕ | fail | fail |
 
-It is decided per question, not by averaging rounds, so it can exceed every single-round score: when each round misses different questions, ones like B still pass. `Passed 3/3` counts questions passed in all 3 rounds.
+It is decided per question, not by averaging rounds, so it can exceed every single-round score: when each round misses different questions, ones like B still pass. `Unanimous` (`Passed 3/3`) counts questions passed in all 3 rounds; a large gap from the majority count means results vary between rounds.
 
 ## What is a format-only failure?
 

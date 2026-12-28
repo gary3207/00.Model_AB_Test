@@ -6,32 +6,32 @@
 
 Passes for rounds where all 170 questions were answered and graded. 12 of 39 rounds are done.
 
-Single-round scores are provisional and the order is not a ranking. Majority counts questions passed in at least 2 of 3 rounds ([explained](#what-is-a-majority-pass)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
+Single-round scores are provisional and the order is not a ranking. Majority counts questions passed in at least 2 of 3 rounds, unanimous those passed in all 3 ([explained](#what-is-a-majority-pass)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
 
-| Configuration | Engine | R1 | R2 | R3 | Majority | Status |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 130 | 130 | **135** (+10) | Done |
-| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | 132 | pending | pending | - | Provisional (1/3) |
-| Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | pending | pending | pending | - | No results yet |
-| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | pending | pending | pending | - | No results yet |
-| Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | No results yet |
-| Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | No results yet |
-| Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | No results yet |
-| Mistral 5 Flash | llama.cpp b13494 | pending | pending | pending | - | No results yet |
-| DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | pending | pending | pending | - | No results yet |
-| [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | OpenAI Cloud | 113 | 117 | 115 | **120** (+3) | Done |
-| [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | OpenAI Cloud | 122 | 120 | 131 | **129** (+2) | Done |
-| GPT‑6 Luna (xhigh) | OpenAI Cloud | 140 | pending | pending | - | Provisional (1/3) |
-| Claude Haiku 5.5 (medium) | Anthropic Cloud | 153 | pending | pending | - | Provisional (1/3) |
+| Configuration | Engine | R1 | R2 | R3 | Majority | Unanimous (3/3) | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 130 | 130 | **135** (+10) | 94 | Done |
+| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | 132 | pending | pending | - | - | Provisional (1/3) |
+| Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | pending | pending | pending | - | - | No results yet |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
+| Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
+| Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
+| Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | - | No results yet |
+| Mistral 5 Flash | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
+| DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
+| [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | OpenAI Cloud | 113 | 117 | 115 | **120** (+3) | 86 | Done |
+| [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | OpenAI Cloud | 122 | 120 | 131 | **129** (+2) | 99 | Done |
+| GPT‑6 Luna (xhigh) | OpenAI Cloud | 140 | pending | pending | - | - | Provisional (1/3) |
+| Claude Haiku 5.5 (medium) | Anthropic Cloud | 153 | pending | pending | - | - | Provisional (1/3) |
 
 ## What is a majority pass?
 
 Each question is answered 3 times and counts **only when at least 2 answers pass**. This reduces the effect of one lucky or unlucky round.
 
-| Example | R1 | R2 | R3 | Majority |
-| --- | --- | --- | --- | --- |
-| A | ○ | ○ | ○ | pass |
-| B | ○ | ✕ | ○ | pass |
-| C | ✕ | ○ | ✕ | fail |
+| Example | R1 | R2 | R3 | Majority | Unanimous (3/3) |
+| --- | --- | --- | --- | --- | --- |
+| A | ○ | ○ | ○ | pass | pass |
+| B | ○ | ✕ | ○ | pass | fail |
+| C | ✕ | ○ | ✕ | fail | fail |
 
-It is decided per question, not by averaging rounds, so it can exceed every single-round score: when each round misses different questions, ones like B still pass. `Passed 3/3` counts questions passed in all 3 rounds.
+It is decided per question, not by averaging rounds, so it can exceed every single-round score: when each round misses different questions, ones like B still pass. `Unanimous` (`Passed 3/3`) counts questions passed in all 3 rounds; a large gap from the majority count means results vary between rounds.
