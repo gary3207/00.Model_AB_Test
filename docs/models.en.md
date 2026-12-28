@@ -18,3 +18,4 @@ Configurations that finished all 3 rounds link to their detail page.
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | No results yet |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | No results yet |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | OpenAI Cloud | medium | **120** (+3) | 🥈 | Done |
+| GPT‑6 Luna (high) | OpenAI Cloud | high | — | — | No results yet |
