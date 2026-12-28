@@ -9,7 +9,7 @@ Configurations that finished all 3 rounds link to their detail page.
 | Configuration | Engine | Effort | Passed / 170 | Overall rank | Status |
 | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | xhigh | **135** (+10) | 🥉 | Done |
-| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | Provisional (1/3) |
+| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | Provisional (2/3) |
 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | xhigh | — | — | No results yet |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | No results yet |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |

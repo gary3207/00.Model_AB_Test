@@ -9,7 +9,7 @@
 | 구⁠성 | 엔⁠진 | 추⁠론 강⁠도 | 통⁠과 / 170 | 전⁠체 순⁠위 | 상⁠태 |
 | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | xhigh | **135** (+10) | 🥉 | 3⁠회 완⁠료 |
-| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | 잠⁠정 (1/3⁠회⁠) |
+| Qwen4 35B A3B<br>+ LoRA | llama.cpp b13146 | xhigh | — | — | 잠⁠정 (2/3⁠회⁠) |
 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | xhigh | — | — | 결⁠과 없⁠음 |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
