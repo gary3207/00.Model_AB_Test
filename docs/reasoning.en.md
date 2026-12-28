@@ -54,9 +54,19 @@ Open a configuration for its model files, revisions, and server arguments.
 
 ### Majority passes by level
 
-| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5 | 5 (+1) | 6 (+1) | 4 (+4) | 7 (+1) | 1 (+1) |
+Questions passed in at least 2 of 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+
+| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5 | 5 (+1) | 6 (+1) | 4 (+4) | 7 (+1) | 1 (+1) | 28 (+8) |
+
+### Unanimous passes by level (3/3)
+
+Questions passed in all 3 rounds. A large gap from the majority count means results vary between rounds.
+
+| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 4 | 4 | 3 | 3 | 5 | 1 | 20 |
 
 ## Overall rankings (cloud included)
 
@@ -90,10 +100,22 @@ Reasoning tokens are included. Tokenizers differ, so token counts do not map dir
 
 ### Majority passes by level
 
-| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5 | 5 (+1) | 6 (+1) | 4 (+4) | 7 (+1) | 1 (+1) |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 5 | 6 | 6 | 7 | 3 | 0 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 5 | 5 | 7 | 7 | 1 | 0 |
+Questions passed in at least 2 of 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+
+| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5 | 5 (+1) | 6 (+1) | 4 (+4) | 7 (+1) | 1 (+1) | 28 (+8) |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 5 | 6 | 6 | 7 | 3 | 0 | 27 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 5 | 5 | 7 | 7 | 1 | 0 | 25 |
+
+### Unanimous passes by level (3/3)
+
+Questions passed in all 3 rounds. A large gap from the majority count means results vary between rounds.
+
+| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 4 | 4 | 3 | 3 | 5 | 1 | 20 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 4 | 6 | 2 | 5 | 2 | 0 | 19 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 5 | 4 | 3 | 1 | 0 | 0 | 13 |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB.

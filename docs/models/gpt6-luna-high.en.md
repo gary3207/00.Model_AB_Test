@@ -32,7 +32,7 @@ Format only means the content was checked against the answer key and is right. U
 
 ## Scores by area
 
-| Area | Passed | Questions | R1 | R2 | R3 | Passed 3/3 | Time | Mean / question | tok/s |
+| Area | Passed | Questions | R1 | R2 | R3 | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **57** | 60 | 51 | 53 | 56 | 45 | 56 min | 18.6 s | 51.3 ‡ |
 | Reasoning | **27** | 50 | 25 | 26 | 29 | 19 | 1 h 13 min | 29.4 s | 42.8 ‡ |
@@ -41,7 +41,7 @@ Format only means the content was checked against the answer key and is right. U
 
 ## Scores by level
 
-| Level | Passed | Questions | R1 | R2 | R3 | Passed 3/3 | Time | Mean / question | tok/s |
+| Level | Passed | Questions | R1 | R2 | R3 | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1 | **18** | 18 | 17 | 18 | 18 | 17 | 5 min | 5.6 s | 12.8 ‡ |
 | L2 | **20** | 20 | 20 | 20 | 20 | 20 | 6 min | 6.4 s | 23.1 ‡ |
