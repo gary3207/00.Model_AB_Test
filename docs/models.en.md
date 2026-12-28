@@ -19,3 +19,4 @@ Configurations that finished all 3 rounds link to their detail page.
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | No results yet |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | OpenAI Cloud | medium | **120** (+3) | 🥉 | Done |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | OpenAI Cloud | high | **129** (+2) | 🥈 | Done |
+| GPT‑6 Luna (xhigh) | OpenAI Cloud | xhigh | — | — | No results yet |

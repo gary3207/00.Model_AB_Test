@@ -19,3 +19,4 @@
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | medium | **120** (+3) | 🥉 | 3⁠회 완⁠료 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | OpenAI Cloud | high | **129** (+2) | 🥈 | 3⁠회 완⁠료 |
+| GPT‑6 Luna (xhigh) | OpenAI Cloud | xhigh | — | — | 결⁠과 없⁠음 |
