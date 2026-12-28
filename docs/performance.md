@@ -11,6 +11,7 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 18 | 20 | 24 | 29 (+2) | 45 (+1) | 23 (+1) | 159 (+4) |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 18 | 20 | 23 | 30 | 31 (+2) | 18 | 140 (+2) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 18 | 18 (+1) | 22 (+1) | 25 (+5) | 33 (+2) | 19 (+1) | 135 (+10) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 18 | 20 | 21 | 29 | 27 (+2) | 14 | 129 (+2) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 18 | 22 | 26 (+2) | 27 (+1) | 9 | 120 (+3) |
@@ -22,6 +23,7 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 18 | 20 | 24 | 25 | 39 | 20 | 146 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 17 | 19 | 20 | 26 | 27 | 14 | 123 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 16 | 16 | 12 | 17 | 23 | 10 | 94 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 17 | 20 | 16 | 21 | 19 | 6 | 99 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 17 | 17 | 17 | 11 | 6 | 86 |
@@ -31,8 +33,9 @@
 | 순⁠위 | 구⁠성 | tok/s | 총 소⁠요⁠시⁠간 | 서⁠버 RSS | 시⁠스⁠템 wired |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 203.8 ‡ | 4⁠시⁠간 2⁠분 | — | — |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
-| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
-| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
+| 🥈 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 41.9 ‡ | 7⁠시⁠간 52⁠분 | — | — |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
+| 4 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
+| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.

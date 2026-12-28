@@ -2,7 +2,7 @@
 
 # Korean coding and reasoning benchmark for local AI models (v4.2)
 
-How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 1/9 local and 3/4 cloud so far.
+How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 1/9 local and 4/4 cloud so far.
 
 - **Best open-weight model:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.en.md), 135 of 170 passed
 - **Best overall (cloud included):** [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md), 159 of 170 passed
@@ -24,9 +24,10 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4 h 2 min | 203.8 ‡ | — |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2 h 53 min | 39.1 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1 h 55 min | 38.2 ‡ | — |
+| 🥈 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7 h 52 min | 41.9 ‡ | — |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
+| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2 h 53 min | 39.1 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1 h 55 min | 38.2 ‡ | — |
 
 → [Overall details: overall](docs/overall.en.md)
 
@@ -46,8 +47,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **60** | 35 min | 219.8 ‡ | — |
 | 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **57** | 56 min | 51.3 ‡ | — |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **50** | 41 min | 48.6 ‡ | — |
+| 🥉 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | **57** | 1 h 48 min | 51.6 ‡ | — |
+| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **50** | 41 min | 48.6 ‡ | — |
 
 → [Coding details: overall](docs/coding.en.md#overall-rankings-cloud-included)
 
@@ -66,9 +68,10 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **43** (+3) | 2 h 46 min | 207.6 ‡ | — |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 | 38.5 GiB (7.5%) |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **27** | 1 h 13 min | 42.8 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **25** | 40 min | 41.2 ‡ | — |
+| 🥈 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | **34** | 4 h 49 min | 44.7 ‡ | — |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 | 38.5 GiB (7.5%) |
+| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **27** | 1 h 13 min | 42.8 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **25** | 40 min | 41.2 ‡ | — |
 
 → [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
 
@@ -89,7 +92,8 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **29** | 15 min | 24.7 ‡ | — |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 | 38.5 GiB (7.5%) |
 | 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **28** (+1) | 10 min | 166.8 ‡ | — |
-| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **25** | 17 min | 25.3 ‡ | — |
+| 4 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | **27** | 22 min | 27.1 ‡ | — |
+| 5 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **25** | 17 min | 25.3 ‡ | — |
 
 → [Summary details: overall](docs/summary.en.md#overall-rankings-cloud-included)
 
@@ -109,8 +113,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **28** | 30 min | 188.1 ‡ | — |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **20** (+2) | 26 min | 29.9 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **16** (+3) | 19 min | 29.6 ‡ | — |
+| 🥉 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | **22** (+2) | 53 min | 35.4 ‡ | — |
+| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **20** (+2) | 26 min | 29.9 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **16** (+3) | 19 min | 29.6 ‡ | — |
 
 → [Classification details: overall](docs/classification.en.md#overall-rankings-cloud-included)
 

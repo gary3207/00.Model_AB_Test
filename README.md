@@ -2,7 +2,7 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험 (v4.2)
 
-Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 3/4개입니다.
+Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 4/4개입니다.
 
 - **Open Weight 1위:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
 - **전체 1위(클라우드 포함):** [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md), 170문항 중 159문항 통과
@@ -24,9 +24,10 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4⁠시⁠간 2⁠분 | 203.8 ‡ | — |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2⁠시⁠간 53⁠분 | 39.1 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1⁠시⁠간 55⁠분 | 38.2 ‡ | — |
+| 🥈 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7⁠시⁠간 52⁠분 | 41.9 ‡ | — |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
+| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2⁠시⁠간 53⁠분 | 39.1 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1⁠시⁠간 55⁠분 | 38.2 ‡ | — |
 
 → [종합 전체 순위 상세 보기](docs/overall.md)
 
@@ -46,8 +47,9 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **60** | 35⁠분 | 219.8 ‡ | — |
 | 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ | — |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 | 38.5 GiB (7.5%) |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **50** | 41⁠분 | 48.6 ‡ | — |
+| 🥉 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **57** | 1⁠시⁠간 48⁠분 | 51.6 ‡ | — |
+| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 | 38.5 GiB (7.5%) |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **50** | 41⁠분 | 48.6 ‡ | — |
 
 → [코딩 전체 순위 상세 보기](docs/coding.md#전체-순위-클라우드-포함)
 
@@ -66,9 +68,10 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **43** (+3) | 2⁠시⁠간 46⁠분 | 207.6 ‡ | — |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 | 38.5 GiB (7.5%) |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **27** | 1⁠시⁠간 13⁠분 | 42.8 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **25** | 40⁠분 | 41.2 ‡ | — |
+| 🥈 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **34** | 4⁠시⁠간 49⁠분 | 44.7 ‡ | — |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 | 38.5 GiB (7.5%) |
+| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **27** | 1⁠시⁠간 13⁠분 | 42.8 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **25** | 40⁠분 | 41.2 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 
@@ -89,7 +92,8 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ | — |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
 | 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** (+1) | 10⁠분 | 166.8 ‡ | — |
-| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **25** | 17⁠분 | 25.3 ‡ | — |
+| 4 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **27** | 22⁠분 | 27.1 ‡ | — |
+| 5 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **25** | 17⁠분 | 25.3 ‡ | — |
 
 → [요약 전체 순위 상세 보기](docs/summary.md#전체-순위-클라우드-포함)
 
@@ -109,8 +113,9 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** | 30⁠분 | 188.1 ‡ | — |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 | 38.5 GiB (7.5%) |
-| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **20** (+2) | 26⁠분 | 29.9 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **16** (+3) | 19⁠분 | 29.6 ‡ | — |
+| 🥉 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **22** (+2) | 53⁠분 | 35.4 ‡ | — |
+| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **20** (+2) | 26⁠분 | 29.9 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **16** (+3) | 19⁠분 | 29.6 ‡ | — |
 
 → [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)
 

@@ -76,8 +76,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **60** | 59 | 60 | 60 | 59 | 0 | 1 | 0 |
 | 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **57** | 51 | 53 | 56 | 45 | 0 | 20 | 0 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
-| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
+| 🥉 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **57** | 56 | 57 | 57 | 55 | 0 | 10 | 0 |
+| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
+| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -87,8 +88,9 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 35⁠분 | 12⁠분 | 11⁠분 | 12⁠분 | 11.8⁠초 | 9.0⁠초 | 1⁠분 17⁠초<br>(L6-06) | 219.8 ‡ |
 | 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 56⁠분 | 18⁠분 | 19⁠분 | 19⁠분 | 18.6⁠초 | 12.2⁠초 | 1⁠분 8⁠초<br>(L5-26) | 51.3 ‡ |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 4⁠시⁠간 50⁠분 | 1⁠시⁠간 27⁠분 | 1⁠시⁠간 39⁠분 | 1⁠시⁠간 44⁠분 | 1⁠분 37⁠초 | 17.2⁠초 | 18⁠분 6⁠초<br>(L5-26) | 308.3 |
-| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 41⁠분 | 14⁠분 | 14⁠분 | 14⁠분 | 13.8⁠초 | 9.5⁠초 | 50.0⁠초<br>(L6-04) | 48.6 ‡ |
+| 🥉 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 1⁠시⁠간 48⁠분 | 32⁠분 | 38⁠분 | 38⁠분 | 36.0⁠초 | 15.1⁠초 | 4⁠분 58⁠초<br>(L5-26) | 51.6 ‡ |
+| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 4⁠시⁠간 50⁠분 | 1⁠시⁠간 27⁠분 | 1⁠시⁠간 39⁠분 | 1⁠시⁠간 44⁠분 | 1⁠분 37⁠초 | 17.2⁠초 | 18⁠분 6⁠초<br>(L5-26) | 308.3 |
+| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 41⁠분 | 14⁠분 | 14⁠분 | 14⁠분 | 13.8⁠초 | 9.5⁠초 | 50.0⁠초<br>(L6-04) | 48.6 ‡ |
 
 ### 출력 토큰
 
@@ -96,8 +98,9 @@
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 464,626 | 2,581 | 1,980 | 17,754 |
 | 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 168,521 | 936 | 599 | 3,722 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 5,020,791 | 27,893 | 4,952 | 393,216 |
-| 4 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 123,350 | 685 | 393 | 2,724 |
+| 🥉 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 342,008 | 1,900 | 764 | 16,504 |
+| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 5,020,791 | 27,893 | 4,952 | 393,216 |
+| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 123,350 | 685 | 393 | 2,724 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
 
@@ -109,6 +112,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 7 | 8 | 9 | 9 | 17 | 7 | 57 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 7 | 8 | 10 | 9 | 16 | 7 | 57 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 7 | 8 | 10 | 9 | 13 (+1) | 5 | 52 (+1) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 7 | 7 | 10 | 9 | 15 | 2 | 50 |
 
@@ -120,6 +124,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 7 | 8 | 8 | 6 | 13 | 3 | 45 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 7 | 8 | 9 | 9 | 15 | 7 | 55 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 7 | 7 | 9 | 7 | 6 | 2 | 38 |
 
