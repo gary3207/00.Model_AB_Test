@@ -11,6 +11,7 @@ L1이 가장 쉽고 L6이 가장 어렵습니다. 난이도 아래 숫자는 문
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 18 | 18 (+1) | 22 (+1) | 25 (+5) | 33 (+2) | 19 (+1) |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 18 | 20 | 21 | 29 | 27 (+2) | 14 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 18 | 22 | 26 (+2) | 27 (+1) | 9 |
 
 ## 속도와 메모리
@@ -18,6 +19,7 @@ L1이 가장 쉽고 L6이 가장 어렵습니다. 난이도 아래 숫자는 문
 | 순⁠위 | 구⁠성 | tok/s | 총 소⁠요⁠시⁠간 | 서⁠버 RSS | 시⁠스⁠템 wired |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
-| 🥈 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
+| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
+| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.

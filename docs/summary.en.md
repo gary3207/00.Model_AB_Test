@@ -18,6 +18,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | OpenAI Cloud | **29** | 27 | 28 | 27 | 15 min | 24.7 ‡ |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | **29** | 24 | 27 | 29 | 26 min | 266.9 |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | OpenAI Cloud | **25** | 26 | 24 | 25 | 17 min | 25.3 ‡ |
 
 ## Majority passes by level
 
@@ -25,5 +26,6 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | --- | --- | --- | --- | --- | --- | --- |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 3 | 3 | 3 | 7 | 6 | 7 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 3 | 7 | 7 | 6 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 3 | 3 | 3 | 7 | 5 | 4 |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB.

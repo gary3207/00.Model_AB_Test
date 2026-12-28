@@ -16,13 +16,15 @@
 
 | 순⁠위 | 구⁠성 | 엔⁠진 | 통⁠과 / 60 | 1⁠회 | 2⁠회 | 3⁠회 | 소⁠요⁠시⁠간 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | **52** (+1) | 48 | 51 | 48 | 4⁠시⁠간 50⁠분 | 308.3 |
-| 🥈 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | **50** | 47 | 50 | 46 | 41⁠분 | 48.6 ‡ |
+| 🥇 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | OpenAI Cloud | **57** | 51 | 53 | 56 | 56⁠분 | 51.3 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | **52** (+1) | 48 | 51 | 48 | 4⁠시⁠간 50⁠분 | 308.3 |
+| 🥉 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | **50** | 47 | 50 | 46 | 41⁠분 | 48.6 ‡ |
 
 ## 난이도별 다수결 통과
 
 | 구⁠성 | L1 · 하⁠<br>7 | L2 · 중⁠하⁠<br>8 | L3 · 중⁠<br>10 | L4 · 중⁠상⁠<br>9 | L5 · 상⁠<br>19 | L6 · 최⁠상⁠<br>7 |
 | --- | --- | --- | --- | --- | --- | --- |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 7 | 8 | 9 | 9 | 17 | 7 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 7 | 8 | 10 | 9 | 13 (+1) | 5 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 7 | 7 | 10 | 9 | 15 | 2 |
 
