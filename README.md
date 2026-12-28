@@ -19,6 +19,38 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 → [전체 표 보기](docs/open-weight.md)
 
+### 코딩 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 |
+
+→ [코딩 전체 순위](docs/coding.md)
+
+### 추론 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 |
+
+→ [추론 전체 순위](docs/reasoning.md)
+
+### 요약 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 |
+
+→ [요약 전체 순위](docs/summary.md)
+
+### 분류 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 |
+
+→ [분류 전체 순위](docs/classification.md)
+
 ## 전체 순위 (클라우드 포함)
 
 ### 종합 Top 5
@@ -31,14 +63,45 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 → [전체 표 보기](docs/overall.md)
 
-## 영역별 1위
+### 코딩 Top 5
 
-| 영⁠역 | Open Weight 1⁠위 | 전⁠체 1⁠위 | 상⁠세 |
-| --- | --- | --- | --- |
-| 코⁠딩 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**52** (+1) / 60 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md)<br>**57** / 60 | [상세 순위](docs/coding.md) |
-| 추⁠론 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**28** (+8) / 50 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**28** (+8) / 50 | [상세 순위](docs/reasoning.md) |
-| 요⁠약 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**29** / 30 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md)<br>**29** / 30 | [상세 순위](docs/summary.md) |
-| 분⁠류 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**26** (+1) / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md)<br>**26** (+1) / 30 | [상세 순위](docs/classification.md) |
+| 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **52** (+1) | 4⁠시⁠간 50⁠분 | 308.3 |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **50** | 41⁠분 | 48.6 ‡ |
+
+→ [코딩 전체 순위](docs/coding.md)
+
+### 추론 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **27** | 1⁠시⁠간 13⁠분 | 42.8 ‡ |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **25** | 40⁠분 | 41.2 ‡ |
+
+→ [추론 전체 순위](docs/reasoning.md)
+
+### 요약 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 |
+| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **25** | 17⁠분 | 25.3 ‡ |
+
+→ [요약 전체 순위](docs/summary.md)
+
+### 분류 Top 5
+
+| 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **20** (+2) | 26⁠분 | 29.9 ‡ |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **16** (+3) | 19⁠분 | 29.6 ‡ |
+
+→ [분류 전체 순위](docs/classification.md)
 
 ## 자세히 보기
 

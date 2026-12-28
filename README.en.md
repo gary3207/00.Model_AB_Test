@@ -11,7 +11,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 ## Open-weight rankings
 
-### Top 5
+### Overall Top 5
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,9 +19,41 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 → [Full tables](docs/open-weight.en.md)
 
+### Coding Top 5
+
+| Rank | Configuration | Passed / 60 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 |
+
+→ [Full coding ranking](docs/coding.en.md)
+
+### Reasoning Top 5
+
+| Rank | Configuration | Passed / 50 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 |
+
+→ [Full reasoning ranking](docs/reasoning.en.md)
+
+### Summary Top 5
+
+| Rank | Configuration | Passed / 30 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 |
+
+→ [Full summary ranking](docs/summary.en.md)
+
+### Classification Top 5
+
+| Rank | Configuration | Passed / 30 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 |
+
+→ [Full classification ranking](docs/classification.en.md)
+
 ## Overall rankings (cloud included)
 
-### Top 5
+### Overall Top 5
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -31,14 +63,45 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 → [Full tables](docs/overall.en.md)
 
-## Best by area
+### Coding Top 5
 
-| Area | Best open-weight | Best overall | Details |
-| --- | --- | --- | --- |
-| Coding | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**52** (+1) / 60 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md)<br>**57** / 60 | [Full ranking](docs/coding.en.md) |
-| Reasoning | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**28** (+8) / 50 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**28** (+8) / 50 | [Full ranking](docs/reasoning.en.md) |
-| Summary | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**29** / 30 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md)<br>**29** / 30 | [Full ranking](docs/summary.en.md) |
-| Classification | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**26** (+1) / 30 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br>**26** (+1) / 30 | [Full ranking](docs/classification.en.md) |
+| Rank | Configuration | Passed / 60 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **57** | 56 min | 51.3 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **50** | 41 min | 48.6 ‡ |
+
+→ [Full coding ranking](docs/coding.en.md)
+
+### Reasoning Top 5
+
+| Rank | Configuration | Passed / 50 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **27** | 1 h 13 min | 42.8 ‡ |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **25** | 40 min | 41.2 ‡ |
+
+→ [Full reasoning ranking](docs/reasoning.en.md)
+
+### Summary Top 5
+
+| Rank | Configuration | Passed / 30 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **29** | 15 min | 24.7 ‡ |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 |
+| 🥉 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **25** | 17 min | 25.3 ‡ |
+
+→ [Full summary ranking](docs/summary.en.md)
+
+### Classification Top 5
+
+| Rank | Configuration | Passed / 30 | Time | tok/s |
+| --- | --- | --- | --- | --- |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 |
+| 🥈 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **20** (+2) | 26 min | 29.9 ‡ |
+| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **16** (+3) | 19 min | 29.6 ‡ |
+
+→ [Full classification ranking](docs/classification.en.md)
 
 ## Details
 
