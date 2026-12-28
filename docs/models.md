@@ -18,4 +18,4 @@
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | medium | **120** (+3) | 🥈 | 3⁠회 완⁠료 |
-| GPT‑6 Luna (high) | OpenAI Cloud | high | — | — | 결⁠과 없⁠음 |
+| GPT‑6 Luna (high) | OpenAI Cloud | high | — | — | 잠⁠정 (1/3⁠회⁠) |
