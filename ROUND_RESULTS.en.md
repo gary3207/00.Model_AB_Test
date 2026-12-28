@@ -4,7 +4,7 @@
 
 [← Home](README.en.md) · [Open-weight rankings](docs/open-weight.en.md) · [Overall rankings (cloud included)](docs/overall.en.md) · [Coding rankings](docs/coding.en.md) · [Reasoning rankings](docs/reasoning.en.md) · [Summary rankings](docs/summary.en.md) · [Classification rankings](docs/classification.en.md) · [Model details](docs/models.en.md) · [Difficulty, speed and memory](docs/performance.en.md) · **v4.2 scores by round** · [Benchmark and method](docs/method.en.md)
 
-Passes for rounds where all 170 questions were answered and graded. 13 of 39 rounds are done.
+Passes for rounds where all 170 questions were answered and graded. 14 of 39 rounds are done.
 
 Single-round scores are provisional and the order is not a ranking. Majority counts questions passed in at least 2 of 3 rounds, unanimous those passed in all 3 ([explained](#what-is-a-majority-pass)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
 
@@ -21,7 +21,7 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | OpenAI Cloud | 113 | 117 | 115 | **120** (+3) | 86 | Done |
 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | OpenAI Cloud | 122 | 120 | 131 | **129** (+2) | 99 | Done |
-| GPT‑6 Luna (xhigh) | OpenAI Cloud | 140 | pending | pending | - | - | Provisional (1/3) |
+| GPT‑6 Luna (xhigh) | OpenAI Cloud | 140 | 145 | pending | - | - | Provisional (2/3) |
 | Claude Haiku 5.5 (medium) | Anthropic Cloud | 153 | 161 | pending | - | - | Provisional (2/3) |
 
 ## What is a majority pass?
