@@ -2,10 +2,10 @@
 
 # Korean coding and reasoning benchmark for local AI models (v4.2)
 
-How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 2/9 local and 14/15 cloud so far.
+How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 2/9 local and 15/15 cloud so far.
 
 - **Best open-weight model:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.en.md), 135 of 170 passed
-- **Best overall (cloud included):** [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md), 169 of 170 passed
+- **Best overall (cloud included):** [GPT-6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md), 170 of 170 passed
 
 Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
 
@@ -24,11 +24,11 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 8 min | 133.2 ‡ | — |
-| 🥈 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | 60 | 49 | 30 | 30 | **169** | 1 h 56 min | 26.9 ‡ | — |
-| 🥉 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | 60 | 48 | 30 | 30 | **168** | 1 h 30 min | 26.2 ‡ | — |
-| 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1 h 29 min | 119.6 ‡ | — |
-| 5 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | 60 | 44 | 30 | 30 | **164** | 2 h 5 min | 29.2 ‡ | — |
+| 🥇 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 2 h 29 min | 26.6 ‡ | — |
+| 🥈 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 8 min | 133.2 ‡ | — |
+| 🥉 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | 60 | 49 | 30 | 30 | **169** | 1 h 56 min | 26.9 ‡ | — |
+| 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | 60 | 48 | 30 | 30 | **168** | 1 h 30 min | 26.2 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1 h 29 min | 119.6 ‡ | — |
 
 → [Overall details: overall](docs/overall.en.md)
 
@@ -71,10 +71,10 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | **50** | 49 min | 124.6 ‡ | — |
-| 🥈 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | **50** | 1 h 7 min | 132.5 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | **49** | 37 min | 109.0 ‡ | — |
-| 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | **49** | 52 min | 25.8 ‡ | — |
-| 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **48** | 43 min | 23.0 ‡ | — |
+| 🥈 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | **50** | 1 h 0 min | 27.2 ‡ | — |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | **50** | 1 h 7 min | 132.5 ‡ | — |
+| 4 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | **49** | 37 min | 109.0 ‡ | — |
+| 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | **49** | 52 min | 25.8 ‡ | — |
 
 → [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
 

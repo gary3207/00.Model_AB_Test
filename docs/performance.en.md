@@ -10,6 +10,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
@@ -33,6 +34,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 18 | 20 | 24 | 31 | 44 | 22 | 159 |
@@ -54,21 +56,22 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Rank | Configuration | tok/s | Total time | Server RSS | System wired |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 133.2 ‡ | 2 h 8 min | — | — |
-| 🥈 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 26.9 ‡ | 1 h 56 min | — | — |
-| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 26.2 ‡ | 1 h 30 min | — | — |
-| 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 119.6 ‡ | 1 h 29 min | — | — |
-| 5 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 29.2 ‡ | 2 h 5 min | — | — |
-| 6 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 218.6 ‡ | 4 h 37 min | — | — |
-| 7 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 214.3 ‡ | 6 h 18 min | — | — |
-| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 107.6 ‡ | 1 h 7 min | — | — |
-| 9 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 203.8 ‡ | 4 h 2 min | — | — |
-| 10 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 26.6 ‡ | 1 h 28 min | — | — |
-| 11 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 24.7 ‡ | 1 h 9 min | — | — |
-| 12 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 41.9 ‡ | 7 h 52 min | — | — |
-| 13 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 275.9 | 10 h 24 min | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
-| 14 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 95.3 | 32 h 0 min | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
-| 15 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 39.1 ‡ | 2 h 53 min | — | — |
-| 16 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 38.2 ‡ | 1 h 55 min | — | — |
+| 🥇 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 26.6 ‡ | 2 h 29 min | — | — |
+| 🥈 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 133.2 ‡ | 2 h 8 min | — | — |
+| 🥉 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 26.9 ‡ | 1 h 56 min | — | — |
+| 4 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 26.2 ‡ | 1 h 30 min | — | — |
+| 5 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 119.6 ‡ | 1 h 29 min | — | — |
+| 6 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 29.2 ‡ | 2 h 5 min | — | — |
+| 7 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 218.6 ‡ | 4 h 37 min | — | — |
+| 8 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 214.3 ‡ | 6 h 18 min | — | — |
+| 9 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 107.6 ‡ | 1 h 7 min | — | — |
+| 10 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 203.8 ‡ | 4 h 2 min | — | — |
+| 11 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 26.6 ‡ | 1 h 28 min | — | — |
+| 12 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 24.7 ‡ | 1 h 9 min | — | — |
+| 13 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 41.9 ‡ | 7 h 52 min | — | — |
+| 14 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 275.9 | 10 h 24 min | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
+| 15 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 95.3 | 32 h 0 min | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
+| 16 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 39.1 ‡ | 2 h 53 min | — | — |
+| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 38.2 ‡ | 1 h 55 min | — | — |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB. Wired is system-wide, so do not add it to RSS.
