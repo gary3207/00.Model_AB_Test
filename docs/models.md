@@ -22,7 +22,7 @@
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | OpenAI Cloud | xhigh | **140** (+2) | 5 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | OpenAI Cloud | medium | **153** (+1) | 4 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | OpenAI Cloud | high | **155** (+1) | 🥉 | 3⁠회 완⁠료 |
-| GPT‑6.1 Terra (xhigh) | OpenAI Cloud | xhigh | — | — | 결⁠과 없⁠음 |
+| GPT‑6.1 Terra (xhigh) | OpenAI Cloud | xhigh | — | — | 잠⁠정 (1/3⁠회⁠) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | Anthropic Cloud | medium | **159** (+4) | 🥈 | 3⁠회 완⁠료 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | Anthropic Cloud | high | **163** (+3) | 🥇 | 3⁠회 완⁠료 |
 | Claude Haiku 5.5 (xhigh) | Anthropic Cloud | xhigh | — | — | 잠⁠정 (1/3⁠회⁠) |
