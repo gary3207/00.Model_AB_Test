@@ -2,10 +2,10 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험 (v4.2)
 
-Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 7/9개입니다.
+Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 8/9개입니다.
 
 - **Open Weight 1위:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
-- **전체 1위(클라우드 포함):** [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md), 170문항 중 163문항 통과
+- **전체 1위(클라우드 포함):** [GPT-6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md), 170문항 중 164문항 통과
 
 순위는 **다수결 통과 수 → 형식만 틀린 정답 수 → 소요시간(짧은 순) → tok/s(빠른 순)**입니다. `(+10)`은 내용은 정답인데 제출 형식만 틀려, 형식까지 인정하면 통과할 문항이 10개 더 있다는 뜻입니다. 통과 수에는 넣지 않습니다.
 
@@ -23,11 +23,11 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | 60 | 45 (+3) | 29 | 29 | **163** (+3) | 4⁠시⁠간 37⁠분 | 218.6 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4⁠시⁠간 2⁠분 | 203.8 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1⁠시⁠간 28⁠분 | 26.6 ‡ | — |
-| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1⁠시⁠간 9⁠분 | 24.7 ‡ | — |
-| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7⁠시⁠간 52⁠분 | 41.9 ‡ | — |
+| 🥇 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | 60 | 44 | 30 | 30 | **164** | 2⁠시⁠간 5⁠분 | 29.2 ‡ | — |
+| 🥈 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | 60 | 45 (+3) | 29 | 29 | **163** (+3) | 4⁠시⁠간 37⁠분 | 218.6 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4⁠시⁠간 2⁠분 | 203.8 ‡ | — |
+| 4 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1⁠시⁠간 28⁠분 | 26.6 ‡ | — |
+| 5 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1⁠시⁠간 9⁠분 | 24.7 ‡ | — |
 
 → [종합 전체 순위 상세 보기](docs/overall.md)
 
@@ -48,8 +48,8 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥇 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **60** | 27⁠분 | 44.6 ‡ | — |
 | 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **60** | 31⁠분 | 44.8 ‡ | — |
 | 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **60** | 35⁠분 | 219.8 ‡ | — |
-| 4 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **60** | 44⁠분 | 227.1 ‡ | — |
-| 5 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ | — |
+| 4 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | **60** | 42⁠분 | 46.0 ‡ | — |
+| 5 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **60** | 44⁠분 | 227.1 ‡ | — |
 
 → [코딩 전체 순위 상세 보기](docs/coding.md#전체-순위-클라우드-포함)
 
@@ -68,10 +68,10 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **45** (+3) | 3⁠시⁠간 11⁠분 | 219.0 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **43** (+3) | 2⁠시⁠간 46⁠분 | 207.6 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **37** | 23⁠분 | 21.7 ‡ | — |
-| 4 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **37** | 33⁠분 | 29.0 ‡ | — |
-| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **34** | 4⁠시⁠간 49⁠분 | 44.7 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | **44** | 54⁠분 | 33.9 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **43** (+3) | 2⁠시⁠간 46⁠분 | 207.6 ‡ | — |
+| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **37** | 23⁠분 | 21.7 ‡ | — |
+| 5 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **37** | 33⁠분 | 29.0 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 
@@ -89,11 +89,11 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **29** (+1) | 7⁠분 | 18.5 ‡ | — |
-| 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **29** (+1) | 8⁠분 | 16.5 ‡ | — |
-| 🥉 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 11⁠분 | 190.4 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ | — |
-| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
+| 🥇 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | **30** | 11⁠분 | 14.9 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **29** (+1) | 7⁠분 | 18.5 ‡ | — |
+| 🥉 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **29** (+1) | 8⁠분 | 16.5 ‡ | — |
+| 4 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 11⁠분 | 190.4 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ | — |
 
 → [요약 전체 순위 상세 보기](docs/summary.md#전체-순위-클라우드-포함)
 
@@ -111,11 +111,11 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **29** | 15⁠분 | 18.1 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 31⁠분 | 207.3 ‡ | — |
-| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** | 30⁠분 | 188.1 ‡ | — |
-| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **27** | 12⁠분 | 17.7 ‡ | — |
-| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 | 38.5 GiB (7.5%) |
+| 🥇 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | **30** | 18⁠분 | 20.3 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **29** | 15⁠분 | 18.1 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 31⁠분 | 207.3 ‡ | — |
+| 4 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** | 30⁠분 | 188.1 ‡ | — |
+| 5 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **27** | 12⁠분 | 17.7 ‡ | — |
 
 → [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)
 

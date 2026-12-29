@@ -2,10 +2,10 @@
 
 # Korean coding and reasoning benchmark for local AI models (v4.2)
 
-How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 1/9 local and 7/9 cloud so far.
+How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 1/9 local and 8/9 cloud so far.
 
 - **Best open-weight model:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.en.md), 135 of 170 passed
-- **Best overall (cloud included):** [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md), 163 of 170 passed
+- **Best overall (cloud included):** [GPT-6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md), 164 of 170 passed
 
 Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
 
@@ -23,11 +23,11 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | 60 | 45 (+3) | 29 | 29 | **163** (+3) | 4 h 37 min | 218.6 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4 h 2 min | 203.8 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1 h 28 min | 26.6 ‡ | — |
-| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1 h 9 min | 24.7 ‡ | — |
-| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7 h 52 min | 41.9 ‡ | — |
+| 🥇 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | 60 | 44 | 30 | 30 | **164** | 2 h 5 min | 29.2 ‡ | — |
+| 🥈 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | 60 | 45 (+3) | 29 | 29 | **163** (+3) | 4 h 37 min | 218.6 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4 h 2 min | 203.8 ‡ | — |
+| 4 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1 h 28 min | 26.6 ‡ | — |
+| 5 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1 h 9 min | 24.7 ‡ | — |
 
 → [Overall details: overall](docs/overall.en.md)
 
@@ -48,8 +48,8 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | 🥇 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **60** | 27 min | 44.6 ‡ | — |
 | 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **60** | 31 min | 44.8 ‡ | — |
 | 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **60** | 35 min | 219.8 ‡ | — |
-| 4 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **60** | 44 min | 227.1 ‡ | — |
-| 5 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | **57** | 56 min | 51.3 ‡ | — |
+| 4 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | **60** | 42 min | 46.0 ‡ | — |
+| 5 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **60** | 44 min | 227.1 ‡ | — |
 
 → [Coding details: overall](docs/coding.en.md#overall-rankings-cloud-included)
 
@@ -68,10 +68,10 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **45** (+3) | 3 h 11 min | 219.0 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **43** (+3) | 2 h 46 min | 207.6 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **37** | 23 min | 21.7 ‡ | — |
-| 4 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **37** | 33 min | 29.0 ‡ | — |
-| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | **34** | 4 h 49 min | 44.7 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | **44** | 54 min | 33.9 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **43** (+3) | 2 h 46 min | 207.6 ‡ | — |
+| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **37** | 23 min | 21.7 ‡ | — |
+| 5 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **37** | 33 min | 29.0 ‡ | — |
 
 → [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
 
@@ -89,11 +89,11 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **29** (+1) | 7 min | 18.5 ‡ | — |
-| 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **29** (+1) | 8 min | 16.5 ‡ | — |
-| 🥉 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **29** | 11 min | 190.4 ‡ | — |
-| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **29** | 15 min | 24.7 ‡ | — |
-| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 | 38.5 GiB (7.5%) |
+| 🥇 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | **30** | 11 min | 14.9 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **29** (+1) | 7 min | 18.5 ‡ | — |
+| 🥉 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **29** (+1) | 8 min | 16.5 ‡ | — |
+| 4 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **29** | 11 min | 190.4 ‡ | — |
+| 5 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | **29** | 15 min | 24.7 ‡ | — |
 
 → [Summary details: overall](docs/summary.en.md#overall-rankings-cloud-included)
 
@@ -111,11 +111,11 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **29** | 15 min | 18.1 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **29** | 31 min | 207.3 ‡ | — |
-| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **28** | 30 min | 188.1 ‡ | — |
-| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **27** | 12 min | 17.7 ‡ | — |
-| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
+| 🥇 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | **30** | 18 min | 20.3 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **29** | 15 min | 18.1 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | **29** | 31 min | 207.3 ‡ | — |
+| 4 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | **28** | 30 min | 188.1 ‡ | — |
+| 5 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **27** | 12 min | 17.7 ‡ | — |
 
 → [Classification details: overall](docs/classification.en.md#overall-rankings-cloud-included)
 
