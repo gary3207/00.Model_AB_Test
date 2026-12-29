@@ -4,7 +4,7 @@
 
 [← Home](README.en.md) · [Open-weight rankings](docs/open-weight.en.md) · [Overall rankings (cloud included)](docs/overall.en.md) · [Coding rankings](docs/coding.en.md) · [Reasoning rankings](docs/reasoning.en.md) · [Summary rankings](docs/summary.en.md) · [Classification rankings](docs/classification.en.md) · [Model details](docs/models.en.md) · [Difficulty, speed and memory](docs/performance.en.md) · **v4.2 scores by round** · [Benchmark and method](docs/method.en.md)
 
-Passes for rounds where all 170 questions were answered and graded. 31 of 54 rounds are done.
+Passes for rounds where all 170 questions were answered and graded. 32 of 54 rounds are done.
 
 Single-round scores are provisional and the order is not a ranking. Majority counts questions passed in at least 2 of 3 rounds, unanimous those passed in all 3 ([explained](#what-is-a-majority-pass)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
 
@@ -27,7 +27,7 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | 162 | 160 | 161 | **164** | 154 | Done |
 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | Anthropic Cloud | 153 | 161 | 158 | **159** (+4) | 146 | Done |
 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | Anthropic Cloud | 160 | 160 | 162 | **163** (+3) | 152 | Done |
-| Claude Haiku 5.5 (xhigh) | Anthropic Cloud | 162 | pending | pending | - | - | Provisional (1/3) |
+| Claude Haiku 5.5 (xhigh) | Anthropic Cloud | 162 | 160 | pending | - | - | Provisional (2/3) |
 
 ## What is a majority pass?
 
