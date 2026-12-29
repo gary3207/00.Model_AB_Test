@@ -74,11 +74,12 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Rank | Configuration | Effort | Passed / 60 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | medium | **60** | 59 | 60 | 60 | 59 | 0 | 1 | 0 |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **57** | 51 | 53 | 56 | 45 | 0 | 20 | 0 |
-| 🥉 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **57** | 56 | 57 | 57 | 55 | 0 | 10 | 0 |
-| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
-| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
+| 🥇 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | medium | **60** | 60 | 60 | 59 | 59 | 0 | 1 | 0 |
+| 🥈 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | medium | **60** | 59 | 60 | 60 | 59 | 0 | 1 | 0 |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **57** | 51 | 53 | 56 | 45 | 0 | 20 | 0 |
+| 4 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **57** | 56 | 57 | 57 | 55 | 0 | 10 | 0 |
+| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
+| 6 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -86,21 +87,23 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 35 min | 12 min | 11 min | 12 min | 11.8 s | 9.0 s | 1 min 17 s<br>(L6-06) | 219.8 ‡ |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 56 min | 18 min | 19 min | 19 min | 18.6 s | 12.2 s | 1 min 8 s<br>(L5-26) | 51.3 ‡ |
-| 🥉 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 1 h 48 min | 32 min | 38 min | 38 min | 36.0 s | 15.1 s | 4 min 58 s<br>(L5-26) | 51.6 ‡ |
-| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 4 h 50 min | 1 h 27 min | 1 h 39 min | 1 h 44 min | 1 min 37 s | 17.2 s | 18 min 6 s<br>(L5-26) | 308.3 |
-| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 41 min | 14 min | 14 min | 14 min | 13.8 s | 9.5 s | 50.0 s<br>(L6-04) | 48.6 ‡ |
+| 🥇 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 27 min | 9 min | 9 min | 9 min | 9.0 s | 6.2 s | 31.3 s<br>(L6-06) | 44.6 ‡ |
+| 🥈 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 35 min | 12 min | 11 min | 12 min | 11.8 s | 9.0 s | 1 min 17 s<br>(L6-06) | 219.8 ‡ |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 56 min | 18 min | 19 min | 19 min | 18.6 s | 12.2 s | 1 min 8 s<br>(L5-26) | 51.3 ‡ |
+| 4 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 1 h 48 min | 32 min | 38 min | 38 min | 36.0 s | 15.1 s | 4 min 58 s<br>(L5-26) | 51.6 ‡ |
+| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 4 h 50 min | 1 h 27 min | 1 h 39 min | 1 h 44 min | 1 min 37 s | 17.2 s | 18 min 6 s<br>(L5-26) | 308.3 |
+| 6 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 41 min | 14 min | 14 min | 14 min | 13.8 s | 9.5 s | 50.0 s<br>(L6-04) | 48.6 ‡ |
 
 ### Output tokens
 
 | Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 464,626 | 2,581 | 1,980 | 17,754 |
-| 🥈 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 168,521 | 936 | 599 | 3,722 |
-| 🥉 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 342,008 | 1,900 | 764 | 16,504 |
-| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5,020,791 | 27,893 | 4,952 | 393,216 |
-| 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 123,350 | 685 | 393 | 2,724 |
+| 🥇 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 77,091 | 428 | 266 | 1,689 |
+| 🥈 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 464,626 | 2,581 | 1,980 | 17,754 |
+| 🥉 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 168,521 | 936 | 599 | 3,722 |
+| 4 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 342,008 | 1,900 | 764 | 16,504 |
+| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5,020,791 | 27,893 | 4,952 | 393,216 |
+| 6 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 123,350 | 685 | 393 | 2,724 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -110,6 +113,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 
 | Configuration | L1<br>7 | L2<br>8 | L3<br>10 | L4<br>9 | L5<br>19 | L6<br>7 | Total<br>60 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 7 | 8 | 9 | 9 | 17 | 7 | 57 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 7 | 8 | 10 | 9 | 16 | 7 | 57 |
@@ -122,6 +126,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Configuration | L1<br>7 | L2<br>8 | L3<br>10 | L4<br>9 | L5<br>19 | L6<br>7 | Total<br>60 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 7 | 8 | 8 | 6 | 13 | 3 | 45 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 7 | 8 | 9 | 9 | 15 | 7 | 55 |
