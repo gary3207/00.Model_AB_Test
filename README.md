@@ -2,7 +2,7 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험 (v4.2)
 
-Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 6/9개입니다.
+Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 1/9개, 클라우드 7/9개입니다.
 
 - **Open Weight 1위:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
 - **전체 1위(클라우드 포함):** [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md), 170문항 중 163문항 통과
@@ -25,9 +25,9 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | 60 | 45 (+3) | 29 | 29 | **163** (+3) | 4⁠시⁠간 37⁠분 | 218.6 ‡ | — |
 | 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | 60 | 43 (+3) | 28 (+1) | 28 | **159** (+4) | 4⁠시⁠간 2⁠분 | 203.8 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1⁠시⁠간 9⁠분 | 24.7 ‡ | — |
-| 4 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7⁠시⁠간 52⁠분 | 41.9 ‡ | — |
-| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
+| 🥉 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1⁠시⁠간 28⁠분 | 26.6 ‡ | — |
+| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1⁠시⁠간 9⁠분 | 24.7 ‡ | — |
+| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7⁠시⁠간 52⁠분 | 41.9 ‡ | — |
 
 → [종합 전체 순위 상세 보기](docs/overall.md)
 
@@ -46,10 +46,10 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **60** | 27⁠분 | 44.6 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **60** | 35⁠분 | 219.8 ‡ | — |
-| 🥉 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **60** | 44⁠분 | 227.1 ‡ | — |
-| 4 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ | — |
-| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **57** | 1⁠시⁠간 48⁠분 | 51.6 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **60** | 31⁠분 | 44.8 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **60** | 35⁠분 | 219.8 ‡ | — |
+| 4 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **60** | 44⁠분 | 227.1 ‡ | — |
+| 5 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md) | **57** | 56⁠분 | 51.3 ‡ | — |
 
 → [코딩 전체 순위 상세 보기](docs/coding.md#전체-순위-클라우드-포함)
 
@@ -70,8 +70,8 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **45** (+3) | 3⁠시⁠간 11⁠분 | 219.0 ‡ | — |
 | 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **43** (+3) | 2⁠시⁠간 46⁠분 | 207.6 ‡ | — |
 | 🥉 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **37** | 23⁠분 | 21.7 ‡ | — |
-| 4 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **34** | 4⁠시⁠간 49⁠분 | 44.7 ‡ | — |
-| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **28** (+8) | 4⁠시⁠간 17⁠분 | 253.6 | 38.5 GiB (7.5%) |
+| 4 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **37** | 33⁠분 | 29.0 ‡ | — |
+| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **34** | 4⁠시⁠간 49⁠분 | 44.7 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 
@@ -90,10 +90,10 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **29** (+1) | 7⁠분 | 18.5 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 11⁠분 | 190.4 ‡ | — |
-| 🥉 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ | — |
-| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
-| 5 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** (+1) | 10⁠분 | 166.8 ‡ | — |
+| 🥈 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **29** (+1) | 8⁠분 | 16.5 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 11⁠분 | 190.4 ‡ | — |
+| 4 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md) | **29** | 15⁠분 | 24.7 ‡ | — |
+| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
 
 → [요약 전체 순위 상세 보기](docs/summary.md#전체-순위-클라우드-포함)
 
@@ -111,11 +111,11 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 31⁠분 | 207.3 ‡ | — |
-| 🥈 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** | 30⁠분 | 188.1 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **27** | 12⁠분 | 17.7 ‡ | — |
-| 4 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 | 38.5 GiB (7.5%) |
-| 5 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md) | **22** (+2) | 53⁠분 | 35.4 ‡ | — |
+| 🥇 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | **29** | 15⁠분 | 18.1 ‡ | — |
+| 🥈 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **29** | 31⁠분 | 207.3 ‡ | — |
+| 🥉 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | **28** | 30⁠분 | 188.1 ‡ | — |
+| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | **27** | 12⁠분 | 17.7 ‡ | — |
+| 5 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **26** (+1) | 52⁠분 | 253.2 | 38.5 GiB (7.5%) |
 
 → [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)
 

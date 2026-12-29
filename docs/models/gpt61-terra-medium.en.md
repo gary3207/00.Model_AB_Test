@@ -8,7 +8,7 @@
 
 | Item | Value |
 | --- | --- |
-| Overall rank | 3/7 |
+| Overall rank | 4/8 |
 | Open-weight rank | — |
 | Majority passes | **153** (+1) / 170 |
 | Passed all 3 rounds | 141 |
