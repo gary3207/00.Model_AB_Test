@@ -22,7 +22,7 @@ Configurations that finished all 3 rounds link to their detail page.
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | OpenAI Cloud | xhigh | **140** (+2) | 5 | Done |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | OpenAI Cloud | medium | **153** (+1) | 4 | Done |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | OpenAI Cloud | high | **155** (+1) | 🥉 | Done |
-| GPT‑6.1 Terra (xhigh) | OpenAI Cloud | xhigh | — | — | Provisional (1/3) |
+| GPT‑6.1 Terra (xhigh) | OpenAI Cloud | xhigh | — | — | Provisional (2/3) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | Anthropic Cloud | medium | **159** (+4) | 🥈 | Done |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | Anthropic Cloud | high | **163** (+3) | 🥇 | Done |
 | Claude Haiku 5.5 (xhigh) | Anthropic Cloud | xhigh | — | — | Provisional (1/3) |
