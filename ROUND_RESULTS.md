@@ -4,7 +4,7 @@
 
 [← 메인](README.md) · [Open Weight 순위](docs/open-weight.md) · [전체 순위 (클라우드 포함)](docs/overall.md) · [코딩 순위](docs/coding.md) · [추론 순위](docs/reasoning.md) · [요약 순위](docs/summary.md) · [분류 순위](docs/classification.md) · [모델별 상세](docs/models.md) · [난이도·속도·메모리](docs/performance.md) · **v4.2 회차별 점수** · [시험 내용과 측정 방법](docs/method.md)
 
-170문항을 모두 풀고 채점까지 끝난 회차의 통과 수입니다. 지금까지 72회 중 38회가 끝났습니다.
+170문항을 모두 풀고 채점까지 끝난 회차의 통과 수입니다. 지금까지 72회 중 39회가 끝났습니다.
 
 한 회차 점수는 잠정 결과이며 표의 순서는 순위와 무관합니다. 다수결은 3회 중 2회 이상, 만장일치는 3회 모두 통과한 문항 수입니다([설명](#다수결이란)). 순위는 [Open Weight 순위](docs/open-weight.md)와 [전체 순위](docs/overall.md)에 있습니다.
 
@@ -28,7 +28,7 @@
 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md) | Anthropic Cloud | 153 | 161 | 158 | **159** (+4) | 146 | 3⁠회 완⁠료 |
 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | Anthropic Cloud | 160 | 160 | 162 | **163** (+3) | 152 | 3⁠회 완⁠료 |
 | [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.md) | Anthropic Cloud | 162 | 160 | 164 | **162** (+3) | 158 | 3⁠회 완⁠료 |
-| GPT‑6.2 Sol (medium) | OpenAI Cloud | 164 | 168 | 미⁠완⁠료 | - | - | 잠⁠정 (2/3⁠회⁠) |
+| [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md) | OpenAI Cloud | 164 | 168 | 164 | **168** | 159 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.md) | Anthropic Cloud | 156 | 159 | 159 | **160** (+9) | 147 | 3⁠회 완⁠료 |
 | GPT‑6.2 Sol (high) | OpenAI Cloud | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | - | 결⁠과 없⁠음 |
 | Claude Sonnet 5.6 (high) | Anthropic Cloud | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | - | 결⁠과 없⁠음 |
