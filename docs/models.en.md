@@ -25,4 +25,4 @@ Configurations that finished all 3 rounds link to their detail page.
 | GPT‑6.1 Terra (xhigh) | OpenAI Cloud | xhigh | — | — | No results yet |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | Anthropic Cloud | medium | **159** (+4) | 🥈 | Done |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | Anthropic Cloud | high | **163** (+3) | 🥇 | Done |
-| Claude Haiku 5.5 (xhigh) | Anthropic Cloud | xhigh | — | — | No results yet |
+| Claude Haiku 5.5 (xhigh) | Anthropic Cloud | xhigh | — | — | Provisional (1/3) |
