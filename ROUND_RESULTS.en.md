@@ -11,7 +11,7 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 | Configuration | Engine | R1 | R2 | R3 | Majority | Unanimous (3/3) | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 130 | 130 | **135** (+10) | 94 | Done |
-| [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | llama.cpp b13146 | 132 | 125 | 126 | **134** (+10) | 88 | Done |
+| [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | llama.cpp b13146 | 132 | 125 | 126 | **134** (+11) | 88 | Done |
 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | pending | pending | pending | - | - | No results yet |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |

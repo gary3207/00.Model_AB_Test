@@ -16,7 +16,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10⁠시⁠간 24⁠분 | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.md) | 52 (+1) | 33 (+5) | 26 (+3) | 23 (+1) | **134** (+10) | 32⁠시⁠간 0⁠분 | 95.3 | 51.7 GiB<br>(10.1%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.md) | 52 (+1) | 33 (+5) | 26 (+4) | 23 (+1) | **134** (+11) | 32⁠시⁠간 0⁠분 | 95.3 | 51.7 GiB<br>(10.1%) |
 
 → [종합 Open Weight 상세 보기](docs/open-weight.md)
 
@@ -85,7 +85,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.md) | **29** | 26⁠분 | 266.9 | 38.5 GiB (7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.md) | **26** (+3) | 1⁠시⁠간 12⁠분 | 95.9 | 51.7 GiB (10.1%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.md) | **26** (+4) | 1⁠시⁠간 12⁠분 | 95.9 | 51.7 GiB (10.1%) |
 
 → [요약 Open Weight 상세 보기](docs/summary.md#open-weight-순위)
 

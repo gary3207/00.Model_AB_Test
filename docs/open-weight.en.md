@@ -13,14 +13,14 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+3) | 23 (+1) | **134** (+10) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+4) | 23 (+1) | **134** (+11) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
 
 ### Scores
 
 | Rank | Configuration | Effort | Passed / 170 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **135** (+10) | 128 | 130 | 130 | 94 | 24 | 97 | 1 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **134** (+10) | 132 | 125 | 126 | 88 | 27 | 99 | 1 |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **135** (+10) | 128 | 130 | 130 | 94 | 25 | 96 | 1 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **134** (+11) | 132 | 125 | 126 | 88 | 29 | 97 | 1 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -72,7 +72,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 18 | 18 (+1) | 22 (+1) | 25 (+5) | 33 (+2) | 19 (+1) | 135 (+10) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 17 (+1) | 18 | 22 | 26 (+4) | 36 (+2) | 15 (+3) | 134 (+10) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 17 (+1) | 18 | 22 (+1) | 26 (+4) | 36 (+2) | 15 (+3) | 134 (+11) |
 
 ## Unanimous passes by level (3/3)
 

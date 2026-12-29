@@ -16,7 +16,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+3) | 23 (+1) | **134** (+10) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+4) | 23 (+1) | **134** (+11) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
 
 → [Overall details: Open Weight](docs/open-weight.en.md)
 
@@ -85,7 +85,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 | 38.5 GiB (7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **26** (+3) | 1 h 12 min | 95.9 | 51.7 GiB (10.1%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **26** (+4) | 1 h 12 min | 95.9 | 51.7 GiB (10.1%) |
 
 → [Summary details: Open Weight](docs/summary.en.md#open-weight-rankings)
 

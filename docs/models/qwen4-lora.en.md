@@ -10,7 +10,7 @@
 | --- | --- |
 | Overall rank | 9/11 |
 | Open-weight rank | 2/2 |
-| Majority passes | **134** (+10) / 170 |
+| Majority passes | **134** (+11) / 170 |
 | Passed all 3 rounds | 88 |
 | Total time (3 rounds) | 32 h 0 min |
 | Mean / median per question | 3 min 46 s / 48.2 s |
@@ -25,8 +25,8 @@
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | **132** | 7 | 31 | 0 | 9 h 57 min | 3,181,719 | 51.4 GiB | 41.7 GiB |
-| R2 | **125** | 11 | 33 | 1 | 11 h 21 min | 3,567,743 | 51.7 GiB | 42.5 GiB |
-| R3 | **126** | 9 | 35 | 0 | 10 h 43 min | 3,420,485 | 51.3 GiB | 41.7 GiB |
+| R2 | **125** | 12 | 32 | 1 | 11 h 21 min | 3,567,743 | 51.7 GiB | 42.5 GiB |
+| R3 | **126** | 10 | 34 | 0 | 10 h 43 min | 3,420,485 | 51.3 GiB | 41.7 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -36,7 +36,7 @@ Format only means the content was checked against the answer key and is right. U
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **52** (+1) | 60 | 49 | 47 | 47 | 32 | 15 h 6 min | 5 min 2 s | 94.6 |
 | Reasoning | **33** (+5) | 50 | 32 | 33 | 31 | 20 | 13 h 8 min | 5 min 15 s | 95.0 |
-| Summary | **26** (+3) | 30 | 27 | 27 | 23 | 21 | 1 h 12 min | 47.9 s | 95.9 |
+| Summary | **26** (+4) | 30 | 27 | 27 | 23 | 21 | 1 h 12 min | 47.9 s | 95.9 |
 | Classification | **23** (+1) | 30 | 24 | 18 | 25 | 15 | 2 h 34 min | 1 min 43 s | 95.9 |
 
 ## Scores by level
@@ -45,7 +45,7 @@ Format only means the content was checked against the answer key and is right. U
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | L1 | **17** (+1) | 18 | 18 | 16 | 17 | 16 | 3 min | 3.8 s | 95.9 |
 | L2 | **18** | 20 | 16 | 17 | 18 | 13 | 10 min | 9.7 s | 95.3 |
-| L3 | **22** | 24 | 21 | 20 | 21 | 17 | 36 min | 29.6 s | 94.9 |
+| L3 | **22** (+1) | 24 | 21 | 20 | 21 | 17 | 36 min | 29.6 s | 94.9 |
 | L4 | **26** (+4) | 33 | 25 | 26 | 24 | 18 | 1 h 51 min | 1 min 7 s | 95.4 |
 | L5 | **36** (+2) | 48 | 35 | 33 | 32 | 19 | 14 h 56 min | 6 min 13 s | 95.3 |
 | L6 | **15** (+3) | 27 | 17 | 13 | 14 | 5 | 14 h 25 min | 10 min 40 s | 93.7 |
@@ -169,7 +169,7 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L3-18 | Reasoning | ✅ | ✅ | 🔶 | ✅ |
 | L3-19 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L3-20 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L3-21 | Summary | ✅ | ❌ | ❌ | ❌ |
+| L3-21 | Summary | ✅ | 🔶 | 🔶 | 🔶 |
 | L3-22 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L3-23 | Classification | ❌ | ❌ | ❌ | ❌ |
 | L3-24 | Classification | ❌ | ✅ | ✅ | ✅ |

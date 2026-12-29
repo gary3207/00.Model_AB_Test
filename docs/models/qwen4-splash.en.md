@@ -24,7 +24,7 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **128** | 7 | 35 | 0 | 3 h 21 min | 3,252,634 | 36.5 GiB | 70.3 GiB |
+| R1 | **128** | 8 | 34 | 0 | 3 h 21 min | 3,252,634 | 36.5 GiB | 70.3 GiB |
 | R2 | **130** | 9 | 30 | 1 | 3 h 33 min | 3,445,986 | 38.5 GiB | 71.9 GiB |
 | R3 | **130** | 8 | 32 | 0 | 3 h 30 min | 3,306,438 | 37.1 GiB | 70.5 GiB |
 
@@ -170,7 +170,7 @@ splash serve --model unsloth/Qwen4-35B-A3B-GGUF --model-dir Qwen4-35B-A3B-Q4_K_M
 | L3-18 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L3-19 | Summary | ❌ | ✅ | ✅ | ✅ |
 | L3-20 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L3-21 | Summary | ❌ | ✅ | ✅ | ✅ |
+| L3-21 | Summary | 🔶 | ✅ | ✅ | ✅ |
 | L3-22 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L3-23 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L3-24 | Classification | ✅ | ✅ | ✅ | ✅ |

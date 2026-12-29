@@ -12,8 +12,8 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Effort | Passed / 30 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+4) | 27 | 27 | 23 | 21 | 7 | 6 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -65,7 +65,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 (+1) | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+4) |
 
 ### Unanimous passes by level (3/3)
 
@@ -87,11 +87,11 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 🥉 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | high | **29** (+1) | 29 | 29 | 29 | 29 | 3 | 0 | 0 |
 | 4 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | high | **29** | 28 | 30 | 29 | 28 | 1 | 2 | 0 |
 | 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **29** | 27 | 28 | 27 | 23 | 0 | 8 | 0 |
-| 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
+| 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | medium | **28** (+1) | 28 | 28 | 29 | 28 | 1 | 4 | 0 |
 | 8 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | xhigh | **28** (+1) | 29 | 27 | 29 | 27 | 2 | 3 | 0 |
 | 9 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **27** | 28 | 28 | 27 | 26 | 0 | 7 | 0 |
-| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
+| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+4) | 27 | 27 | 23 | 21 | 7 | 6 | 0 |
 | 11 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
@@ -145,7 +145,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 3 | 3 | 3 | 7 | 6 | 5 | 27 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 (+1) | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+4) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 3 | 3 | 3 | 7 | 5 | 4 | 25 |
 
 ### Unanimous passes by level (3/3)

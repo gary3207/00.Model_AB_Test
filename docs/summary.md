@@ -12,8 +12,8 @@
 
 | 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 통⁠과 / 30 | 1⁠회 | 2⁠회 | 3⁠회 | 3/3 통⁠과 | 형⁠식⁠만 틀⁠림 | 실⁠제 오⁠답 | 답 미⁠완⁠성 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **26** (+4) | 27 | 27 | 23 | 21 | 7 | 6 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -65,7 +65,7 @@
 | 구⁠성 | L1 · 하⁠<br>3 | L2 · 중⁠하⁠<br>3 | L3 · 중⁠<br>3 | L4 · 중⁠상⁠<br>7 | L5 · 상⁠<br>7 | L6 · 최⁠상⁠<br>7 | 합⁠계⁠<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 3 | 2 (+1) | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+4) |
 
 ### 난이도별 만장일치 통과 (3/3)
 
@@ -87,11 +87,11 @@
 | 🥉 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | high | **29** (+1) | 29 | 29 | 29 | 29 | 3 | 0 | 0 |
 | 4 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | high | **29** | 28 | 30 | 29 | 28 | 1 | 2 | 0 |
 | 5 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **29** | 27 | 28 | 27 | 23 | 0 | 8 | 0 |
-| 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
+| 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **28** (+1) | 28 | 28 | 29 | 28 | 1 | 4 | 0 |
 | 8 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | xhigh | **28** (+1) | 29 | 27 | 29 | 27 | 2 | 3 | 0 |
 | 9 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **27** | 28 | 28 | 27 | 26 | 0 | 7 | 0 |
-| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
+| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **26** (+4) | 27 | 27 | 23 | 21 | 7 | 6 | 0 |
 | 11 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
@@ -145,7 +145,7 @@
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 3 | 3 | 3 | 7 | 6 | 5 | 27 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 3 | 2 (+1) | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+4) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 3 | 3 | 3 | 7 | 5 | 4 | 25 |
 
 ### 난이도별 만장일치 통과 (3/3)
