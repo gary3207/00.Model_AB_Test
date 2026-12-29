@@ -92,7 +92,8 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **57** | 56 | 57 | 57 | 55 | 0 | 10 | 0 |
 | 9 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
 | 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
-| 11 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
+| 11 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | medium | **51** (+9) | 48 | 52 | 50 | 42 | 28 | 2 | 0 |
+| 12 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -110,7 +111,8 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 1 h 48 min | 32 min | 38 min | 38 min | 36.0 s | 15.1 s | 4 min 58 s<br>(L5-26) | 51.6 ‡ |
 | 9 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 4 h 50 min | 1 h 27 min | 1 h 39 min | 1 h 44 min | 1 min 37 s | 17.2 s | 18 min 6 s<br>(L5-26) | 308.3 |
 | 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 15 h 6 min | 4 h 54 min | 5 h 15 min | 4 h 57 min | 5 min 2 s | 1 min 9 s | 69 min 46 s<br>(L5-26) | 94.6 |
-| 11 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 41 min | 14 min | 14 min | 14 min | 13.8 s | 9.5 s | 50.0 s<br>(L6-04) | 48.6 ‡ |
+| 11 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 16 min | 5 min | 5 min | 5 min | 5.2 s | 4.0 s | 16.9 s<br>(L6-06) | 128.8 ‡ |
+| 12 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 41 min | 14 min | 14 min | 14 min | 13.8 s | 9.5 s | 50.0 s<br>(L6-04) | 48.6 ‡ |
 
 ### Output tokens
 
@@ -126,7 +128,8 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 342,008 | 1,900 | 764 | 16,504 |
 | 9 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 5,020,791 | 27,893 | 4,952 | 393,216 |
 | 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 4,737,399 | 26,319 | 6,552 | 308,616 |
-| 11 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 123,350 | 685 | 393 | 2,724 |
+| 11 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 125,790 | 699 | 519 | 2,597 |
+| 12 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 123,350 | 685 | 393 | 2,724 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -146,6 +149,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 7 | 8 | 10 | 9 | 16 | 7 | 57 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 7 | 8 | 10 | 9 | 13 (+1) | 5 | 52 (+1) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 7 | 8 | 10 | 6 (+3) | 15 (+4) | 5 (+2) | 51 (+9) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 7 | 7 | 10 | 9 | 15 | 2 | 50 |
 
 ### Unanimous passes by level (3/3)
@@ -164,6 +168,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 7 | 8 | 9 | 9 | 15 | 7 | 55 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 7 | 8 | 10 | 4 | 10 | 3 | 42 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 7 | 7 | 9 | 7 | 6 | 2 | 38 |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB.
