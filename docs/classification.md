@@ -13,7 +13,7 @@
 | 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 통⁠과 / 30 | 1⁠회 | 2⁠회 | 3⁠회 | 3/3 통⁠과 | 형⁠식⁠만 틀⁠림 | 실⁠제 오⁠답 | 답 미⁠완⁠성 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **23** (+1) | 24 | 18 | 25 | 15 | 2 | 21 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **23** (+1) | 24 | 18 | 25 | 15 | 3 | 20 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -89,7 +89,7 @@
 | 5 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **28** | 28 | 29 | 27 | 26 | 0 | 6 | 0 |
 | 6 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | medium | **27** | 24 | 26 | 28 | 23 | 0 | 12 | 0 |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
-| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **23** (+1) | 24 | 18 | 25 | 15 | 2 | 21 | 0 |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **23** (+1) | 24 | 18 | 25 | 15 | 3 | 20 | 0 |
 | 9 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **22** (+2) | 24 | 23 | 21 | 17 | 5 | 17 | 0 |
 | 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **20** (+2) | 20 | 17 | 21 | 12 | 6 | 26 | 0 |
 | 11 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **16** (+3) | 17 | 16 | 17 | 12 | 6 | 34 | 0 |

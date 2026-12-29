@@ -25,7 +25,7 @@
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | **132** | 7 | 31 | 0 | 9 h 57 min | 3,181,719 | 51.4 GiB | 41.7 GiB |
-| R2 | **125** | 10 | 34 | 1 | 11 h 21 min | 3,567,743 | 51.7 GiB | 42.5 GiB |
+| R2 | **125** | 11 | 33 | 1 | 11 h 21 min | 3,567,743 | 51.7 GiB | 42.5 GiB |
 | R3 | **126** | 9 | 35 | 0 | 10 h 43 min | 3,420,485 | 51.3 GiB | 41.7 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
@@ -203,7 +203,7 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L4-20 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-21 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-22 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-23 | Classification | ✅ | ❌ | ✅ | ✅ |
+| L4-23 | Classification | ✅ | 🔶 | ✅ | ✅ |
 | L4-24 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L4-25 | Reasoning | 🔶 | 🔶 | 🔶 | 🔶 |
 | L4-26 | Summary | ✅ | ✅ | ✅ | ✅ |

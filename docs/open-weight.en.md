@@ -20,7 +20,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Effort | Passed / 170 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **135** (+10) | 128 | 130 | 130 | 94 | 24 | 97 | 1 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **134** (+10) | 132 | 125 | 126 | 88 | 26 | 100 | 1 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **134** (+10) | 132 | 125 | 126 | 88 | 27 | 99 | 1 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
