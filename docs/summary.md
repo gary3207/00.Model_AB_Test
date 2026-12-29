@@ -13,6 +13,7 @@
 | 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 통⁠과 / 30 | 1⁠회 | 2⁠회 | 3⁠회 | 3/3 통⁠과 | 형⁠식⁠만 틀⁠림 | 실⁠제 오⁠답 | 답 미⁠완⁠성 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -21,12 +22,14 @@
 | 순⁠위 | 구⁠성 | 3⁠회 합⁠계 | 1⁠회 | 2⁠회 | 3⁠회 | 문⁠항 평⁠균 | 문⁠항 중⁠앙⁠값 | 가⁠장 긴 문⁠항 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 26⁠분 | 6⁠분 | 9⁠분 | 10⁠분 | 17.2⁠초 | 10.4⁠초 | 1⁠분 33⁠초<br>(L6-14) | 266.9 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 1⁠시⁠간 12⁠분 | 21⁠분 | 24⁠분 | 27⁠분 | 47.9⁠초 | 30.6⁠초 | 5⁠분 20⁠초<br>(L6-20) | 95.9 |
 
 ### 출력 토큰
 
 | 순⁠위 | 구⁠성 | 3⁠회 합⁠계 | 문⁠항 평⁠균 | 문⁠항 중⁠앙⁠값 | 최⁠대 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 387,561 | 4,306 | 2,796 | 23,994 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 411,277 | 4,570 | 2,922 | 30,243 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
 
@@ -35,6 +38,7 @@
 | 구⁠성 | 서⁠버 RSS 최⁠대 | 1⁠회 RSS | 2⁠회 RSS | 3⁠회 RSS | 시⁠스⁠템 wired 최⁠대 |
 | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.3 | 42.5 GiB (8.3%) |
 
 단위는 GiB이고 괄호는 512 GiB 대비 비율입니다. 30초마다 잰 값의 최댓값이며, 영역별로 나눌 수 없어 170문항 전체 실행 기준입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.
 
@@ -43,12 +47,14 @@
 | 구⁠성 | 양⁠자⁠화 | 엔⁠진 | 추⁠론 강⁠도 | 문⁠맥 길⁠이 | 출⁠력 상⁠한 | KV 캐⁠시 | LoRA | DFlash | 메⁠모⁠리 한⁠도 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | 사⁠용 | 사⁠용 | 72G |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | 엔⁠진 기⁠본⁠값 | 사⁠용 | — | — |
 
 ### 샘플링
 
 | 구⁠성 | temperature | top_p | top_k | min_p | presence_penalty | repeat_penalty | seed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 
 모델 파일 출처와 리비전, 서버 실행 인자는 구성 이름을 눌러 모델 상세 페이지에서 볼 수 있습니다.
 
@@ -59,6 +65,7 @@
 | 구⁠성 | L1 · 하⁠<br>3 | L2 · 중⁠하⁠<br>3 | L3 · 중⁠<br>3 | L4 · 중⁠상⁠<br>7 | L5 · 상⁠<br>7 | L6 · 최⁠상⁠<br>7 | 합⁠계⁠<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
 
 ### 난이도별 만장일치 통과 (3/3)
 
@@ -67,6 +74,7 @@
 | 구⁠성 | L1 · 하⁠<br>3 | L2 · 중⁠하⁠<br>3 | L3 · 중⁠<br>3 | L4 · 중⁠상⁠<br>7 | L5 · 상⁠<br>7 | L6 · 최⁠상⁠<br>7 | 합⁠계⁠<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 2 | 2 | 6 | 5 | 3 | 21 |
 
 ## 전체 순위 (클라우드 포함)
 
@@ -82,7 +90,8 @@
 | 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **28** (+1) | 28 | 28 | 29 | 28 | 1 | 4 | 0 |
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **27** | 28 | 28 | 27 | 26 | 0 | 7 | 0 |
-| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
+| 9 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
+| 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -98,7 +107,8 @@
 | 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 26⁠분 | 6⁠분 | 9⁠분 | 10⁠분 | 17.2⁠초 | 10.4⁠초 | 1⁠분 33⁠초<br>(L6-14) | 266.9 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 10⁠분 | 3⁠분 | 3⁠분 | 3⁠분 | 6.7⁠초 | 5.7⁠초 | 17.0⁠초<br>(L6-19) | 166.8 ‡ |
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 22⁠분 | 7⁠분 | 7⁠분 | 8⁠분 | 14.4⁠초 | 11.4⁠초 | 48.7⁠초<br>(L6-20) | 27.1 ‡ |
-| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 17⁠분 | 5⁠분 | 6⁠분 | 6⁠분 | 11.4⁠초 | 9.6⁠초 | 38.9⁠초<br>(L6-19) | 25.3 ‡ |
+| 9 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 1⁠시⁠간 12⁠분 | 21⁠분 | 24⁠분 | 27⁠분 | 47.9⁠초 | 30.6⁠초 | 5⁠분 20⁠초<br>(L6-20) | 95.9 |
+| 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 17⁠분 | 5⁠분 | 6⁠분 | 6⁠분 | 11.4⁠초 | 9.6⁠초 | 38.9⁠초<br>(L6-19) | 25.3 ‡ |
 
 ### 출력 토큰
 
@@ -112,7 +122,8 @@
 | 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 387,561 | 4,306 | 2,796 | 23,994 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 110,079 | 1,223 | 947 | 3,736 |
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 44,012 | 489 | 327 | 2,614 |
-| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 30,609 | 340 | 234 | 1,999 |
+| 9 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 411,277 | 4,570 | 2,922 | 30,243 |
+| 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 30,609 | 340 | 234 | 1,999 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
 
@@ -130,6 +141,7 @@
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 3 | 3 | 3 | 7 | 6 | 5 | 27 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 3 | 3 | 3 | 7 | 5 | 4 | 25 |
 
 ### 난이도별 만장일치 통과 (3/3)
@@ -146,6 +158,7 @@
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 3 | 3 | 3 | 7 | 6 | 4 | 26 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 3 | 2 | 2 | 6 | 5 | 3 | 21 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 3 | 3 | 3 | 7 | 4 | 3 | 23 |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다.

@@ -13,6 +13,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Effort | Passed / 30 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -21,12 +22,14 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 26 min | 6 min | 9 min | 10 min | 17.2 s | 10.4 s | 1 min 33 s<br>(L6-14) | 266.9 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1 h 12 min | 21 min | 24 min | 27 min | 47.9 s | 30.6 s | 5 min 20 s<br>(L6-20) | 95.9 |
 
 ### Output tokens
 
 | Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 387,561 | 4,306 | 2,796 | 23,994 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 411,277 | 4,570 | 2,922 | 30,243 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -35,6 +38,7 @@ Reasoning tokens are included. Tokenizers differ, so token counts do not map dir
 | Configuration | Peak server RSS | R1 RSS | R2 RSS | R3 RSS | Peak system wired |
 | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.3 | 42.5 GiB (8.3%) |
 
 In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples over the full 170-question run, because memory cannot be split by area. Wired is system-wide, so do not add it to RSS.
 
@@ -43,12 +47,14 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 | Configuration | Quantization | Engine | Effort | Context | Output cap | KV cache | LoRA | DFlash | Memory limit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | on | on | 72G |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | engine default | on | — | — |
 
 ### Sampling
 
 | Configuration | temperature | top_p | top_k | min_p | presence_penalty | repeat_penalty | seed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 
 Open a configuration for its model files, revisions, and server arguments.
 
@@ -59,6 +65,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
 
 ### Unanimous passes by level (3/3)
 
@@ -67,6 +74,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 2 | 2 | 6 | 5 | 3 | 21 |
 
 ## Overall rankings (cloud included)
 
@@ -82,7 +90,8 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 3 | 7 | 0 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | medium | **28** (+1) | 28 | 28 | 29 | 28 | 1 | 4 | 0 |
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **27** | 28 | 28 | 27 | 26 | 0 | 7 | 0 |
-| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
+| 9 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+3) | 27 | 27 | 23 | 21 | 5 | 8 | 0 |
+| 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -98,7 +107,8 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 26 min | 6 min | 9 min | 10 min | 17.2 s | 10.4 s | 1 min 33 s<br>(L6-14) | 266.9 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 10 min | 3 min | 3 min | 3 min | 6.7 s | 5.7 s | 17.0 s<br>(L6-19) | 166.8 ‡ |
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 22 min | 7 min | 7 min | 8 min | 14.4 s | 11.4 s | 48.7 s<br>(L6-20) | 27.1 ‡ |
-| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 17 min | 5 min | 6 min | 6 min | 11.4 s | 9.6 s | 38.9 s<br>(L6-19) | 25.3 ‡ |
+| 9 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1 h 12 min | 21 min | 24 min | 27 min | 47.9 s | 30.6 s | 5 min 20 s<br>(L6-20) | 95.9 |
+| 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 17 min | 5 min | 6 min | 6 min | 11.4 s | 9.6 s | 38.9 s<br>(L6-19) | 25.3 ‡ |
 
 ### Output tokens
 
@@ -112,7 +122,8 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 6 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 387,561 | 4,306 | 2,796 | 23,994 |
 | 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 110,079 | 1,223 | 947 | 3,736 |
 | 8 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 44,012 | 489 | 327 | 2,614 |
-| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 30,609 | 340 | 234 | 1,999 |
+| 9 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 411,277 | 4,570 | 2,922 | 30,243 |
+| 10 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 30,609 | 340 | 234 | 1,999 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -130,6 +141,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 3 | 3 | 3 | 7 | 6 | 5 | 27 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+3) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 3 | 3 | 3 | 7 | 5 | 4 | 25 |
 
 ### Unanimous passes by level (3/3)
@@ -146,6 +158,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 3 | 3 | 3 | 7 | 6 | 4 | 26 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 2 | 2 | 6 | 5 | 3 | 21 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 3 | 3 | 3 | 7 | 4 | 3 | 23 |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB.

@@ -19,8 +19,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | 5 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1 h 9 min | 24.7 ‡ | — |
 | 6 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 57 | 34 | 27 | 22 (+2) | **140** (+2) | 7 h 52 min | 41.9 ‡ | — |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
-| 8 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2 h 53 min | 39.1 ‡ | — |
-| 9 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1 h 55 min | 38.2 ‡ | — |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+3) | 23 (+1) | **134** (+10) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
+| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 57 | 27 | 25 | 20 (+2) | **129** (+2) | 2 h 53 min | 39.1 ‡ | — |
+| 10 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 50 | 25 | 29 | 16 (+3) | **120** (+3) | 1 h 55 min | 38.2 ‡ | — |
 
 ### Scores
 
@@ -33,8 +34,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | 5 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | medium | **153** (+1) | 149 | 149 | 153 | 141 | 2 | 57 | 0 |
 | 6 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **140** (+2) | 140 | 145 | 138 | 123 | 6 | 81 | 0 |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **135** (+10) | 128 | 130 | 130 | 94 | 24 | 97 | 1 |
-| 8 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **129** (+2) | 122 | 120 | 131 | 99 | 7 | 130 | 0 |
-| 9 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **120** (+3) | 113 | 117 | 115 | 86 | 8 | 157 | 0 |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **134** (+10) | 132 | 125 | 126 | 88 | 26 | 100 | 1 |
+| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **129** (+2) | 122 | 120 | 131 | 99 | 7 | 130 | 0 |
+| 10 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **120** (+3) | 113 | 117 | 115 | 86 | 8 | 157 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -49,8 +51,9 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 5 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 1 h 9 min | 23 min | 22 min | 24 min | 8.2 s | 6.5 s | 50.3 s<br>(L6-27) | 24.7 ‡ |
 | 6 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 7 h 52 min | 2 h 34 min | 2 h 56 min | 2 h 21 min | 55.5 s | 15.6 s | 14 min 10 s<br>(L5-33) | 41.9 ‡ |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 10 h 24 min | 3 h 21 min | 3 h 33 min | 3 h 30 min | 1 min 13 s | 14.8 s | 18 min 6 s<br>(L5-26) | 275.9 |
-| 8 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 2 h 53 min | 57 min | 57 min | 59 min | 20.3 s | 12.4 s | 2 min 13 s<br>(L6-09) | 39.1 ‡ |
-| 9 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 1 h 55 min | 38 min | 37 min | 40 min | 13.5 s | 11.1 s | 50.0 s<br>(L6-04) | 38.2 ‡ |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 32 h 0 min | 9 h 57 min | 11 h 21 min | 10 h 43 min | 3 min 46 s | 48.2 s | 69 min 46 s<br>(L5-26) | 95.3 |
+| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 2 h 53 min | 57 min | 57 min | 59 min | 20.3 s | 12.4 s | 2 min 13 s<br>(L6-09) | 39.1 ‡ |
+| 10 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 1 h 55 min | 38 min | 37 min | 40 min | 13.5 s | 11.1 s | 50.0 s<br>(L6-04) | 38.2 ‡ |
 
 ### Output tokens
 
@@ -63,8 +66,9 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 5 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 144,675 | 284 | 132 | 2,625 |
 | 6 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 1,463,072 | 2,869 | 617 | 47,059 |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 10,005,058 | 19,618 | 3,845 | 393,216 |
-| 8 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 466,404 | 915 | 452 | 7,161 |
-| 9 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 290,315 | 569 | 382 | 2,724 |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 10,169,947 | 19,941 | 4,532 | 308,616 |
+| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 466,404 | 915 | 452 | 7,161 |
+| 10 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 290,315 | 569 | 382 | 2,724 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -81,6 +85,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 18 | 20 | 23 | 30 | 31 (+2) | 18 | 140 (+2) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 18 | 18 (+1) | 22 (+1) | 25 (+5) | 33 (+2) | 19 (+1) | 135 (+10) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 17 (+1) | 18 | 22 | 26 (+4) | 36 (+2) | 15 (+3) | 134 (+10) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 18 | 20 | 21 | 29 | 27 (+2) | 14 | 129 (+2) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 18 | 18 | 22 | 26 (+2) | 27 (+1) | 9 | 120 (+3) |
 
@@ -97,6 +102,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 29 | 36 | 14 | 141 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 17 | 19 | 20 | 26 | 27 | 14 | 123 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 16 | 16 | 12 | 17 | 23 | 10 | 94 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 16 | 13 | 17 | 18 | 19 | 5 | 88 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 17 | 20 | 16 | 21 | 19 | 6 | 99 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 18 | 17 | 17 | 17 | 11 | 6 | 86 |
 

@@ -17,6 +17,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 18 | 20 | 23 | 30 | 31 (+2) | 18 | 140 (+2) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 18 | 18 (+1) | 22 (+1) | 25 (+5) | 33 (+2) | 19 (+1) | 135 (+10) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 17 (+1) | 18 | 22 | 26 (+4) | 36 (+2) | 15 (+3) | 134 (+10) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 18 | 20 | 21 | 29 | 27 (+2) | 14 | 129 (+2) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 18 | 18 | 22 | 26 (+2) | 27 (+1) | 9 | 120 (+3) |
 
@@ -33,6 +34,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 29 | 36 | 14 | 141 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 17 | 19 | 20 | 26 | 27 | 14 | 123 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 16 | 16 | 12 | 17 | 23 | 10 | 94 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 16 | 13 | 17 | 18 | 19 | 5 | 88 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 17 | 20 | 16 | 21 | 19 | 6 | 99 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 18 | 17 | 17 | 17 | 11 | 6 | 86 |
 
@@ -47,7 +49,8 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 5 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 24.7 ‡ | 1 h 9 min | — | — |
 | 6 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 41.9 ‡ | 7 h 52 min | — | — |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 275.9 | 10 h 24 min | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
-| 8 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 39.1 ‡ | 2 h 53 min | — | — |
-| 9 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 38.2 ‡ | 1 h 55 min | — | — |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 95.3 | 32 h 0 min | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
+| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 39.1 ‡ | 2 h 53 min | — | — |
+| 10 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 38.2 ‡ | 1 h 55 min | — | — |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB. Wired is system-wide, so do not add it to RSS.

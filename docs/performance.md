@@ -17,6 +17,7 @@
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 18 | 20 | 23 | 30 | 31 (+2) | 18 | 140 (+2) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 18 | 18 (+1) | 22 (+1) | 25 (+5) | 33 (+2) | 19 (+1) | 135 (+10) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 17 (+1) | 18 | 22 | 26 (+4) | 36 (+2) | 15 (+3) | 134 (+10) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 18 | 20 | 21 | 29 | 27 (+2) | 14 | 129 (+2) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 18 | 22 | 26 (+2) | 27 (+1) | 9 | 120 (+3) |
 
@@ -33,6 +34,7 @@
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 18 | 20 | 24 | 29 | 36 | 14 | 141 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 17 | 19 | 20 | 26 | 27 | 14 | 123 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 16 | 16 | 12 | 17 | 23 | 10 | 94 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 16 | 13 | 17 | 18 | 19 | 5 | 88 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 17 | 20 | 16 | 21 | 19 | 6 | 99 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 17 | 17 | 17 | 11 | 6 | 86 |
 
@@ -47,7 +49,8 @@
 | 5 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 24.7 ‡ | 1⁠시⁠간 9⁠분 | — | — |
 | 6 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 41.9 ‡ | 7⁠시⁠간 52⁠분 | — | — |
 | 7 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
-| 8 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
-| 9 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
+| 8 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 95.3 | 32⁠시⁠간 0⁠분 | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
+| 9 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
+| 10 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.
