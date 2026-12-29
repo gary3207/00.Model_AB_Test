@@ -2,10 +2,10 @@
 
 # 로컬 AI 모델 한국어 코딩·추론 시험 (v4.2)
 
-Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 2/9개, 클라우드 13/15개입니다.
+Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀어 2회 이상 맞힌 문항만 통과로 셉니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 2/9개, 클라우드 14/15개입니다.
 
 - **Open Weight 1위:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.md), 170문항 중 135문항 통과
-- **전체 1위(클라우드 포함):** [GPT-6.2 Sol (high)](docs/models/gpt62-sol-high.md), 170문항 중 169문항 통과
+- **전체 1위(클라우드 포함):** [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md), 170문항 중 169문항 통과
 
 순위는 **다수결 통과 수 → 형식만 틀린 정답 수 → 소요시간(짧은 순) → tok/s(빠른 순)**입니다. `(+10)`은 내용은 정답인데 제출 형식만 틀려, 형식까지 인정하면 통과할 문항이 10개 더 있다는 뜻입니다. 통과 수에는 넣지 않습니다.
 
@@ -24,11 +24,11 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | 60 | 49 | 30 | 30 | **169** | 1⁠시⁠간 56⁠분 | 26.9 ‡ | — |
-| 🥈 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md) | 60 | 48 | 30 | 30 | **168** | 1⁠시⁠간 30⁠분 | 26.2 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1⁠시⁠간 29⁠분 | 119.6 ‡ | — |
-| 4 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | 60 | 44 | 30 | 30 | **164** | 2⁠시⁠간 5⁠분 | 29.2 ‡ | — |
-| 5 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | 60 | 45 (+3) | 29 | 29 | **163** (+3) | 4⁠시⁠간 37⁠분 | 218.6 ‡ | — |
+| 🥇 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md) | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2⁠시⁠간 8⁠분 | 133.2 ‡ | — |
+| 🥈 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | 60 | 49 | 30 | 30 | **169** | 1⁠시⁠간 56⁠분 | 26.9 ‡ | — |
+| 🥉 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md) | 60 | 48 | 30 | 30 | **168** | 1⁠시⁠간 30⁠분 | 26.2 ‡ | — |
+| 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1⁠시⁠간 29⁠분 | 119.6 ‡ | — |
+| 5 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | 60 | 44 | 30 | 30 | **164** | 2⁠시⁠간 5⁠분 | 29.2 ‡ | — |
 
 → [종합 전체 순위 상세 보기](docs/overall.md)
 
@@ -71,10 +71,10 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md) | **50** | 49⁠분 | 124.6 ‡ | — |
-| 🥈 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.md) | **49** | 37⁠분 | 109.0 ‡ | — |
-| 🥉 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | **49** | 52⁠분 | 25.8 ‡ | — |
-| 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md) | **48** | 43⁠분 | 23.0 ‡ | — |
-| 5 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.md) | **45** (+3) | 3⁠시⁠간 11⁠분 | 219.0 ‡ | — |
+| 🥈 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md) | **50** | 1⁠시⁠간 7⁠분 | 132.5 ‡ | — |
+| 🥉 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.md) | **49** | 37⁠분 | 109.0 ‡ | — |
+| 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | **49** | 52⁠분 | 25.8 ‡ | — |
+| 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md) | **48** | 43⁠분 | 23.0 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 
@@ -97,7 +97,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md) | **30** | 6⁠분 | 23.0 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md) | **30** | 6⁠분 | 93.0 ‡ | — |
 | 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | **30** | 7⁠분 | 20.5 ‡ | — |
-| 5 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | **30** | 11⁠분 | 14.9 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md) | **30** | 9⁠분 | 113.7 ‡ | — |
 
 → [요약 전체 순위 상세 보기](docs/summary.md#전체-순위-클라우드-포함)
 
