@@ -28,7 +28,7 @@
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | Anthropic Cloud | xhigh | **162** (+3) | 4 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | OpenAI Cloud | medium | **168** | 🥇 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | Anthropic Cloud | medium | **160** (+9) | 5 | 3⁠회 완⁠료 |
-| GPT‑6.2 Sol (high) | OpenAI Cloud | high | — | — | 결⁠과 없⁠음 |
+| GPT‑6.2 Sol (high) | OpenAI Cloud | high | — | — | 잠⁠정 (1/3⁠회⁠) |
 | Claude Sonnet 5.6 (high) | Anthropic Cloud | high | — | — | 잠⁠정 (2/3⁠회⁠) |
 | GPT‑6.2 Sol (xhigh) | OpenAI Cloud | xhigh | — | — | 결⁠과 없⁠음 |
 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | xhigh | — | — | 결⁠과 없⁠음 |

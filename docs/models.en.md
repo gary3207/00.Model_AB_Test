@@ -28,7 +28,7 @@ Configurations that finished all 3 rounds link to their detail page.
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | Anthropic Cloud | xhigh | **162** (+3) | 4 | Done |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | OpenAI Cloud | medium | **168** | 🥇 | Done |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | Anthropic Cloud | medium | **160** (+9) | 5 | Done |
-| GPT‑6.2 Sol (high) | OpenAI Cloud | high | — | — | No results yet |
+| GPT‑6.2 Sol (high) | OpenAI Cloud | high | — | — | Provisional (1/3) |
 | Claude Sonnet 5.6 (high) | Anthropic Cloud | high | — | — | Provisional (2/3) |
 | GPT‑6.2 Sol (xhigh) | OpenAI Cloud | xhigh | — | — | No results yet |
 | Claude Sonnet 5.6 (xhigh) | Anthropic Cloud | xhigh | — | — | No results yet |
