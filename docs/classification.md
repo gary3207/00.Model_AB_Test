@@ -84,17 +84,18 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 🥉 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | xhigh | **30** | 29 | 29 | 29 | 27 | 0 | 3 | 0 |
-| 4 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | high | **29** | 29 | 26 | 28 | 25 | 0 | 7 | 0 |
-| 5 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | high | **29** | 26 | 28 | 29 | 24 | 0 | 7 | 0 |
-| 6 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | xhigh | **29** | 29 | 28 | 30 | 28 | 0 | 3 | 0 |
-| 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **28** | 28 | 29 | 27 | 26 | 0 | 6 | 0 |
-| 8 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | medium | **27** | 24 | 26 | 28 | 23 | 0 | 12 | 0 |
-| 9 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
-| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **23** (+1) | 24 | 18 | 25 | 15 | 3 | 20 | 0 |
-| 11 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **22** (+2) | 24 | 23 | 21 | 17 | 5 | 17 | 0 |
-| 12 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **20** (+2) | 20 | 17 | 21 | 12 | 6 | 26 | 0 |
-| 13 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **16** (+3) | 17 | 16 | 17 | 12 | 6 | 34 | 0 |
+| 🥉 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 4 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | xhigh | **30** | 29 | 29 | 29 | 27 | 0 | 3 | 0 |
+| 5 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | high | **29** | 29 | 26 | 28 | 25 | 0 | 7 | 0 |
+| 6 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | high | **29** | 26 | 28 | 29 | 24 | 0 | 7 | 0 |
+| 7 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | xhigh | **29** | 29 | 28 | 30 | 28 | 0 | 3 | 0 |
+| 8 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | medium | **28** | 28 | 29 | 27 | 26 | 0 | 6 | 0 |
+| 9 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | medium | **27** | 24 | 26 | 28 | 23 | 0 | 12 | 0 |
+| 10 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | xhigh | **26** (+1) | 26 | 23 | 22 | 17 | 4 | 15 | 0 |
+| 11 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **23** (+1) | 24 | 18 | 25 | 15 | 3 | 20 | 0 |
+| 12 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **22** (+2) | 24 | 23 | 21 | 17 | 5 | 17 | 0 |
+| 13 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | high | **20** (+2) | 20 | 17 | 21 | 12 | 6 | 26 | 0 |
+| 14 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | medium | **16** (+3) | 17 | 16 | 17 | 12 | 6 | 34 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -104,17 +105,18 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 10⁠분 | 3⁠분 | 3⁠분 | 3⁠분 | 6.6⁠초 | 3.7⁠초 | 48.0⁠초<br>(L6-26) | 90.5 ‡ |
 | 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 11⁠분 | 4⁠분 | 4⁠분 | 3⁠분 | 7.2⁠초 | 3.4⁠초 | 43.5⁠초<br>(L6-27) | 19.3 ‡ |
-| 🥉 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 11.7⁠초 | 8.1⁠초 | 1⁠분 9⁠초<br>(L6-26) | 20.3 ‡ |
-| 4 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 15⁠분 | 5⁠분 | 6⁠분 | 5⁠분 | 10.2⁠초 | 7.0⁠초 | 1⁠분 6⁠초<br>(L6-27) | 18.1 ‡ |
-| 5 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 31⁠분 | 9⁠분 | 12⁠분 | 9⁠분 | 20.7⁠초 | 7.1⁠초 | 4⁠분 38⁠초<br>(L6-26) | 207.3 ‡ |
-| 6 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 52⁠분 | 15⁠분 | 20⁠분 | 18⁠분 | 34.8⁠초 | 10.5⁠초 | 6⁠분 5⁠초<br>(L6-27) | 208.6 ‡ |
-| 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 30⁠분 | 10⁠분 | 11⁠분 | 9⁠분 | 19.8⁠초 | 7.3⁠초 | 4⁠분 52⁠초<br>(L6-26) | 188.1 ‡ |
-| 8 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 12⁠분 | 4⁠분 | 3⁠분 | 5⁠분 | 7.7⁠초 | 7.0⁠초 | 50.3⁠초<br>(L6-27) | 17.7 ‡ |
-| 9 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 52⁠분 | 17⁠분 | 17⁠분 | 18⁠분 | 34.5⁠초 | 11.2⁠초 | 6⁠분 15⁠초<br>(L6-27) | 253.2 |
-| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 2⁠시⁠간 34⁠분 | 52⁠분 | 56⁠분 | 46⁠분 | 1⁠분 43⁠초 | 35.3⁠초 | 19⁠분 14⁠초<br>(L6-27) | 95.9 |
-| 11 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 53⁠분 | 18⁠분 | 19⁠분 | 16⁠분 | 35.4⁠초 | 14.1⁠초 | 8⁠분 26⁠초<br>(L6-27) | 35.4 ‡ |
-| 12 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 26⁠분 | 9⁠분 | 9⁠분 | 8⁠분 | 17.4⁠초 | 11.5⁠초 | 1⁠분 33⁠초<br>(L6-27) | 29.9 ‡ |
-| 13 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 19⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.6⁠초 | 11.1⁠초 | 38.0⁠초<br>(L6-26) | 29.6 ‡ |
+| 🥉 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 13⁠분 | 4⁠분 | 4⁠분 | 5⁠분 | 8.7⁠초 | 4.5⁠초 | 1⁠분 42⁠초<br>(L6-27) | 106.1 ‡ |
+| 4 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 11.7⁠초 | 8.1⁠초 | 1⁠분 9⁠초<br>(L6-26) | 20.3 ‡ |
+| 5 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 15⁠분 | 5⁠분 | 6⁠분 | 5⁠분 | 10.2⁠초 | 7.0⁠초 | 1⁠분 6⁠초<br>(L6-27) | 18.1 ‡ |
+| 6 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 31⁠분 | 9⁠분 | 12⁠분 | 9⁠분 | 20.7⁠초 | 7.1⁠초 | 4⁠분 38⁠초<br>(L6-26) | 207.3 ‡ |
+| 7 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 52⁠분 | 15⁠분 | 20⁠분 | 18⁠분 | 34.8⁠초 | 10.5⁠초 | 6⁠분 5⁠초<br>(L6-27) | 208.6 ‡ |
+| 8 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 30⁠분 | 10⁠분 | 11⁠분 | 9⁠분 | 19.8⁠초 | 7.3⁠초 | 4⁠분 52⁠초<br>(L6-26) | 188.1 ‡ |
+| 9 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 12⁠분 | 4⁠분 | 3⁠분 | 5⁠분 | 7.7⁠초 | 7.0⁠초 | 50.3⁠초<br>(L6-27) | 17.7 ‡ |
+| 10 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 52⁠분 | 17⁠분 | 17⁠분 | 18⁠분 | 34.5⁠초 | 11.2⁠초 | 6⁠분 15⁠초<br>(L6-27) | 253.2 |
+| 11 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 2⁠시⁠간 34⁠분 | 52⁠분 | 56⁠분 | 46⁠분 | 1⁠분 43⁠초 | 35.3⁠초 | 19⁠분 14⁠초<br>(L6-27) | 95.9 |
+| 12 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 53⁠분 | 18⁠분 | 19⁠분 | 16⁠분 | 35.4⁠초 | 14.1⁠초 | 8⁠분 26⁠초<br>(L6-27) | 35.4 ‡ |
+| 13 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 26⁠분 | 9⁠분 | 9⁠분 | 8⁠분 | 17.4⁠초 | 11.5⁠초 | 1⁠분 33⁠초<br>(L6-27) | 29.9 ‡ |
+| 14 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 19⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.6⁠초 | 11.1⁠초 | 38.0⁠초<br>(L6-26) | 29.6 ‡ |
 
 ### 출력 토큰
 
@@ -122,17 +124,18 @@
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 72,117 | 801 | 332 | 8,075 |
 | 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 17,122 | 190 | 66 | 2,010 |
-| 🥉 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 31,780 | 353 | 150 | 3,344 |
-| 4 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 26,119 | 290 | 116 | 3,246 |
-| 5 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 453,633 | 5,040 | 1,440 | 66,068 |
-| 6 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 720,317 | 8,004 | 2,236 | 105,710 |
-| 7 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 415,810 | 4,620 | 1,308 | 64,981 |
-| 8 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 16,675 | 185 | 93 | 2,625 |
-| 9 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 812,354 | 9,026 | 3,118 | 114,613 |
-| 10 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 847,886 | 9,421 | 3,384 | 101,744 |
-| 11 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 150,121 | 1,668 | 430 | 27,662 |
-| 12 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 60,287 | 670 | 358 | 4,980 |
-| 13 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 39,289 | 437 | 332 | 1,353 |
+| 🥉 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 109,437 | 1,216 | 482 | 20,289 |
+| 4 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 31,780 | 353 | 150 | 3,344 |
+| 5 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 26,119 | 290 | 116 | 3,246 |
+| 6 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 453,633 | 5,040 | 1,440 | 66,068 |
+| 7 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 720,317 | 8,004 | 2,236 | 105,710 |
+| 8 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 415,810 | 4,620 | 1,308 | 64,981 |
+| 9 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 16,675 | 185 | 93 | 2,625 |
+| 10 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 812,354 | 9,026 | 3,118 | 114,613 |
+| 11 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 847,886 | 9,421 | 3,384 | 101,744 |
+| 12 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 150,121 | 1,668 | 430 | 27,662 |
+| 13 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 60,287 | 670 | 358 | 4,980 |
+| 14 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 39,289 | 437 | 332 | 1,353 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
 
@@ -144,6 +147,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 3 | 3 | 3 | 6 | 7 | 7 | 29 |
@@ -164,6 +168,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 3 | 3 | 3 | 6 | 7 | 5 | 27 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 3 | 3 | 3 | 5 | 7 | 4 | 25 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 3 | 3 | 3 | 5 | 5 | 5 | 24 |
