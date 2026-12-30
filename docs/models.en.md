@@ -8,8 +8,8 @@ Configurations that finished all 3 rounds link to their detail page.
 
 | Configuration | Engine | Effort | Passed / 170 | Overall rank | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | xhigh | **135** (+10) | 14 | Done |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | llama.cpp b13146 | xhigh | **134** (+11) | 15 | Done |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | xhigh | **135** (+10) | 15 | Done |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | llama.cpp b13146 | xhigh | **134** (+11) | 16 | Done |
 | Muse Glimmer 1.5<br>+ DFlash (muse‑inference) | muse‑inference 0.1.0rc7 | xhigh | — | — | Provisional (2/3) |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | No results yet |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |
@@ -17,21 +17,21 @@ Configurations that finished all 3 rounds link to their detail page.
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | No results yet |
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | No results yet |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | No results yet |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | OpenAI Cloud | medium | **120** (+3) | 17 | Done |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | OpenAI Cloud | high | **129** (+2) | 16 | Done |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | OpenAI Cloud | xhigh | **140** (+2) | 13 | Done |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | OpenAI Cloud | medium | **153** (+1) | 12 | Done |
-| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | OpenAI Cloud | high | **155** (+1) | 11 | Done |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | xhigh | **164** | 6 | Done |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | Anthropic Cloud | medium | **159** (+4) | 10 | Done |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | Anthropic Cloud | high | **163** (+3) | 7 | Done |
-| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | Anthropic Cloud | xhigh | **162** (+3) | 8 | Done |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | OpenAI Cloud | medium | **120** (+3) | 18 | Done |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | OpenAI Cloud | high | **129** (+2) | 17 | Done |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | OpenAI Cloud | xhigh | **140** (+2) | 14 | Done |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | OpenAI Cloud | medium | **153** (+1) | 13 | Done |
+| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | OpenAI Cloud | high | **155** (+1) | 12 | Done |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | xhigh | **164** | 7 | Done |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | Anthropic Cloud | medium | **159** (+4) | 11 | Done |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | Anthropic Cloud | high | **163** (+3) | 8 | Done |
+| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | Anthropic Cloud | xhigh | **162** (+3) | 9 | Done |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | OpenAI Cloud | medium | **168** | 4 | Done |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | Anthropic Cloud | medium | **160** (+9) | 9 | Done |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | Anthropic Cloud | medium | **160** (+9) | 10 | Done |
 | GPT‑6.3 Astra (medium) | OpenAI Cloud | medium | — | — | Provisional (2/3) |
-| Claude Opus 5.6 (medium) | Anthropic Cloud | medium | — | — | Provisional (2/3) |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | Anthropic Cloud | medium | **167** | 5 | Done |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | OpenAI Cloud | high | **169** | 🥉 | Done |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | Anthropic Cloud | high | **166** (+4) | 5 | Done |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | Anthropic Cloud | high | **166** (+4) | 6 | Done |
 | GPT‑6.3 Astra (high) | OpenAI Cloud | high | — | — | No results yet |
 | Claude Opus 5.6 (high) | Anthropic Cloud | high | — | — | No results yet |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | OpenAI Cloud | xhigh | **170** | 🥇 | Done |
