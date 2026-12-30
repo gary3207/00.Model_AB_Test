@@ -28,7 +28,13 @@ Configurations that finished all 3 rounds link to their detail page.
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | Anthropic Cloud | xhigh | **162** (+3) | 8 | Done |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | OpenAI Cloud | medium | **168** | 4 | Done |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | Anthropic Cloud | medium | **160** (+9) | 9 | Done |
+| GPT‑6.3 Astra (medium) | OpenAI Cloud | medium | — | — | Provisional (2/3) |
+| Claude Opus 5.6 (medium) | Anthropic Cloud | medium | — | — | Provisional (2/3) |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | OpenAI Cloud | high | **169** | 🥉 | Done |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | Anthropic Cloud | high | **166** (+4) | 5 | Done |
+| GPT‑6.3 Astra (high) | OpenAI Cloud | high | — | — | No results yet |
+| Claude Opus 5.6 (high) | Anthropic Cloud | high | — | — | No results yet |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | OpenAI Cloud | xhigh | **170** | 🥇 | Done |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | Anthropic Cloud | xhigh | **169** (+1) | 🥈 | Done |
+| GPT‑6.3 Astra (xhigh) | OpenAI Cloud | xhigh | — | — | No results yet |
+| Claude Opus 5.6 (xhigh) | Anthropic Cloud | xhigh | — | — | No results yet |
