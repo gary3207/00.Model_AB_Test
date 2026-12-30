@@ -11,7 +11,7 @@
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | xhigh | **135** (+10) | 21 | 3⁠회 완⁠료 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | llama.cpp b13146 | xhigh | **134** (+11) | 22 | 3⁠회 완⁠료 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | muse‑inference 0.1.0rc7 | xhigh | **166** | 11 | 3⁠회 완⁠료 |
-| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | 잠⁠정 (1/3⁠회⁠) |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | 잠⁠정 (2/3⁠회⁠) |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
 | Mistral 5 Nano | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | 결⁠과 없⁠음 |
