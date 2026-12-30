@@ -2,7 +2,7 @@
 
 # Korean coding and reasoning benchmark for local AI models (v4.2)
 
-How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 3/9 local and 20/21 cloud so far.
+How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 3/9 local and 21/21 cloud so far.
 
 - **Best open-weight model:** [Muse Glimmer 1.5 + DFlash (muse-inference)](docs/models/glimmer-muse.en.md), 166 of 170 passed
 - **Best overall (cloud included):** [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md), 170 of 170 passed
