@@ -32,7 +32,7 @@ Configurations that finished all 3 rounds link to their detail page.
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | Anthropic Cloud | medium | **167** | 6 | Done |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | OpenAI Cloud | high | **169** | 4 | Done |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | Anthropic Cloud | high | **166** (+4) | 7 | Done |
-| GPT‑6.3 Astra (high) | OpenAI Cloud | high | — | — | Provisional (1/3) |
+| GPT‑6.3 Astra (high) | OpenAI Cloud | high | — | — | Provisional (2/3) |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | Anthropic Cloud | high | **169** | 🥉 | Done |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | OpenAI Cloud | xhigh | **170** | 🥇 | Done |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | Anthropic Cloud | xhigh | **169** (+1) | 🥈 | Done |
