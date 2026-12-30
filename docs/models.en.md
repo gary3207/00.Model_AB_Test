@@ -11,7 +11,7 @@ Configurations that finished all 3 rounds link to their detail page.
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Splash 1.8.1 | xhigh | **135** (+10) | 20 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | llama.cpp b13146 | xhigh | **134** (+11) | 21 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | muse‑inference 0.1.0rc7 | xhigh | **166** | 10 | Done |
-| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | No results yet |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | Provisional (1/3) |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | max | — | — | No results yet |
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | No results yet |

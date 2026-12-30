@@ -4,7 +4,7 @@
 
 [← Home](README.en.md) · [Open-weight rankings](docs/open-weight.en.md) · [Overall rankings (cloud included)](docs/overall.en.md) · [Coding rankings](docs/coding.en.md) · [Reasoning rankings](docs/reasoning.en.md) · [Summary rankings](docs/summary.en.md) · [Classification rankings](docs/classification.en.md) · [Model details](docs/models.en.md) · [Difficulty, speed and memory](docs/performance.en.md) · **v4.2 scores by round** · [Benchmark and method](docs/method.en.md)
 
-Passes for rounds where all 170 questions were answered and graded. 71 of 90 rounds are done.
+Passes for rounds where all 170 questions were answered and graded. 72 of 90 rounds are done.
 
 Single-round scores are provisional and the order is not a ranking. Majority counts questions passed in at least 2 of 3 rounds, unanimous those passed in all 3 ([explained](#what-is-a-majority-pass)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
 
@@ -13,7 +13,7 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 130 | 130 | **135** (+10) | 94 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | llama.cpp b13146 | 132 | 125 | 126 | **134** (+11) | 88 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | muse‑inference 0.1.0rc7 | 160 | 161 | 163 | **166** | 150 | Done |
-| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | 161 | pending | pending | - | - | Provisional (1/3) |
 | Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | - | No results yet |
