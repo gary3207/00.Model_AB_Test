@@ -18,6 +18,7 @@
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 18 | 20 | 24 | 30 (+2) | 47 (+1) | 24 | 163 (+3) |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 18 | 20 | 24 | 30 (+2) | 47 | 23 (+1) | 162 (+3) |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 18 | 20 | 24 | 29 (+2) | 45 (+1) | 23 (+1) | 159 (+4) |
@@ -43,6 +44,7 @@
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18 | 20 | 24 | 30 | 42 | 20 | 154 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 18 | 19 | 24 | 29 | 41 | 21 | 152 |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 18 | 20 | 24 | 30 | 45 | 21 | 158 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 18 | 20 | 24 | 28 | 37 | 20 | 147 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 18 | 20 | 24 | 25 | 39 | 20 | 146 |
@@ -66,15 +68,16 @@
 | 6 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 119.6 ‡ | 1⁠시⁠간 29⁠분 | — | — |
 | 7 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 29.2 ‡ | 2⁠시⁠간 5⁠분 | — | — |
 | 8 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 218.6 ‡ | 4⁠시⁠간 37⁠분 | — | — |
-| 9 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 214.3 ‡ | 6⁠시⁠간 18⁠분 | — | — |
-| 10 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 107.6 ‡ | 1⁠시⁠간 7⁠분 | — | — |
-| 11 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 203.8 ‡ | 4⁠시⁠간 2⁠분 | — | — |
-| 12 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 26.6 ‡ | 1⁠시⁠간 28⁠분 | — | — |
-| 13 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 24.7 ‡ | 1⁠시⁠간 9⁠분 | — | — |
-| 14 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 41.9 ‡ | 7⁠시⁠간 52⁠분 | — | — |
-| 15 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
-| 16 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 95.3 | 32⁠시⁠간 0⁠분 | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
-| 17 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
-| 18 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
+| 9 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 19.8 ‡ | 1⁠시⁠간 18⁠분 | — | — |
+| 10 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 214.3 ‡ | 6⁠시⁠간 18⁠분 | — | — |
+| 11 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 107.6 ‡ | 1⁠시⁠간 7⁠분 | — | — |
+| 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 203.8 ‡ | 4⁠시⁠간 2⁠분 | — | — |
+| 13 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 26.6 ‡ | 1⁠시⁠간 28⁠분 | — | — |
+| 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 24.7 ‡ | 1⁠시⁠간 9⁠분 | — | — |
+| 15 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 41.9 ‡ | 7⁠시⁠간 52⁠분 | — | — |
+| 16 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
+| 17 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 95.3 | 32⁠시⁠간 0⁠분 | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
+| 18 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
+| 19 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.
