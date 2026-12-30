@@ -4,7 +4,7 @@
 
 [← 메인](README.md) · [Open Weight 순위](docs/open-weight.md) · [전체 순위 (클라우드 포함)](docs/overall.md) · [코딩 순위](docs/coding.md) · [추론 순위](docs/reasoning.md) · [요약 순위](docs/summary.md) · [분류 순위](docs/classification.md) · [모델별 상세](docs/models.md) · [난이도·속도·메모리](docs/performance.md) · **v4.2 회차별 점수** · [시험 내용과 측정 방법](docs/method.md)
 
-170문항을 모두 풀고 채점까지 끝난 회차의 통과 수입니다. 지금까지 90회 중 66회가 끝났습니다.
+170문항을 모두 풀고 채점까지 끝난 회차의 통과 수입니다. 지금까지 90회 중 67회가 끝났습니다.
 
 한 회차 점수는 잠정 결과이며 표의 순서는 순위와 무관합니다. 다수결은 3회 중 2회 이상, 만장일치는 3회 모두 통과한 문항 수입니다([설명](#다수결이란)). 순위는 [Open Weight 순위](docs/open-weight.md)와 [전체 순위](docs/overall.md)에 있습니다.
 
@@ -39,7 +39,7 @@
 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | OpenAI Cloud | 170 | 169 | 169 | **170** | 168 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md) | Anthropic Cloud | 168 | 168 | 166 | **169** (+1) | 164 | 3⁠회 완⁠료 |
 | GPT‑6.3 Astra (xhigh) | OpenAI Cloud | 미⁠완⁠료 | 미⁠완⁠료 | 미⁠완⁠료 | - | - | 결⁠과 없⁠음 |
-| Claude Opus 5.6 (xhigh) | Anthropic Cloud | 170 | 미⁠완⁠료 | 미⁠완⁠료 | - | - | 잠⁠정 (1/3⁠회⁠) |
+| Claude Opus 5.6 (xhigh) | Anthropic Cloud | 170 | 170 | 미⁠완⁠료 | - | - | 잠⁠정 (2/3⁠회⁠) |
 
 ## 다수결이란?
 
