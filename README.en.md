@@ -2,9 +2,9 @@
 
 # Korean coding and reasoning benchmark for local AI models (v4.2)
 
-How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 2/9 local and 17/21 cloud so far.
+How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 3/9 local and 18/21 cloud so far.
 
-- **Best open-weight model:** [Qwen4 35B A3B + LoRA + DFlash](docs/models/qwen4-splash.en.md), 135 of 170 passed
+- **Best open-weight model:** [Muse Glimmer 1.5 + DFlash (muse-inference)](docs/models/glimmer-muse.en.md), 166 of 170 passed
 - **Best overall (cloud included):** [GPT-6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md), 170 of 170 passed
 
 Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
@@ -15,8 +15,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+4) | 23 (+1) | **134** (+11) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | 60 | 49 | 29 | 28 | **166** | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+4) | 23 (+1) | **134** (+11) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
 
 → [Overall details: Open Weight](docs/open-weight.en.md)
 
@@ -26,9 +27,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 2 h 29 min | 26.6 ‡ | — |
 | 🥈 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 8 min | 133.2 ‡ | — |
-| 🥉 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | 60 | 49 | 30 | 30 | **169** | 1 h 56 min | 26.9 ‡ | — |
-| 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | 60 | 48 | 30 | 30 | **168** | 1 h 30 min | 26.2 ‡ | — |
-| 5 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | 60 | 49 | 30 | 28 | **167** | 1 h 4 min | 77.4 ‡ | — |
+| 🥉 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | 60 | 50 | 30 | 29 | **169** | 1 h 10 min | 85.4 ‡ | — |
+| 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | 60 | 49 | 30 | 30 | **169** | 1 h 56 min | 26.9 ‡ | — |
+| 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | 60 | 48 | 30 | 30 | **168** | 1 h 30 min | 26.2 ‡ | — |
 
 → [Overall details: overall](docs/overall.en.md)
 
@@ -38,8 +39,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 60 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **52** (+1) | 15 h 6 min | 94.6 | 51.7 GiB (10.1%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | **60** | 8 h 52 min | 65.0 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **52** (+1) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **52** (+1) | 15 h 6 min | 94.6 | 51.7 GiB (10.1%) |
 
 → [Coding details: Open Weight](docs/coding.en.md#open-weight-rankings)
 
@@ -48,10 +50,10 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 60 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | **60** | 20 min | 107.3 ‡ | — |
-| 🥈 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | **60** | 27 min | 34.4 ‡ | — |
-| 🥉 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **60** | 27 min | 44.6 ‡ | — |
-| 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **60** | 31 min | 39.9 ‡ | — |
-| 5 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | **60** | 31 min | 44.8 ‡ | — |
+| 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **60** | 23 min | 108.8 ‡ | — |
+| 🥉 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | **60** | 27 min | 34.4 ‡ | — |
+| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **60** | 27 min | 44.6 ‡ | — |
+| 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **60** | 31 min | 39.9 ‡ | — |
 
 → [Coding details: overall](docs/coding.en.md#overall-rankings-cloud-included)
 
@@ -61,8 +63,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **33** (+5) | 13 h 8 min | 95.0 | 51.7 GiB (10.1%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 | 38.5 GiB (7.5%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | **49** | 9 h 26 min | 83.6 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **33** (+5) | 13 h 8 min | 95.0 | 51.7 GiB (10.1%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **28** (+8) | 4 h 17 min | 253.6 | 38.5 GiB (7.5%) |
 
 → [Reasoning details: Open Weight](docs/reasoning.en.md#open-weight-rankings)
 
@@ -70,11 +73,11 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | **50** | 49 min | 124.6 ‡ | — |
-| 🥈 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | **50** | 1 h 0 min | 27.2 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | **50** | 1 h 7 min | 132.5 ‡ | — |
-| 4 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | **49** | 32 min | 84.5 ‡ | — |
-| 5 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | **49** | 37 min | 109.0 ‡ | — |
+| 🥇 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **50** | 34 min | 89.8 ‡ | — |
+| 🥈 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | **50** | 49 min | 124.6 ‡ | — |
+| 🥉 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | **50** | 1 h 0 min | 27.2 ‡ | — |
+| 4 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md) | **50** | 1 h 7 min | 132.5 ‡ | — |
+| 5 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | **49** | 32 min | 84.5 ‡ | — |
 
 → [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
 
@@ -85,7 +88,8 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **29** | 26 min | 266.9 | 38.5 GiB (7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **26** (+4) | 1 h 12 min | 95.9 | 51.7 GiB (10.1%) |
+| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | **29** | 51 min | 86.3 ‡ | 19.6 GiB (3.8%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **26** (+4) | 1 h 12 min | 95.9 | 51.7 GiB (10.1%) |
 
 → [Summary details: Open Weight](docs/summary.en.md#open-weight-rankings)
 
@@ -94,10 +98,10 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | **30** | 4 min | 34.5 ‡ | — |
-| 🥈 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | **30** | 5 min | 79.9 ‡ | — |
-| 🥉 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **30** | 6 min | 23.0 ‡ | — |
-| 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | **30** | 6 min | 93.0 ‡ | — |
-| 5 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | **30** | 6 min | 14.3 ‡ | — |
+| 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **30** | 4 min | 41.9 ‡ | — |
+| 🥉 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | **30** | 5 min | 79.9 ‡ | — |
+| 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **30** | 6 min | 23.0 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md) | **30** | 6 min | 93.0 ‡ | — |
 
 → [Summary details: overall](docs/summary.en.md#overall-rankings-cloud-included)
 
@@ -107,8 +111,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **23** (+1) | 2 h 34 min | 95.9 | 51.7 GiB (10.1%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | **28** | 2 h 4 min | 84.0 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **23** (+1) | 2 h 34 min | 95.9 | 51.7 GiB (10.1%) |
 
 → [Classification details: Open Weight](docs/classification.en.md#open-weight-rankings)
 

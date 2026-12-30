@@ -8,8 +8,8 @@
 
 | Item | Value |
 | --- | --- |
-| Overall rank | 17/19 |
-| Open-weight rank | 2/2 |
+| Overall rank | 19/21 |
+| Open-weight rank | 3/3 |
 | Majority passes | **134** (+11) / 170 |
 | Passed all 3 rounds | 88 |
 | Total time (3 rounds) | 32 h 0 min |
