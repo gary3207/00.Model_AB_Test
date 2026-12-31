@@ -22,7 +22,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 18 | 20 | 24 | 31 (+2) | 47 (+1) | 24 | 164 (+3) |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 18 | 20 | 24 | 31 (+2) | 47 | 23 (+1) | 163 (+3) |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
@@ -53,7 +53,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 18 | 19 | 24 | 30 | 41 | 21 | 153 |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 31 | 42 | 20 | 155 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 18 | 20 | 24 | 31 | 45 | 21 | 159 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
@@ -82,7 +82,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 77.1 ‡ | 21 h 12 min | 19.6 GiB<br>(3.8%) | 26.1 GiB<br>(5.1%) |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 119.6 ‡ | 1 h 29 min | — | — |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 205.1 ‡ | 4 h 3 min | — | — |
-| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 218.6 ‡ | 4 h 37 min | — | — |
+| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 216.2 ‡ | 4 h 42 min | — | — |
 | 14 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 29.2 ‡ | 2 h 5 min | — | — |
 | 15 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 214.3 ‡ | 6 h 18 min | — | — |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 19.8 ‡ | 1 h 18 min | — | — |

@@ -28,7 +28,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | OpenAI Cloud | 156 | 150 | 153 | **155** (+1) | 145 | Done |
 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | 162 | 161 | 161 | **164** | 155 | Done |
 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 162 | 163 | 158 | **165** (+1) | 149 | Done |
-| [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | Anthropic Cloud | 161 | 161 | 162 | **164** (+3) | 153 | Done |
+| [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 163 | 162 | 165 | **165** | 158 | Done |
 | [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.en.md) | Anthropic Cloud | 163 | 161 | 164 | **163** (+3) | 159 | Done |
 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | OpenAI Cloud | 164 | 168 | 164 | **168** | 159 | Done |
 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | Anthropic Cloud | 156 | 159 | 159 | **160** (+9) | 147 | Done |

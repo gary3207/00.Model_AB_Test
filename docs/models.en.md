@@ -26,7 +26,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | OpenAI Cloud | high | **155** (+1) | 18 | Done |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | xhigh | **164** | 14 | Done |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **165** (+1) | 12 | Done |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | Anthropic Cloud | high | **164** (+3) | 13 | Done |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **165** | 13 | Done |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | Anthropic Cloud | xhigh | **163** (+3) | 15 | Done |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | OpenAI Cloud | medium | **168** | 7 | Done |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | Anthropic Cloud | medium | **160** (+9) | 17 | Done |

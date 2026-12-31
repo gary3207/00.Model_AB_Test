@@ -107,7 +107,7 @@
 | 13 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | medium | **29** (+1) | 29 | 29 | 29 | 28 | 2 | 1 | 0 |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | high | **29** (+1) | 29 | 29 | 29 | 29 | 3 | 0 | 0 |
-| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | high | **29** | 28 | 30 | 29 | 28 | 1 | 2 | 0 |
+| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | high | **29** | 28 | 30 | 29 | 28 | 1 | 2 | 0 |
 | 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | medium | **29** | 27 | 28 | 27 | 23 | 0 | 8 | 0 |
 | 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
 | 19 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | xhigh | **29** | 30 | 29 | 29 | 29 | 0 | 2 | 0 |
@@ -138,7 +138,7 @@
 | 13 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 14⁠분 | 4⁠분 | 4⁠분 | 5⁠분 | 9.2⁠초 | 8.3⁠초 | 32.5⁠초<br>(L4-29) | 11.8 ‡ |
 | 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 7⁠분 | 2⁠분 | 2⁠분 | 2⁠분 | 4.9⁠초 | 5.2⁠초 | 10.9⁠초<br>(L6-14) | 18.5 ‡ |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 8⁠분 | 3⁠분 | 3⁠분 | 3⁠분 | 5.5⁠초 | 5.7⁠초 | 10.3⁠초<br>(L6-19) | 16.5 ‡ |
-| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 11⁠분 | 4⁠분 | 4⁠분 | 4⁠분 | 7.7⁠초 | 5.7⁠초 | 21.4⁠초<br>(L6-14) | 190.4 ‡ |
+| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 11⁠분 | 4⁠분 | 4⁠분 | 4⁠분 | 7.7⁠초 | 5.7⁠초 | 21.4⁠초<br>(L6-14) | 190.4 ‡ |
 | 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 15⁠분 | 5⁠분 | 5⁠분 | 5⁠분 | 9.9⁠초 | 9.4⁠초 | 28.6⁠초<br>(L6-19) | 24.7 ‡ |
 | 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 26⁠분 | 6⁠분 | 9⁠분 | 10⁠분 | 17.2⁠초 | 10.4⁠초 | 1⁠분 33⁠초<br>(L6-14) | 266.9 |
 | 19 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 51⁠분 | 17⁠분 | 18⁠분 | 16⁠분 | 33.9⁠초 | 24.3⁠초 | 2⁠분 0⁠초<br>(L6-20) | 86.3 ‡ |
@@ -167,7 +167,7 @@
 | 13 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 9,774 | 109 | 93 | 332 |
 | 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 7,752 | 86 | 65 | 381 |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 8,580 | 95 | 77 | 375 |
-| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 140,378 | 1,560 | 1,108 | 5,037 |
+| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 140,378 | 1,560 | 1,108 | 5,037 |
 | 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 26,529 | 295 | 212 | 1,253 |
 | 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 387,561 | 4,306 | 2,796 | 23,994 |
 | 19 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 228,970 | 2,544 | 1,946 | 7,091 |
@@ -200,7 +200,7 @@
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 3 | 3 | 3 | 7 | 7 | 6 (+1) | 29 (+1) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 3 | 3 | 3 | 7 | 7 | 6 (+1) | 29 (+1) |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
@@ -231,7 +231,7 @@
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 3 | 4 | 23 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |

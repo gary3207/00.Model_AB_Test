@@ -26,7 +26,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 60 | 49 | 29 | 29 | **167** | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1 h 29 min | 119.6 ‡ | — |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 60 | 48 | 28 (+1) | 29 | **165** (+1) | 4 h 3 min | 205.1 ‡ | — |
-| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 60 | 45 (+3) | 29 | 30 | **164** (+3) | 4 h 37 min | 218.6 ‡ | — |
+| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 60 | 46 | 29 | 30 | **165** | 4 h 42 min | 216.2 ‡ | — |
 | 14 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 60 | 44 | 30 | 30 | **164** | 2 h 5 min | 29.2 ‡ | — |
 | 15 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 60 | 45 (+2) | 28 (+1) | 30 | **163** (+3) | 6 h 18 min | 214.3 ‡ | — |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 60 | 44 | 30 | 29 | **163** | 1 h 18 min | 19.8 ‡ | — |
@@ -55,7 +55,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **167** | 161 | 162 | 163 | 151 | 1 | 20 | 3 |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | high | **166** (+4) | 164 | 165 | 167 | 161 | 13 | 1 | 0 |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | medium | **165** (+1) | 162 | 163 | 158 | 149 | 2 | 22 | 3 |
-| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | high | **164** (+3) | 161 | 161 | 162 | 153 | 9 | 10 | 7 |
+| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **165** | 163 | 162 | 165 | 158 | 3 | 8 | 9 |
 | 14 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | xhigh | **164** | 162 | 161 | 161 | 155 | 0 | 26 | 0 |
 | 15 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | xhigh | **163** (+3) | 163 | 161 | 164 | 159 | 8 | 5 | 9 |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **163** | 161 | 166 | 164 | 160 | 0 | 19 | 0 |
@@ -86,7 +86,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 21 h 12 min | 6 h 48 min | 7 h 10 min | 7 h 15 min | 2 min 30 s | 46.4 s | 28 min 53 s<br>(L6-12) | 77.1 ‡ |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 1 h 29 min | 29 min | 29 min | 31 min | 10.4 s | 5.0 s | 2 min 39 s<br>(L6-08) | 119.6 ‡ |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 4 h 3 min | 1 h 19 min | 1 h 18 min | 1 h 26 min | 28.5 s | 7.9 s | 9 min 21 s<br>(L6-08) | 205.1 ‡ |
-| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 4 h 37 min | 1 h 31 min | 1 h 38 min | 1 h 28 min | 32.6 s | 9.0 s | 9 min 0 s<br>(L6-12) | 218.6 ‡ |
+| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 4 h 42 min | 1 h 34 min | 1 h 32 min | 1 h 36 min | 33.2 s | 9.1 s | 9 min 4 s<br>(L5-33) | 216.2 ‡ |
 | 14 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 2 h 5 min | 42 min | 41 min | 42 min | 14.6 s | 8.0 s | 2 min 16 s<br>(L6-08) | 29.2 ‡ |
 | 15 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 6 h 18 min | 2 h 0 min | 2 h 12 min | 2 h 6 min | 44.5 s | 13.7 s | 9 min 1 s<br>(L5-33) | 214.3 ‡ |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 1 h 18 min | 25 min | 26 min | 26 min | 9.1 s | 6.0 s | 1 min 52 s<br>(L6-12) | 19.8 ‡ |
@@ -115,7 +115,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5,113,926 | 10,027 | 3,435 | 110,472 |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 749,948 | 1,470 | 606 | 24,438 |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 3,346,892 | 6,563 | 1,590 | 128,000 |
-| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 3,976,568 | 7,797 | 1,966 | 128,000 |
+| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 3,987,344 | 7,818 | 1,932 | 128,000 |
 | 14 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 305,451 | 599 | 204 | 6,128 |
 | 15 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 5,338,788 | 10,468 | 2,962 | 128,000 |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 130,544 | 256 | 110 | 4,035 |
@@ -148,7 +148,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 18 | 20 | 24 | 31 (+2) | 47 (+1) | 24 | 164 (+3) |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 18 | 20 | 24 | 31 (+2) | 47 | 23 (+1) | 163 (+3) |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
@@ -179,7 +179,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 18 | 19 | 24 | 30 | 41 | 21 | 153 |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 31 | 42 | 20 | 155 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 18 | 20 | 24 | 31 | 45 | 21 | 159 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
