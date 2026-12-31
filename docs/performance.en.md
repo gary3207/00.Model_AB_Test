@@ -21,10 +21,10 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 46 | 25 | 166 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 23 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 32 | 42 | 21 (+1) | 156 (+1) |
@@ -52,10 +52,10 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 30 | 44 | 21 | 156 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 44 | 21 | 159 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 31 | 42 | 20 | 155 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 28 | 37 | 19 | 145 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 21 | 28 | 40 | 17 | 144 |
@@ -81,10 +81,10 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.9 ‡ | 2 h 8 min | — | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 77.1 ‡ | 21 h 12 min | 19.6 GiB<br>(3.8%) | 26.1 GiB<br>(5.1%) |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 116.9 ‡ | 1 h 32 min | — | — |
-| 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 205.1 ‡ | 4 h 3 min | — | — |
-| 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 217.1 ‡ | 6 h 7 min | — | — |
-| 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 216.2 ‡ | 4 h 42 min | — | — |
-| 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 29.2 ‡ | 2 h 5 min | — | — |
+| 12 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 30.1 ‡ | 2 h 8 min | — | — |
+| 13 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 205.1 ‡ | 4 h 3 min | — | — |
+| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 217.1 ‡ | 6 h 7 min | — | — |
+| 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 216.2 ‡ | 4 h 42 min | — | — |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 19.8 ‡ | 1 h 18 min | — | — |
 | 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 105.7 ‡ | 1 h 7 min | — | — |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 26.1 ‡ | 1 h 27 min | — | — |
