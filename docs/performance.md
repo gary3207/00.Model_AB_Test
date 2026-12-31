@@ -12,7 +12,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md) | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
@@ -43,7 +43,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 18 | 19 | 24 | 33 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md) | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
@@ -72,7 +72,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 94.9 ‡ | 1⁠시⁠간 26⁠분 | — | — |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 26.6 ‡ | 2⁠시⁠간 29⁠분 | — | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md) | 133.2 ‡ | 2⁠시⁠간 8⁠분 | — | — |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 135.5 ‡ | 2⁠시⁠간 9⁠분 | — | — |
 | 4 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 85.4 ‡ | 1⁠시⁠간 10⁠분 | — | — |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 26.9 ‡ | 1⁠시⁠간 56⁠분 | — | — |
 | 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 19.6 ‡ | 3⁠시⁠간 0⁠분 | — | — |

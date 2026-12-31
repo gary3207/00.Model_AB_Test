@@ -29,7 +29,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md) | 60 | 50 | 30 | 30 | **170** | 1⁠시⁠간 26⁠분 | 94.9 ‡ | — |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | 60 | 50 | 30 | 30 | **170** | 2⁠시⁠간 29⁠분 | 26.6 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md) | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2⁠시⁠간 8⁠분 | 133.2 ‡ | — |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2⁠시⁠간 9⁠분 | 135.5 ‡ | — |
 | 4 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md) | 60 | 50 | 30 | 29 | **169** | 1⁠시⁠간 10⁠분 | 85.4 ‡ | — |
 | 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | 60 | 49 | 30 | 30 | **169** | 1⁠시⁠간 56⁠분 | 26.9 ‡ | — |
 
@@ -79,7 +79,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md) | **50** | 42⁠분 | 99.7 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **50** | 53⁠분 | 120.3 ‡ | — |
 | 4 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | **50** | 1⁠시⁠간 0⁠분 | 27.2 ‡ | — |
-| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md) | **50** | 1⁠시⁠간 7⁠분 | 132.5 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | **50** | 1⁠시⁠간 9⁠분 | 136.3 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 

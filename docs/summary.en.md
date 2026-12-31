@@ -100,7 +100,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 6 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 7 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 8 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 9 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 9 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 10 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 12 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
@@ -131,7 +131,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 6 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 6 min | 2 min | 2 min | 2 min | 4.2 s | 3.8 s | 10.2 s<br>(L6-19) | 93.0 ‡ |
 | 7 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 6 min | 2 min | 2 min | 2 min | 4.3 s | 3.5 s | 13.9 s<br>(L5-43) | 14.3 ‡ |
 | 8 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 7 min | 2 min | 2 min | 2 min | 4.8 s | 4.5 s | 13.7 s<br>(L6-17) | 20.5 ‡ |
-| 9 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 9 min | 3 min | 3 min | 3 min | 6.2 s | 5.0 s | 15.4 s<br>(L6-19) | 113.7 ‡ |
+| 9 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 9 min | 3 min | 3 min | 3 min | 6.2 s | 5.0 s | 15.4 s<br>(L6-19) | 113.7 ‡ |
 | 10 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 10 min | 3 min | 3 min | 3 min | 6.8 s | 6.8 s | 15.0 s<br>(L5-43) | 16.4 ‡ |
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 11 min | 3 min | 3 min | 4 min | 7.1 s | 7.1 s | 13.0 s<br>(L6-19) | 14.9 ‡ |
 | 12 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 11 min | 3 min | 4 min | 4 min | 7.6 s | 6.2 s | 32.4 s<br>(L4-20) | 10.7 ‡ |
@@ -160,7 +160,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 6 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 40,327 | 448 | 339 | 1,377 |
 | 7 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 5,727 | 64 | 49 | 160 |
 | 8 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 8,582 | 95 | 81 | 336 |
-| 9 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 69,749 | 775 | 534 | 2,332 |
+| 9 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 69,749 | 775 | 534 | 2,332 |
 | 10 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 11,403 | 127 | 102 | 552 |
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 10,934 | 121 | 97 | 440 |
 | 12 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 7,476 | 83 | 74 | 216 |
@@ -193,7 +193,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
@@ -224,7 +224,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |

@@ -16,7 +16,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 1 h 26 min | 94.9 ‡ | — |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 2 h 29 min | 26.6 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 8 min | 133.2 ‡ | — |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 9 min | 135.5 ‡ | — |
 | 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 60 | 50 | 30 | 29 | **169** | 1 h 10 min | 85.4 ‡ | — |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 60 | 49 | 30 | 30 | **169** | 1 h 56 min | 26.9 ‡ | — |
 | 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 60 | 49 | 30 | 30 | **169** | 3 h 0 min | 19.6 ‡ | — |
@@ -45,7 +45,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | xhigh | **170** | 170 | 170 | 169 | 169 | 0 | 1 | 0 |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | xhigh | **170** | 170 | 169 | 169 | 168 | 0 | 2 | 0 |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | xhigh | **169** (+1) | 168 | 168 | 166 | 164 | 8 | 0 | 0 |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **169** (+1) | 168 | 168 | 166 | 164 | 8 | 0 | 0 |
 | 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | high | **169** | 169 | 168 | 169 | 167 | 0 | 4 | 0 |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | high | **169** | 169 | 168 | 168 | 166 | 0 | 5 | 0 |
 | 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | xhigh | **169** | 169 | 170 | 169 | 169 | 0 | 2 | 0 |
@@ -76,7 +76,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 1 h 26 min | 29 min | 29 min | 28 min | 10.2 s | 4.4 s | 2 min 28 s<br>(L6-08) | 94.9 ‡ |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 2 h 29 min | 50 min | 48 min | 50 min | 17.5 s | 8.1 s | 4 min 24 s<br>(L6-08) | 26.6 ‡ |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 2 h 8 min | 42 min | 42 min | 44 min | 15.0 s | 7.3 s | 3 min 29 s<br>(L6-08) | 133.2 ‡ |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 2 h 9 min | 44 min | 42 min | 43 min | 15.1 s | 6.9 s | 3 min 45 s<br>(L6-12) | 135.5 ‡ |
 | 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 1 h 10 min | 24 min | 23 min | 23 min | 8.3 s | 4.1 s | 1 min 53 s<br>(L6-08) | 85.4 ‡ |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 1 h 56 min | 40 min | 38 min | 38 min | 13.7 s | 7.1 s | 2 min 49 s<br>(L6-08) | 26.9 ‡ |
 | 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 3 h 0 min | 56 min | 1 h 1 min | 1 h 3 min | 21.2 s | 10.1 s | 4 min 56 s<br>(L5-01) | 19.6 ‡ |
@@ -105,7 +105,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 563,262 | 1,104 | 380 | 17,084 |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 359,844 | 706 | 176 | 13,058 |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 1,148,479 | 2,252 | 971 | 34,006 |
+| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 1,191,209 | 2,336 | 944 | 37,714 |
 | 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 435,681 | 854 | 323 | 12,445 |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 272,662 | 535 | 155 | 8,259 |
 | 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 313,678 | 615 | 167 | 7,663 |
@@ -138,7 +138,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
@@ -169,7 +169,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18 | 19 | 24 | 33 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
