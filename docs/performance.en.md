@@ -20,7 +20,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 24 | 32 | 47 | 27 | 167 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 23 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
@@ -51,7 +51,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 23 | 32 | 45 | 26 | 163 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 44 | 21 | 159 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
@@ -80,7 +80,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 77.4 ‡ | 1 h 4 min | — | — |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.9 ‡ | 2 h 8 min | — | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 77.1 ‡ | 21 h 12 min | 19.6 GiB<br>(3.8%) | 26.1 GiB<br>(5.1%) |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 119.6 ‡ | 1 h 29 min | — | — |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 116.9 ‡ | 1 h 32 min | — | — |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 205.1 ‡ | 4 h 3 min | — | — |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 217.1 ‡ | 6 h 7 min | — | — |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 216.2 ‡ | 4 h 42 min | — | — |

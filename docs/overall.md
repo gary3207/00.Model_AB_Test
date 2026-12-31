@@ -24,7 +24,7 @@
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 60 | 49 | 30 | 28 | **167** | 1⁠시⁠간 4⁠분 | 77.4 ‡ | — |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 60 | 47 | 30 | 30 | **167** | 2⁠시⁠간 8⁠분 | 18.9 ‡ | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 60 | 49 | 29 | 29 | **167** | 21⁠시⁠간 12⁠분 | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1⁠시⁠간 29⁠분 | 119.6 ‡ | — |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1⁠시⁠간 32⁠분 | 116.9 ‡ | — |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 60 | 48 | 28 (+1) | 29 | **165** (+1) | 4⁠시⁠간 3⁠분 | 205.1 ‡ | — |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 60 | 47 | 28 (+1) | 30 | **165** (+1) | 6⁠시⁠간 7⁠분 | 217.1 ‡ | — |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 60 | 46 | 29 | 30 | **165** | 4⁠시⁠간 42⁠분 | 216.2 ‡ | — |
@@ -53,7 +53,7 @@
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | medium | **167** | 167 | 165 | 166 | 163 | 2 | 10 | 0 |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | high | **167** | 169 | 167 | 168 | 167 | 0 | 6 | 0 |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | xhigh | **167** | 161 | 162 | 163 | 151 | 1 | 20 | 3 |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | high | **166** (+4) | 164 | 165 | 167 | 161 | 13 | 1 | 0 |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | high | **166** (+4) | 164 | 165 | 167 | 161 | 13 | 1 | 0 |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | medium | **165** (+1) | 162 | 163 | 158 | 149 | 2 | 22 | 3 |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | xhigh | **165** (+1) | 164 | 164 | 164 | 159 | 3 | 6 | 9 |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | high | **165** | 163 | 162 | 165 | 158 | 3 | 8 | 9 |
@@ -84,7 +84,7 @@
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 1⁠시⁠간 4⁠분 | 21⁠분 | 21⁠분 | 21⁠분 | 7.5⁠초 | 3.5⁠초 | 1⁠분 49⁠초<br>(L6-08) | 77.4 ‡ |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 2⁠시⁠간 8⁠분 | 41⁠분 | 42⁠분 | 45⁠분 | 15.0⁠초 | 8.5⁠초 | 3⁠분 3⁠초<br>(L5-28) | 18.9 ‡ |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 21⁠시⁠간 12⁠분 | 6⁠시⁠간 48⁠분 | 7⁠시⁠간 10⁠분 | 7⁠시⁠간 15⁠분 | 2⁠분 30⁠초 | 46.4⁠초 | 28⁠분 53⁠초<br>(L6-12) | 77.1 ‡ |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 1⁠시⁠간 29⁠분 | 29⁠분 | 29⁠분 | 31⁠분 | 10.4⁠초 | 5.0⁠초 | 2⁠분 39⁠초<br>(L6-08) | 119.6 ‡ |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 1⁠시⁠간 32⁠분 | 31⁠분 | 30⁠분 | 30⁠분 | 10.8⁠초 | 5.0⁠초 | 2⁠분 49⁠초<br>(L6-08) | 116.9 ‡ |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 4⁠시⁠간 3⁠분 | 1⁠시⁠간 19⁠분 | 1⁠시⁠간 18⁠분 | 1⁠시⁠간 26⁠분 | 28.5⁠초 | 7.9⁠초 | 9⁠분 21⁠초<br>(L6-08) | 205.1 ‡ |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 6⁠시⁠간 7⁠분 | 2⁠시⁠간 4⁠분 | 2⁠시⁠간 7⁠분 | 1⁠시⁠간 56⁠분 | 43.1⁠초 | 12.8⁠초 | 9⁠분 22⁠초<br>(L6-08) | 217.1 ‡ |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 4⁠시⁠간 42⁠분 | 1⁠시⁠간 34⁠분 | 1⁠시⁠간 32⁠분 | 1⁠시⁠간 36⁠분 | 33.2⁠초 | 9.1⁠초 | 9⁠분 4⁠초<br>(L5-33) | 216.2 ‡ |
@@ -113,7 +113,7 @@
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 380,933 | 747 | 278 | 11,556 |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 211,469 | 415 | 138 | 4,263 |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 5,113,926 | 10,027 | 3,435 | 110,472 |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 749,948 | 1,470 | 606 | 24,438 |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 747,789 | 1,466 | 609 | 23,859 |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 3,346,892 | 6,563 | 1,590 | 128,000 |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 5,279,802 | 10,353 | 2,922 | 128,000 |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 3,987,344 | 7,818 | 1,932 | 128,000 |
@@ -146,7 +146,7 @@
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 18 | 19 | 24 | 32 | 47 | 27 | 167 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 23 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
@@ -177,7 +177,7 @@
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 18 | 19 | 23 | 32 | 45 | 26 | 163 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 44 | 21 | 159 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |

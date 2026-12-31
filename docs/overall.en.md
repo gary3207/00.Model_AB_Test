@@ -24,7 +24,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 60 | 49 | 30 | 28 | **167** | 1 h 4 min | 77.4 ‡ | — |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 60 | 47 | 30 | 30 | **167** | 2 h 8 min | 18.9 ‡ | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 60 | 49 | 29 | 29 | **167** | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1 h 29 min | 119.6 ‡ | — |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 56 (+4) | 50 | 30 | 30 | **166** (+4) | 1 h 32 min | 116.9 ‡ | — |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 60 | 48 | 28 (+1) | 29 | **165** (+1) | 4 h 3 min | 205.1 ‡ | — |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 60 | 47 | 28 (+1) | 30 | **165** (+1) | 6 h 7 min | 217.1 ‡ | — |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 60 | 46 | 29 | 30 | **165** | 4 h 42 min | 216.2 ‡ | — |
@@ -53,7 +53,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | medium | **167** | 167 | 165 | 166 | 163 | 2 | 10 | 0 |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | high | **167** | 169 | 167 | 168 | 167 | 0 | 6 | 0 |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **167** | 161 | 162 | 163 | 151 | 1 | 20 | 3 |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | high | **166** (+4) | 164 | 165 | 167 | 161 | 13 | 1 | 0 |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **166** (+4) | 164 | 165 | 167 | 161 | 13 | 1 | 0 |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | medium | **165** (+1) | 162 | 163 | 158 | 149 | 2 | 22 | 3 |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **165** (+1) | 164 | 164 | 164 | 159 | 3 | 6 | 9 |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **165** | 163 | 162 | 165 | 158 | 3 | 8 | 9 |
@@ -84,7 +84,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 1 h 4 min | 21 min | 21 min | 21 min | 7.5 s | 3.5 s | 1 min 49 s<br>(L6-08) | 77.4 ‡ |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 2 h 8 min | 41 min | 42 min | 45 min | 15.0 s | 8.5 s | 3 min 3 s<br>(L5-28) | 18.9 ‡ |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 21 h 12 min | 6 h 48 min | 7 h 10 min | 7 h 15 min | 2 min 30 s | 46.4 s | 28 min 53 s<br>(L6-12) | 77.1 ‡ |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 1 h 29 min | 29 min | 29 min | 31 min | 10.4 s | 5.0 s | 2 min 39 s<br>(L6-08) | 119.6 ‡ |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 1 h 32 min | 31 min | 30 min | 30 min | 10.8 s | 5.0 s | 2 min 49 s<br>(L6-08) | 116.9 ‡ |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 4 h 3 min | 1 h 19 min | 1 h 18 min | 1 h 26 min | 28.5 s | 7.9 s | 9 min 21 s<br>(L6-08) | 205.1 ‡ |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 6 h 7 min | 2 h 4 min | 2 h 7 min | 1 h 56 min | 43.1 s | 12.8 s | 9 min 22 s<br>(L6-08) | 217.1 ‡ |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 4 h 42 min | 1 h 34 min | 1 h 32 min | 1 h 36 min | 33.2 s | 9.1 s | 9 min 4 s<br>(L5-33) | 216.2 ‡ |
@@ -113,7 +113,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 380,933 | 747 | 278 | 11,556 |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 211,469 | 415 | 138 | 4,263 |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5,113,926 | 10,027 | 3,435 | 110,472 |
-| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 749,948 | 1,470 | 606 | 24,438 |
+| 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 747,789 | 1,466 | 609 | 23,859 |
 | 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 3,346,892 | 6,563 | 1,590 | 128,000 |
 | 13 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 5,279,802 | 10,353 | 2,922 | 128,000 |
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 3,987,344 | 7,818 | 1,932 | 128,000 |
@@ -146,7 +146,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 24 | 32 | 47 | 27 | 167 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 23 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
@@ -177,7 +177,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 23 | 32 | 45 | 26 | 163 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
-| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 44 | 21 | 159 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
