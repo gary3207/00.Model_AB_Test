@@ -28,7 +28,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 18 | 20 | 23 | 32 | 42 | 20 (+1) | 155 (+1) |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 (+2) | 36 (+1) | 18 | 144 (+3) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 28 (+2) | 34 (+1) | 16 | 139 (+3) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 17 (+1) | 18 | 22 (+1) | 27 (+4) | 36 (+2) | 15 (+3) | 135 (+11) |
@@ -59,7 +59,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 28 | 37 | 19 | 145 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 18 | 20 | 22 | 28 | 40 | 17 | 145 |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 30 | 36 | 14 | 142 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 29 | 38 | 15 | 144 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 17 | 16 | 12 | 20 | 26 | 8 | 99 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 19 | 19 | 28 | 26 | 12 | 122 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 16 | 13 | 17 | 19 | 19 | 5 | 89 |
@@ -88,7 +88,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 19.8 ‡ | 1 h 18 min | — | — |
 | 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 105.7 ‡ | 1 h 7 min | — | — |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 26.6 ‡ | 1 h 28 min | — | — |
-| 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 24.7 ‡ | 1 h 9 min | — | — |
+| 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 25.6 ‡ | 1 h 8 min | — | — |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 278.7 | 10 h 54 min | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
 | 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 41.6 ‡ | 7 h 35 min | — | — |
 | 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 95.3 | 32 h 0 min | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |

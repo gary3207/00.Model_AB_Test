@@ -54,7 +54,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | **60** | 20 min | 107.3 ‡ | — |
 | 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **60** | 23 min | 108.8 ‡ | — |
 | 🥉 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | **60** | 27 min | 34.4 ‡ | — |
-| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | **60** | 27 min | 44.6 ‡ | — |
+| 4 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | **60** | 27 min | 44.6 ‡ | — |
 | 5 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | **60** | 29 min | 112.9 ‡ | — |
 
 → [Coding details: overall](docs/coding.en.md#overall-rankings-cloud-included)

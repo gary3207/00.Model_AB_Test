@@ -24,7 +24,7 @@
 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | 113 | 118 | 118 | **122** (+2) | 87 | 3⁠회 완⁠료 |
 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | 124 | 122 | 132 | **132** (+2) | 102 | 3⁠회 완⁠료 |
 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | 138 | 142 | 141 | **139** (+3) | 122 | 3⁠회 완⁠료 |
-| [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md) | OpenAI Cloud | 150 | 149 | 153 | **153** (+1) | 142 | 3⁠회 완⁠료 |
+| [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | 150 | 150 | 153 | **153** (+1) | 144 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.md) | OpenAI Cloud | 156 | 150 | 153 | **155** (+1) | 145 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.md) | OpenAI Cloud | 162 | 161 | 161 | **164** | 155 | 3⁠회 완⁠료 |
 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.md)<br><sup>v4.3</sup> | Anthropic Cloud | 162 | 163 | 158 | **165** (+1) | 149 | 3⁠회 완⁠료 |

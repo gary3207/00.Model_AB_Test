@@ -22,7 +22,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **122** (+2) | 24 | Done |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **132** (+2) | 23 | Done |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **139** (+3) | 21 | Done |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | OpenAI Cloud | medium | **153** (+1) | 19 | Done |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **153** (+1) | 19 | Done |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | OpenAI Cloud | high | **155** (+1) | 18 | Done |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | xhigh | **164** | 15 | Done |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **165** (+1) | 12 | Done |

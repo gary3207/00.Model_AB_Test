@@ -95,7 +95,7 @@
 | 🥇 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | medium | **60** | 59 | 59 | 60 | 58 | 2 | 0 | 0 |
 | 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md) | high | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 🥉 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | medium | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
-| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | medium | **60** | 60 | 60 | 59 | 59 | 0 | 1 | 0 |
+| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | medium | **60** | 60 | 60 | 59 | 59 | 0 | 1 | 0 |
 | 5 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | xhigh | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 6 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | medium | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 7 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | high | **60** | 59 | 59 | 60 | 58 | 0 | 2 | 0 |
@@ -126,7 +126,7 @@
 | 🥇 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 20⁠분 | 7⁠분 | 7⁠분 | 7⁠분 | 6.7⁠초 | 3.5⁠초 | 29.6⁠초<br>(L5-28) | 107.3 ‡ |
 | 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 23⁠분 | 8⁠분 | 8⁠분 | 8⁠분 | 7.8⁠초 | 4.2⁠초 | 46.5⁠초<br>(L5-28) | 108.8 ‡ |
 | 🥉 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 27⁠분 | 9⁠분 | 9⁠분 | 9⁠분 | 9.0⁠초 | 7.2⁠초 | 24.8⁠초<br>(L6-06) | 34.4 ‡ |
-| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 27⁠분 | 9⁠분 | 9⁠분 | 9⁠분 | 9.0⁠초 | 6.2⁠초 | 31.3⁠초<br>(L6-06) | 44.6 ‡ |
+| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 27⁠분 | 9⁠분 | 9⁠분 | 9⁠분 | 9.0⁠초 | 6.2⁠초 | 31.3⁠초<br>(L6-06) | 44.6 ‡ |
 | 5 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 29⁠분 | 10⁠분 | 10⁠분 | 10⁠분 | 9.7⁠초 | 5.6⁠초 | 1⁠분 6⁠초<br>(L5-01) | 112.9 ‡ |
 | 6 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 31⁠분 | 10⁠분 | 10⁠분 | 10⁠분 | 10.2⁠초 | 6.4⁠초 | 41.9⁠초<br>(L6-06) | 39.9 ‡ |
 | 7 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 31⁠분 | 11⁠분 | 10⁠분 | 10⁠분 | 10.5⁠초 | 6.7⁠초 | 37.0⁠초<br>(L6-06) | 44.8 ‡ |
@@ -155,7 +155,7 @@
 | 🥇 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 131,970 | 733 | 400 | 3,165 |
 | 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 155,739 | 865 | 468 | 4,741 |
 | 🥉 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 60,815 | 338 | 240 | 1,138 |
-| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 77,091 | 428 | 266 | 1,689 |
+| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 77,091 | 428 | 266 | 1,689 |
 | 5 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 197,991 | 1,100 | 640 | 7,456 |
 | 6 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 79,043 | 439 | 244 | 2,038 |
 | 7 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 89,217 | 496 | 288 | 1,989 |
@@ -188,7 +188,7 @@
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
@@ -219,7 +219,7 @@
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 7 | 8 | 10 | 9 | 17 | 7 | 58 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 7 | 8 | 10 | 7 | 19 | 7 | 58 |

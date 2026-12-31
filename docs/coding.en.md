@@ -95,7 +95,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 🥇 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | medium | **60** | 59 | 59 | 60 | 58 | 2 | 0 | 0 |
 | 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | high | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 🥉 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
-| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | medium | **60** | 60 | 60 | 59 | 59 | 0 | 1 | 0 |
+| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | medium | **60** | 60 | 60 | 59 | 59 | 0 | 1 | 0 |
 | 5 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | xhigh | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 6 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | medium | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 7 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | high | **60** | 59 | 59 | 60 | 58 | 0 | 2 | 0 |
@@ -126,7 +126,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 🥇 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 20 min | 7 min | 7 min | 7 min | 6.7 s | 3.5 s | 29.6 s<br>(L5-28) | 107.3 ‡ |
 | 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 23 min | 8 min | 8 min | 8 min | 7.8 s | 4.2 s | 46.5 s<br>(L5-28) | 108.8 ‡ |
 | 🥉 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 27 min | 9 min | 9 min | 9 min | 9.0 s | 7.2 s | 24.8 s<br>(L6-06) | 34.4 ‡ |
-| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 27 min | 9 min | 9 min | 9 min | 9.0 s | 6.2 s | 31.3 s<br>(L6-06) | 44.6 ‡ |
+| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 27 min | 9 min | 9 min | 9 min | 9.0 s | 6.2 s | 31.3 s<br>(L6-06) | 44.6 ‡ |
 | 5 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 29 min | 10 min | 10 min | 10 min | 9.7 s | 5.6 s | 1 min 6 s<br>(L5-01) | 112.9 ‡ |
 | 6 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 31 min | 10 min | 10 min | 10 min | 10.2 s | 6.4 s | 41.9 s<br>(L6-06) | 39.9 ‡ |
 | 7 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 31 min | 11 min | 10 min | 10 min | 10.5 s | 6.7 s | 37.0 s<br>(L6-06) | 44.8 ‡ |
@@ -155,7 +155,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 🥇 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 131,970 | 733 | 400 | 3,165 |
 | 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 155,739 | 865 | 468 | 4,741 |
 | 🥉 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 60,815 | 338 | 240 | 1,138 |
-| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 77,091 | 428 | 266 | 1,689 |
+| 4 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 77,091 | 428 | 266 | 1,689 |
 | 5 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 197,991 | 1,100 | 640 | 7,456 |
 | 6 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 79,043 | 439 | 244 | 2,038 |
 | 7 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 89,217 | 496 | 288 | 1,989 |
@@ -188,7 +188,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
@@ -219,7 +219,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 7 | 8 | 10 | 9 | 17 | 7 | 58 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 7 | 8 | 10 | 7 | 19 | 7 | 58 |
