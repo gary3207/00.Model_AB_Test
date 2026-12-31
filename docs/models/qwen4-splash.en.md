@@ -10,8 +10,8 @@
 | --- | --- |
 | Overall rank | 21/24 |
 | Open-weight rank | 2/3 |
-| Majority passes | **135** (+10) / 170 |
-| Passed all 3 rounds | 94 |
+| Majority passes | **136** (+10) / 170 |
+| Passed all 3 rounds | 95 |
 | Total time (3 rounds) | 10 h 24 min |
 | Mean / median per question | 1 min 13 s / 14.8 s |
 | Longest question | 18 min 6 s (L5-26) |
@@ -25,8 +25,8 @@
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | **128** | 8 | 34 | 0 | 3 h 21 min | 3,252,634 | 36.5 GiB | 70.3 GiB |
-| R2 | **130** | 9 | 30 | 1 | 3 h 33 min | 3,445,986 | 38.5 GiB | 71.9 GiB |
-| R3 | **130** | 8 | 32 | 0 | 3 h 30 min | 3,306,438 | 37.1 GiB | 70.5 GiB |
+| R2 | **131** | 9 | 29 | 1 | 3 h 33 min | 3,445,986 | 38.5 GiB | 71.9 GiB |
+| R3 | **131** | 8 | 31 | 0 | 3 h 30 min | 3,306,438 | 37.1 GiB | 70.5 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -37,7 +37,7 @@ Format only means the content was checked against the answer key and is right. U
 | Coding | **52** (+1) | 60 | 48 | 51 | 48 | 36 | 4 h 50 min | 1 min 37 s | 308.3 |
 | Reasoning | **28** (+8) | 50 | 30 | 29 | 31 | 20 | 4 h 17 min | 1 min 43 s | 253.6 |
 | Summary | **29** | 30 | 24 | 27 | 29 | 21 | 26 min | 17.2 s | 266.9 |
-| Classification | **26** (+1) | 30 | 26 | 23 | 22 | 17 | 52 min | 34.5 s | 253.2 |
+| Classification | **27** (+1) | 30 | 26 | 24 | 23 | 18 | 52 min | 34.5 s | 253.2 |
 
 ## Scores by level
 
@@ -46,7 +46,7 @@ Format only means the content was checked against the answer key and is right. U
 | L1 | **18** | 18 | 18 | 18 | 16 | 16 | 1 min | 1.3 s | 324.0 |
 | L2 | **18** (+1) | 20 | 18 | 17 | 19 | 16 | 3 min | 2.6 s | 315.1 |
 | L3 | **22** (+1) | 24 | 17 | 21 | 20 | 12 | 12 min | 9.8 s | 279.2 |
-| L4 | **25** (+5) | 33 | 28 | 22 | 23 | 17 | 35 min | 21.2 s | 264.3 |
+| L4 | **26** (+5) | 33 | 28 | 23 | 24 | 18 | 35 min | 21.2 s | 264.3 |
 | L5 | **33** (+2) | 48 | 32 | 31 | 35 | 23 | 4 h 54 min | 2 min 2 s | 262.9 |
 | L6 | **19** (+1) | 27 | 15 | 21 | 17 | 10 | 4 h 40 min | 3 min 27 s | 251.0 |
 
@@ -212,7 +212,7 @@ splash serve --model unsloth/Qwen4-35B-A3B-GGUF --model-dir Qwen4-35B-A3B-Q4_K_M
 | L4-28 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-31 | Classification | ✅ | ❌ | ❌ | ❌ |
+| L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-32 | Classification | ✅ | ❌ | ✅ | ✅ |
 | L4-33 | Classification | ✅ | ✅ | ❌ | ✅ |
 

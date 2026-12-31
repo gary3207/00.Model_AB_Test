@@ -10,10 +10,10 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 
 | Configuration | Engine | R1 | R2 | R3 | Majority | Unanimous (3/3) | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 130 | 130 | **135** (+10) | 94 | Done |
-| [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | llama.cpp b13146 | 132 | 125 | 126 | **134** (+11) | 88 | Done |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | muse‑inference 0.1.0rc7 | 160 | 161 | 163 | **166** | 150 | Done |
-| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | 161 | 167 | pending | - | - | Provisional (2/3) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 131 | 131 | **136** (+10) | 95 | Done |
+| [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | llama.cpp b13146 | 133 | 125 | 127 | **135** (+11) | 89 | Done |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | muse‑inference 0.1.0rc7 | 161 | 162 | 163 | **167** | 151 | Done |
+| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | 162 | 167 | pending | - | - | Provisional (2/3) |
 | Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | - | No results yet |
@@ -21,13 +21,13 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | OpenAI Cloud | 113 | 117 | 115 | **120** (+3) | 86 | Done |
 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | OpenAI Cloud | 122 | 120 | 131 | **129** (+2) | 99 | Done |
-| [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | OpenAI Cloud | 140 | 145 | 138 | **140** (+2) | 123 | Done |
-| [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | OpenAI Cloud | 149 | 149 | 153 | **153** (+1) | 141 | Done |
-| [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | OpenAI Cloud | 156 | 149 | 153 | **155** (+1) | 144 | Done |
-| [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | 162 | 160 | 161 | **164** | 154 | Done |
-| [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | Anthropic Cloud | 153 | 161 | 158 | **159** (+4) | 146 | Done |
-| [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | Anthropic Cloud | 160 | 160 | 162 | **163** (+3) | 152 | Done |
-| [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.en.md) | Anthropic Cloud | 162 | 160 | 164 | **162** (+3) | 158 | Done |
+| [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | OpenAI Cloud | 140 | 145 | 139 | **140** (+2) | 124 | Done |
+| [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | OpenAI Cloud | 150 | 149 | 153 | **153** (+1) | 142 | Done |
+| [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | OpenAI Cloud | 156 | 150 | 153 | **155** (+1) | 145 | Done |
+| [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | 162 | 161 | 161 | **164** | 155 | Done |
+| [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | Anthropic Cloud | 154 | 161 | 159 | **160** (+4) | 147 | Done |
+| [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | Anthropic Cloud | 161 | 161 | 162 | **164** (+3) | 153 | Done |
+| [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.en.md) | Anthropic Cloud | 163 | 161 | 164 | **163** (+3) | 159 | Done |
 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | OpenAI Cloud | 164 | 168 | 164 | **168** | 159 | Done |
 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md) | Anthropic Cloud | 156 | 159 | 159 | **160** (+9) | 147 | Done |
 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | OpenAI Cloud | 161 | 166 | 164 | **163** | 160 | Done |

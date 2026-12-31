@@ -11,7 +11,7 @@
 | Overall rank | 19/24 |
 | Open-weight rank | — |
 | Majority passes | **153** (+1) / 170 |
-| Passed all 3 rounds | 141 |
+| Passed all 3 rounds | 142 |
 | Total time (3 rounds) | 1 h 9 min |
 | Mean / median per question | 8.2 s / 6.5 s |
 | Longest question | 50.3 s (L6-27) |
@@ -24,7 +24,7 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **149** | 1 | 20 | 0 | 23 min | 47,522 | — | — |
+| R1 | **150** | 1 | 19 | 0 | 23 min | 47,522 | — | — |
 | R2 | **149** | 1 | 20 | 0 | 22 min | 46,126 | — | — |
 | R3 | **153** | 0 | 17 | 0 | 24 min | 51,027 | — | — |
 
@@ -37,7 +37,7 @@ Format only means the content was checked against the answer key and is right. U
 | Coding | **60** | 60 | 60 | 60 | 59 | 59 | 27 min | 9.0 s | 44.6 ‡ |
 | Reasoning | **37** | 50 | 36 | 34 | 37 | 31 | 23 min | 9.4 s | 21.7 ‡ |
 | Summary | **29** (+1) | 30 | 29 | 29 | 29 | 28 | 7 min | 4.9 s | 18.5 ‡ |
-| Classification | **27** | 30 | 24 | 26 | 28 | 23 | 12 min | 7.7 s | 17.7 ‡ |
+| Classification | **27** | 30 | 25 | 26 | 28 | 24 | 12 min | 7.7 s | 17.7 ‡ |
 
 ## Scores by level
 
@@ -46,7 +46,7 @@ Format only means the content was checked against the answer key and is right. U
 | L1 | **18** | 18 | 18 | 18 | 18 | 18 | 2 min | 2.0 s | 14.1 ‡ |
 | L2 | **20** | 20 | 20 | 20 | 20 | 20 | 3 min | 3.0 s | 20.4 ‡ |
 | L3 | **24** | 24 | 24 | 24 | 24 | 24 | 6 min | 5.3 s | 29.7 ‡ |
-| L4 | **32** | 33 | 31 | 31 | 32 | 29 | 12 min | 7.2 s | 27.1 ‡ |
+| L4 | **32** | 33 | 32 | 31 | 32 | 30 | 12 min | 7.2 s | 27.1 ‡ |
 | L5 | **42** | 48 | 40 | 40 | 41 | 36 | 29 min | 11.9 s | 41.4 ‡ |
 | L6 | **17** (+1) | 27 | 16 | 16 | 18 | 14 | 18 min | 13.2 s | 30.1 ‡ |
 
@@ -184,7 +184,7 @@ Format only means the content was checked against the answer key and is right. U
 | L4-28 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-31 | Classification | ❌ | ✅ | ✅ | ✅ |
+| L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-32 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-33 | Classification | ✅ | ✅ | ✅ | ✅ |
 

@@ -8,10 +8,10 @@
 
 | Item | Value |
 | --- | --- |
-| Overall rank | 11/24 |
+| Overall rank | 10/24 |
 | Open-weight rank | 1/3 |
-| Majority passes | **166** / 170 |
-| Passed all 3 rounds | 150 |
+| Majority passes | **167** / 170 |
+| Passed all 3 rounds | 151 |
 | Total time (3 rounds) | 21 h 12 min |
 | Mean / median per question | 2 min 30 s / 46.4 s |
 | Longest question | 28 min 53 s (L6-12) |
@@ -24,8 +24,8 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **160** | 1 | 8 | 1 | 6 h 48 min | 1,648,471 | 19.6 GiB | 25.9 GiB |
-| R2 | **161** | 0 | 8 | 1 | 7 h 10 min | 1,711,103 | 19.6 GiB | 26.1 GiB |
+| R1 | **161** | 1 | 7 | 1 | 6 h 48 min | 1,648,471 | 19.6 GiB | 25.9 GiB |
+| R2 | **162** | 0 | 7 | 1 | 7 h 10 min | 1,711,103 | 19.6 GiB | 26.1 GiB |
 | R3 | **163** | 0 | 6 | 1 | 7 h 15 min | 1,754,352 | 19.6 GiB | 26.0 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
@@ -37,7 +37,7 @@ Format only means the content was checked against the answer key and is right. U
 | Coding | **60** | 60 | 58 | 58 | 58 | 54 | 8 h 52 min | 2 min 57 s | 65.0 ‡ |
 | Reasoning | **49** | 50 | 45 | 46 | 48 | 41 | 9 h 26 min | 3 min 46 s | 83.6 ‡ |
 | Summary | **29** | 30 | 30 | 29 | 29 | 29 | 51 min | 33.9 s | 86.3 ‡ |
-| Classification | **28** | 30 | 27 | 28 | 28 | 26 | 2 h 4 min | 1 min 23 s | 84.0 ‡ |
+| Classification | **29** | 30 | 28 | 29 | 28 | 27 | 2 h 4 min | 1 min 23 s | 84.0 ‡ |
 
 ## Scores by level
 
@@ -46,7 +46,7 @@ Format only means the content was checked against the answer key and is right. U
 | L1 | **18** | 18 | 18 | 18 | 18 | 18 | 7 min | 8.2 s | 104.0 ‡ |
 | L2 | **20** | 20 | 20 | 20 | 20 | 20 | 18 min | 18.4 s | 90.4 ‡ |
 | L3 | **24** | 24 | 23 | 23 | 24 | 22 | 39 min | 32.9 s | 84.8 ‡ |
-| L4 | **32** | 33 | 31 | 32 | 33 | 31 | 1 h 47 min | 1 min 5 s | 77.7 ‡ |
+| L4 | **33** | 33 | 32 | 33 | 33 | 32 | 1 h 47 min | 1 min 5 s | 77.7 ‡ |
 | L5 | **46** | 48 | 45 | 42 | 45 | 39 | 9 h 38 min | 4 min 1 s | 67.6 ‡ |
 | L6 | **26** | 27 | 23 | 26 | 23 | 20 | 8 h 42 min | 6 min 27 s | 65.1 ‡ |
 
@@ -204,7 +204,7 @@ python muse-inference serve --port 8096 --context 1000000 --concurrency 1 --pref
 | L4-28 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-31 | Classification | ❌ | ❌ | ✅ | ❌ |
+| L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-32 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-33 | Classification | ✅ | ✅ | ✅ | ✅ |
 

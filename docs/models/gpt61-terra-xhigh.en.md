@@ -8,10 +8,10 @@
 
 | Item | Value |
 | --- | --- |
-| Overall rank | 12/24 |
+| Overall rank | 13/24 |
 | Open-weight rank | — |
 | Majority passes | **164** / 170 |
-| Passed all 3 rounds | 154 |
+| Passed all 3 rounds | 155 |
 | Total time (3 rounds) | 2 h 5 min |
 | Mean / median per question | 14.6 s / 8.0 s |
 | Longest question | 2 min 16 s (L6-08) |
@@ -25,7 +25,7 @@
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | **162** | 0 | 8 | 0 | 42 min | 102,537 | — | — |
-| R2 | **160** | 0 | 10 | 0 | 41 min | 99,380 | — | — |
+| R2 | **161** | 0 | 9 | 0 | 41 min | 99,380 | — | — |
 | R3 | **161** | 0 | 9 | 0 | 42 min | 103,534 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
@@ -37,7 +37,7 @@ Format only means the content was checked against the answer key and is right. U
 | Coding | **60** | 60 | 60 | 60 | 59 | 59 | 42 min | 14.1 s | 46.0 ‡ |
 | Reasoning | **44** | 50 | 43 | 41 | 43 | 38 | 54 min | 21.7 s | 33.9 ‡ |
 | Summary | **30** | 30 | 30 | 30 | 30 | 30 | 11 min | 7.1 s | 14.9 ‡ |
-| Classification | **30** | 30 | 29 | 29 | 29 | 27 | 18 min | 11.7 s | 20.3 ‡ |
+| Classification | **30** | 30 | 29 | 30 | 29 | 28 | 18 min | 11.7 s | 20.3 ‡ |
 
 ## Scores by level
 
@@ -46,7 +46,7 @@ Format only means the content was checked against the answer key and is right. U
 | L1 | **18** | 18 | 18 | 18 | 18 | 18 | 3 min | 3.8 s | 12.4 ‡ |
 | L2 | **20** | 20 | 20 | 20 | 20 | 20 | 5 min | 5.2 s | 16.2 ‡ |
 | L3 | **24** | 24 | 24 | 24 | 24 | 24 | 9 min | 7.2 s | 29.4 ‡ |
-| L4 | **32** | 33 | 32 | 31 | 31 | 30 | 17 min | 10.1 s | 28.8 ‡ |
+| L4 | **32** | 33 | 32 | 32 | 31 | 31 | 17 min | 10.1 s | 28.8 ‡ |
 | L5 | **47** | 48 | 46 | 45 | 46 | 42 | 52 min | 21.7 s | 46.0 ‡ |
 | L6 | **23** | 27 | 22 | 22 | 22 | 20 | 39 min | 28.5 s | 45.2 ‡ |
 
@@ -184,7 +184,7 @@ Format only means the content was checked against the answer key and is right. U
 | L4-28 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-31 | Classification | ✅ | ❌ | ✅ | ✅ |
+| L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-32 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-33 | Classification | ✅ | ✅ | ✅ | ✅ |
 

@@ -21,7 +21,7 @@
 - **Summary:** pick only confirmed facts from conversations or records and fill the given fields.
 - **Classification:** apply prioritized rules in order.
 
-Reasoning, summary, and classification answers must match the expected JSON in value, type, and array order.
+Reasoning, summary, and classification answers must match the expected JSON in value, type, and array order. Classification question L4-31 could be read in two ways, so both answers are accepted; all configurations were rescored this way on 2026-12-31.
 
 ## What is a majority pass?
 

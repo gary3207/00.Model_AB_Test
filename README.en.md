@@ -4,7 +4,7 @@
 
 How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and a question counts when it passes at least 2 of them. Only configurations that finished all 3 rounds are ranked: 3/9 local and 21/21 cloud so far.
 
-- **Best open-weight model:** [Muse Glimmer 1.5 + DFlash (muse-inference)](docs/models/glimmer-muse.en.md), 166 of 170 passed
+- **Best open-weight model:** [Muse Glimmer 1.5 + DFlash (muse-inference)](docs/models/glimmer-muse.en.md), 167 of 170 passed
 - **Best overall (cloud included):** [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md), 170 of 170 passed
 
 Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
@@ -15,9 +15,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | 60 | 49 | 29 | 28 | **166** | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 26 (+1) | **135** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+4) | 23 (+1) | **134** (+11) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | 60 | 49 | 29 | 29 | **167** | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | 52 (+1) | 28 (+8) | 29 | 27 (+1) | **136** (+10) | 10 h 24 min | 275.9 | 38.5 GiB<br>(7.5%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | 52 (+1) | 33 (+5) | 26 (+4) | 24 (+1) | **135** (+11) | 32 h 0 min | 95.3 | 51.7 GiB<br>(10.1%) |
 
 → [Overall details: Open Weight](docs/open-weight.en.md)
 
@@ -111,9 +111,9 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | **28** | 2 h 4 min | 84.0 ‡ | 19.6 GiB (3.8%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **26** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **23** (+1) | 2 h 34 min | 95.9 | 51.7 GiB (10.1%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | **29** | 2 h 4 min | 84.0 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | **27** (+1) | 52 min | 253.2 | 38.5 GiB (7.5%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | **24** (+1) | 2 h 34 min | 95.9 | 51.7 GiB (10.1%) |
 
 → [Classification details: Open Weight](docs/classification.en.md#open-weight-rankings)
 

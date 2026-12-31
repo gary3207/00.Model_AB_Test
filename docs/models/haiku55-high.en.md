@@ -8,10 +8,10 @@
 
 | Item | Value |
 | --- | --- |
-| Overall rank | 13/24 |
+| Overall rank | 12/24 |
 | Open-weight rank | — |
-| Majority passes | **163** (+3) / 170 |
-| Passed all 3 rounds | 152 |
+| Majority passes | **164** (+3) / 170 |
+| Passed all 3 rounds | 153 |
 | Total time (3 rounds) | 4 h 37 min |
 | Mean / median per question | 32.6 s / 9.0 s |
 | Longest question | 9 min 0 s (L6-12) |
@@ -24,8 +24,8 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **160** | 3 | 5 | 2 | 1 h 31 min | 1,303,917 | — | — |
-| R2 | **160** | 3 | 4 | 3 | 1 h 38 min | 1,418,652 | — | — |
+| R1 | **161** | 3 | 4 | 2 | 1 h 31 min | 1,303,917 | — | — |
+| R2 | **161** | 3 | 3 | 3 | 1 h 38 min | 1,418,652 | — | — |
 | R3 | **162** | 3 | 3 | 2 | 1 h 28 min | 1,253,999 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
@@ -37,7 +37,7 @@ Format only means the content was checked against the answer key and is right. U
 | Coding | **60** | 60 | 60 | 58 | 60 | 58 | 44 min | 14.5 s | 227.1 ‡ |
 | Reasoning | **45** (+3) | 50 | 46 | 44 | 44 | 42 | 3 h 11 min | 1 min 16 s | 219.0 ‡ |
 | Summary | **29** | 30 | 28 | 30 | 29 | 28 | 11 min | 7.7 s | 190.4 ‡ |
-| Classification | **29** | 30 | 26 | 28 | 29 | 24 | 31 min | 20.7 s | 207.3 ‡ |
+| Classification | **30** | 30 | 27 | 29 | 29 | 25 | 31 min | 20.7 s | 207.3 ‡ |
 
 ## Scores by level
 
@@ -46,7 +46,7 @@ Format only means the content was checked against the answer key and is right. U
 | L1 | **18** | 18 | 18 | 18 | 18 | 18 | 2 min | 2.1 s | 113.2 ‡ |
 | L2 | **20** | 20 | 20 | 19 | 20 | 19 | 3 min | 3.5 s | 180.9 ‡ |
 | L3 | **24** | 24 | 24 | 24 | 24 | 24 | 8 min | 6.3 s | 216.5 ‡ |
-| L4 | **30** (+2) | 33 | 30 | 31 | 31 | 29 | 18 min | 10.9 s | 211.6 ‡ |
+| L4 | **31** (+2) | 33 | 31 | 32 | 31 | 30 | 18 min | 10.9 s | 211.6 ‡ |
 | L5 | **47** (+1) | 48 | 47 | 43 | 45 | 41 | 2 h 5 min | 52.1 s | 228.5 ‡ |
 | L6 | **24** | 27 | 21 | 25 | 24 | 21 | 2 h 1 min | 1 min 30 s | 234.5 ‡ |
 
@@ -184,7 +184,7 @@ Format only means the content was checked against the answer key and is right. U
 | L4-28 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-31 | Classification | ❌ | ❌ | ✅ | ❌ |
+| L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-32 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-33 | Classification | ✅ | ✅ | ✅ | ✅ |
 
