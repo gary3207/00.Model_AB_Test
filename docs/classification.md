@@ -113,8 +113,8 @@
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | medium | **27** | 25 | 26 | 28 | 24 | 0 | 11 | 0 |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | xhigh | **26** (+1) | 21 | 27 | 23 | 17 | 2 | 17 | 0 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **24** (+1) | 25 | 18 | 26 | 16 | 3 | 18 | 0 |
-| 22 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | high | **22** (+2) | 20 | 19 | 21 | 13 | 5 | 25 | 0 |
-| 23 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | xhigh | **22** (+2) | 24 | 23 | 22 | 18 | 5 | 16 | 0 |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | xhigh | **22** (+3) | 21 | 21 | 23 | 16 | 7 | 18 | 0 |
+| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | high | **22** (+2) | 20 | 19 | 21 | 13 | 5 | 25 | 0 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | medium | **16** (+2) | 17 | 15 | 18 | 11 | 4 | 36 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
@@ -144,8 +144,8 @@
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 12⁠분 | 4⁠분 | 3⁠분 | 5⁠분 | 7.7⁠초 | 7.0⁠초 | 50.3⁠초<br>(L6-27) | 17.7 ‡ |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 48⁠분 | 14⁠분 | 16⁠분 | 17⁠분 | 31.8⁠초 | 14.3⁠초 | 7⁠분 27⁠초<br>(L6-27) | 252.1 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 2⁠시⁠간 34⁠분 | 52⁠분 | 56⁠분 | 46⁠분 | 1⁠분 43⁠초 | 35.3⁠초 | 19⁠분 14⁠초<br>(L6-27) | 95.9 |
-| 22 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 28⁠분 | 10⁠분 | 9⁠분 | 9⁠분 | 18.4⁠초 | 12.0⁠초 | 2⁠분 27⁠초<br>(L6-27) | 31.0 ‡ |
-| 23 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 53⁠분 | 18⁠분 | 19⁠분 | 16⁠분 | 35.4⁠초 | 14.1⁠초 | 8⁠분 26⁠초<br>(L6-27) | 35.4 ‡ |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 52⁠분 | 14⁠분 | 17⁠분 | 21⁠분 | 34.8⁠초 | 14.5⁠초 | 6⁠분 38⁠초<br>(L6-26) | 31.5 ‡ |
+| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 28⁠분 | 10⁠분 | 9⁠분 | 9⁠분 | 18.4⁠초 | 12.0⁠초 | 2⁠분 27⁠초<br>(L6-27) | 31.0 ‡ |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 11.9⁠초 | 10.2⁠초 | 31.1⁠초<br>(L6-23) | 30.0 ‡ |
 
 ### 출력 토큰
@@ -173,8 +173,8 @@
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 16,675 | 185 | 93 | 2,625 |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 777,545 | 8,639 | 3,438 | 161,012 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 847,886 | 9,421 | 3,384 | 101,744 |
-| 22 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 64,086 | 712 | 362 | 7,938 |
-| 23 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 150,121 | 1,668 | 430 | 27,662 |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 140,821 | 1,565 | 460 | 21,935 |
+| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 64,086 | 712 | 362 | 7,938 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 37,418 | 416 | 306 | 1,413 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
@@ -206,8 +206,8 @@
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 3 | 3 | 3 | 7 | 7 | 4 | 27 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 5 (+1) | 7 | 5 | 26 (+1) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 2 (+1) | 1 | 2 | 7 | 7 | 5 | 24 (+1) |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 4 (+2) | 5 (+1) | 4 | 22 (+3) |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 5 (+1) | 5 (+1) | 3 | 22 (+2) |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 3 | 3 | 3 | 6 | 3 (+2) | 4 | 22 (+2) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 3 (+1) | 4 (+1) | 1 | 16 (+2) |
 
 ### 난이도별 만장일치 통과 (3/3)
@@ -237,8 +237,8 @@
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 3 | 3 | 3 | 7 | 6 | 2 | 24 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 2 | 2 | 3 | 3 | 5 | 2 | 17 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 2 | 1 | 1 | 6 | 4 | 2 | 16 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 4 | 3 | 1 | 16 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 3 | 2 | 0 | 13 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 3 | 3 | 3 | 4 | 2 | 3 | 18 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 2 | 1 | 0 | 11 |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다.

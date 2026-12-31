@@ -112,8 +112,8 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **37** (+1) | 35 | 34 | 37 | 25 | 1 | 43 | 0 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | medium | **37** | 36 | 34 | 37 | 31 | 0 | 43 | 0 |
 | 20 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | high | **37** | 39 | 35 | 36 | 32 | 0 | 40 | 0 |
-| 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **34** | 32 | 37 | 33 | 25 | 1 | 47 | 0 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **33** (+5) | 32 | 33 | 31 | 20 | 17 | 36 | 1 |
+| 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **33** (+5) | 32 | 33 | 31 | 20 | 17 | 36 | 1 |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **33** | 33 | 36 | 34 | 25 | 0 | 47 | 0 |
 | 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | high | **28** | 27 | 26 | 30 | 21 | 0 | 67 | 0 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | medium | **27** | 22 | 25 | 27 | 15 | 0 | 76 | 0 |
 
@@ -143,8 +143,8 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4 h 50 min | 1 h 37 min | 1 h 40 min | 1 h 34 min | 1 min 56 s | 20.0 s | 15 min 1 s<br>(L6-12) | 254.3 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 23 min | 8 min | 7 min | 8 min | 9.4 s | 7.9 s | 46.3 s<br>(L5-40) | 21.7 ‡ |
 | 20 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 33 min | 11 min | 11 min | 10 min | 13.2 s | 9.5 s | 1 min 18 s<br>(L5-39) | 29.0 ‡ |
-| 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 4 h 49 min | 1 h 37 min | 1 h 52 min | 1 h 20 min | 1 min 56 s | 24.7 s | 14 min 10 s<br>(L5-33) | 44.7 ‡ |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 13 h 8 min | 3 h 50 min | 4 h 46 min | 4 h 32 min | 5 min 15 s | 1 min 9 s | 45 min 12 s<br>(L6-10) | 95.0 |
+| 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 13 h 8 min | 3 h 50 min | 4 h 46 min | 4 h 32 min | 5 min 15 s | 1 min 9 s | 45 min 12 s<br>(L6-10) | 95.0 |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 4 h 33 min | 1 h 33 min | 1 h 33 min | 1 h 27 min | 1 min 49 s | 24.1 s | 13 min 38 s<br>(L5-33) | 44.7 ‡ |
 | 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 1 h 13 min | 25 min | 24 min | 23 min | 29.2 s | 19.9 s | 1 min 53 s<br>(L5-39) | 43.2 ‡ |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 41 min | 13 min | 13 min | 14 min | 16.3 s | 16.4 s | 40.7 s<br>(L5-14) | 40.1 ‡ |
 
@@ -172,8 +172,8 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4,335,424 | 28,903 | 5,345 | 209,143 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 43,157 | 288 | 158 | 2,330 |
 | 20 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 70,939 | 473 | 232 | 3,779 |
-| 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 926,931 | 6,180 | 1,035 | 47,059 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 4,173,385 | 27,823 | 6,593 | 215,860 |
+| 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 4,173,385 | 27,823 | 6,593 | 215,860 |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 859,303 | 5,729 | 1,020 | 45,270 |
 | 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 205,241 | 1,368 | 755 | 6,082 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 101,674 | 678 | 652 | 1,981 |
 
@@ -205,8 +205,8 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 (+1) | 9 | 2 | 37 (+1) |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 5 | 6 | 8 | 9 | 9 | 0 | 37 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 5 | 6 | 7 | 9 | 9 | 1 | 37 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 5 | 6 | 7 | 8 | 6 | 2 | 34 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 5 | 6 | 8 | 6 (+3) | 8 (+1) | 0 (+1) | 33 (+5) |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 | 7 | 0 | 33 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 7 | 3 | 0 | 28 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 5 | 5 | 7 | 8 | 2 | 0 | 27 |
 
@@ -236,8 +236,8 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 4 | 3 | 5 | 7 | 1 | 25 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 5 | 6 | 8 | 7 | 5 | 0 | 31 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 5 | 6 | 6 | 8 | 7 | 0 | 32 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 4 | 5 | 5 | 7 | 4 | 0 | 25 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 4 | 4 | 4 | 3 | 5 | 0 | 20 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 5 | 5 | 8 | 2 | 0 | 25 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 3 | 5 | 2 | 0 | 21 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 5 | 3 | 3 | 4 | 0 | 0 | 15 |
 
