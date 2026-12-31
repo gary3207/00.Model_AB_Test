@@ -105,7 +105,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 11 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **60** | 60 | 58 | 60 | 58 | 0 | 2 | 0 |
 | 12 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | high | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 13 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | xhigh | **60** | 60 | 60 | 59 | 59 | 0 | 1 | 0 |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | xhigh | **60** | 59 | 60 | 60 | 59 | 0 | 1 | 0 |
+| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **60** | 59 | 60 | 60 | 59 | 0 | 1 | 0 |
 | 15 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | xhigh | **60** | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **60** | 58 | 58 | 58 | 54 | 0 | 3 | 3 |
 | 17 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | xhigh | **59** (+1) | 58 | 58 | 56 | 54 | 8 | 0 | 0 |
@@ -136,7 +136,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 11 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 44 min | 14 min | 15 min | 15 min | 14.5 s | 11.1 s | 1 min 48 s<br>(L6-06) | 227.1 ‡ |
 | 12 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 52 min | 17 min | 17 min | 18 min | 17.3 s | 9.2 s | 3 min 3 s<br>(L5-28) | 31.3 ‡ |
 | 13 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 1 h 1 min | 19 min | 20 min | 22 min | 20.3 s | 9.7 s | 1 min 48 s<br>(L6-04) | 43.4 ‡ |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 1 h 21 min | 26 min | 29 min | 26 min | 27.1 s | 16.3 s | 4 min 50 s<br>(L6-06) | 222.9 ‡ |
+| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 1 h 21 min | 26 min | 29 min | 26 min | 27.1 s | 16.3 s | 4 min 50 s<br>(L6-06) | 222.9 ‡ |
 | 15 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 1 h 23 min | 26 min | 28 min | 29 min | 27.7 s | 13.0 s | 4 min 56 s<br>(L5-01) | 33.6 ‡ |
 | 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 8 h 52 min | 2 h 52 min | 2 h 56 min | 3 h 4 min | 2 min 57 s | 1 min 23 s | 16 min 8 s<br>(L6-03) | 65.0 ‡ |
 | 17 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 32 min | 11 min | 10 min | 11 min | 10.7 s | 8.1 s | 42.0 s<br>(L6-06) | 146.3 ‡ |
@@ -165,7 +165,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 11 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 594,427 | 3,302 | 2,492 | 25,162 |
 | 12 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 103,799 | 577 | 286 | 3,766 |
 | 13 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 168,735 | 937 | 370 | 5,338 |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 1,100,982 | 6,117 | 3,664 | 68,720 |
+| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 1,100,982 | 6,117 | 3,664 | 68,720 |
 | 15 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 171,165 | 951 | 396 | 7,663 |
 | 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1,922,084 | 10,678 | 5,457 | 56,001 |
 | 17 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 282,258 | 1,568 | 1,179 | 6,550 |
@@ -198,7 +198,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 7 | 8 | 10 | 9 | 18 (+1) | 7 | 59 (+1) |
@@ -229,7 +229,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 17 | 7 | 58 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
-| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 6 | 59 |
+| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 6 | 59 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md) | 7 | 8 | 10 | 9 | 16 | 4 | 54 |
