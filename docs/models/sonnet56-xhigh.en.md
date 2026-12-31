@@ -2,12 +2,13 @@
 
 # Claude Sonnet 5.6 (xhigh)
 
-[← Home](../../README.en.md) · [Open-weight rankings](../open-weight.en.md) · [Overall rankings (cloud included)](../overall.en.md) · [Coding rankings](../coding.en.md) · [Reasoning rankings](../reasoning.en.md) · [Summary rankings](../summary.en.md) · [Classification rankings](../classification.en.md) · [Model details](../models.en.md) · [Difficulty, speed and memory](../performance.en.md) · [v4.2 scores by round](../../ROUND_RESULTS.en.md) · [Benchmark and method](../method.en.md)
+[← Home](../../README.en.md) · [Open-weight rankings](../open-weight.en.md) · [Overall rankings (cloud included)](../overall.en.md) · [Coding rankings](../coding.en.md) · [Reasoning rankings](../reasoning.en.md) · [Summary rankings](../summary.en.md) · [Classification rankings](../classification.en.md) · [Model details](../models.en.md) · [Difficulty, speed and memory](../performance.en.md) · [v4.3 scores by round](../../ROUND_RESULTS.en.md) · [Benchmark and method](../method.en.md)
 
 ## At a glance
 
 | Item | Value |
 | --- | --- |
+| Paper | v4.2 |
 | Overall rank | 3/24 |
 | Open-weight rank | — |
 | Majority passes | **169** (+1) / 170 |
@@ -26,7 +27,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | R1 | **168** | 2 | 0 | 0 | 42 min | 391,455 | — | — |
 | R2 | **168** | 2 | 0 | 0 | 42 min | 387,193 | — | — |
-| R3 | **166** | 3 | 1 | 0 | 44 min | 369,831 | — | — |
+| R3 | **166** | 4 | 0 | 0 | 44 min | 369,831 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -222,7 +223,7 @@ Format only means the content was checked against the answer key and is right. U
 | L5-25 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-26 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-27 | Coding | ✅ | ✅ | 🔶 | ✅ |
-| L5-28 | Coding | ✅ | ✅ | ❌ | ✅ |
+| L5-28 | Coding | ✅ | ✅ | 🔶 | ✅ |
 | L5-29 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L5-30 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L5-31 | Reasoning | ✅ | ✅ | ✅ | ✅ |

@@ -2,12 +2,13 @@
 
 # Claude Opus 5.6 (high)
 
-[← 메인](../../README.md) · [Open Weight 순위](../open-weight.md) · [전체 순위 (클라우드 포함)](../overall.md) · [코딩 순위](../coding.md) · [추론 순위](../reasoning.md) · [요약 순위](../summary.md) · [분류 순위](../classification.md) · [모델별 상세](../models.md) · [난이도·속도·메모리](../performance.md) · [v4.2 회차별 점수](../../ROUND_RESULTS.md) · [시험 내용과 측정 방법](../method.md)
+[← 메인](../../README.md) · [Open Weight 순위](../open-weight.md) · [전체 순위 (클라우드 포함)](../overall.md) · [코딩 순위](../coding.md) · [추론 순위](../reasoning.md) · [요약 순위](../summary.md) · [분류 순위](../classification.md) · [모델별 상세](../models.md) · [난이도·속도·메모리](../performance.md) · [v4.3 회차별 점수](../../ROUND_RESULTS.md) · [시험 내용과 측정 방법](../method.md)
 
 ## 요약
 
 | 항⁠목 | 값 |
 | --- | --- |
+| 시⁠험⁠지 | v4.2 |
 | 전⁠체 순⁠위 | 4/24 |
 | Open Weight 순⁠위 | — |
 | 다⁠수⁠결 통⁠과 | **169** / 170 |

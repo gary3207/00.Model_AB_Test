@@ -1,16 +1,18 @@
 [한국어](ROUND_RESULTS.md) · English
 
-# v4.2 scores by round
+# v4.3 scores by round
 
-[← Home](README.en.md) · [Open-weight rankings](docs/open-weight.en.md) · [Overall rankings (cloud included)](docs/overall.en.md) · [Coding rankings](docs/coding.en.md) · [Reasoning rankings](docs/reasoning.en.md) · [Summary rankings](docs/summary.en.md) · [Classification rankings](docs/classification.en.md) · [Model details](docs/models.en.md) · [Difficulty, speed and memory](docs/performance.en.md) · **v4.2 scores by round** · [Benchmark and method](docs/method.en.md)
+[← Home](README.en.md) · [Open-weight rankings](docs/open-weight.en.md) · [Overall rankings (cloud included)](docs/overall.en.md) · [Coding rankings](docs/coding.en.md) · [Reasoning rankings](docs/reasoning.en.md) · [Summary rankings](docs/summary.en.md) · [Classification rankings](docs/classification.en.md) · [Model details](docs/models.en.md) · [Difficulty, speed and memory](docs/performance.en.md) · **v4.3 scores by round** · [Benchmark and method](docs/method.en.md)
 
 Passes for rounds where all 170 questions were answered and graded. 74 of 90 rounds are done.
 
 Single-round scores are provisional and the order is not a ranking. Majority counts questions passed in at least 2 of 3 rounds, unanimous those passed in all 3 ([explained](#what-is-a-majority-pass)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
 
+Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and keep their v4.2 results for the 111 unchanged questions. Unmarked configurations show v4.2 scores, so conditions differ slightly.
+
 | Configuration | Engine | R1 | R2 | R3 | Majority | Unanimous (3/3) | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md) | Splash 1.8.1 | 128 | 131 | 131 | **136** (+10) | 95 | Done |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | 128 | 139 | 137 | **144** (+3) | 99 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md) | llama.cpp b13146 | 133 | 125 | 127 | **135** (+11) | 89 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md) | muse‑inference 0.1.0rc7 | 161 | 162 | 163 | **167** | 151 | Done |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | 162 | 167 | pending | - | - | Provisional (2/3) |
@@ -19,13 +21,13 @@ Single-round scores are provisional and the order is not a ranking. Majority cou
 | Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | - | No results yet |
 | Mistral 5 Flash | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | pending | pending | pending | - | - | No results yet |
-| [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md) | OpenAI Cloud | 113 | 117 | 115 | **120** (+3) | 86 | Done |
-| [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md) | OpenAI Cloud | 122 | 120 | 131 | **129** (+2) | 99 | Done |
+| [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 113 | 118 | 118 | **122** (+2) | 87 | Done |
+| [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 124 | 122 | 132 | **132** (+2) | 102 | Done |
 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md) | OpenAI Cloud | 140 | 145 | 139 | **140** (+2) | 124 | Done |
 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md) | OpenAI Cloud | 150 | 149 | 153 | **153** (+1) | 142 | Done |
 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | OpenAI Cloud | 156 | 150 | 153 | **155** (+1) | 145 | Done |
 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | 162 | 161 | 161 | **164** | 155 | Done |
-| [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md) | Anthropic Cloud | 154 | 161 | 159 | **160** (+4) | 147 | Done |
+| [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 162 | 163 | 158 | **165** (+1) | 149 | Done |
 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md) | Anthropic Cloud | 161 | 161 | 162 | **164** (+3) | 153 | Done |
 | [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.en.md) | Anthropic Cloud | 163 | 161 | 164 | **163** (+3) | 159 | Done |
 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | OpenAI Cloud | 164 | 168 | 164 | **168** | 159 | Done |

@@ -2,9 +2,11 @@
 
 # Summary rankings
 
-[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · [Reasoning rankings](reasoning.en.md) · **Summary rankings** · [Classification rankings](classification.en.md) · [Model details](models.en.md) · [Difficulty, speed and memory](performance.en.md) · [v4.2 scores by round](../ROUND_RESULTS.en.md) · [Benchmark and method](method.en.md)
+[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · [Reasoning rankings](reasoning.en.md) · **Summary rankings** · [Classification rankings](classification.en.md) · [Model details](models.en.md) · [Difficulty, speed and memory](performance.en.md) · [v4.3 scores by round](../ROUND_RESULTS.en.md) · [Benchmark and method](method.en.md)
 
-Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed. Scores, times, and tokens on this page cover only this area.
+Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
+
+Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and keep their v4.2 results for the 111 unchanged questions. Unmarked configurations show v4.2 scores, so conditions differ slightly. Scores, times, and tokens on this page cover only this area.
 
 ## Open-weight rankings
 
@@ -12,7 +14,7 @@ Ranked by **majority passes → correct answers in the wrong format → shorter 
 
 | Rank | Configuration | Effort | Passed / 30 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
 | 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **29** | 30 | 29 | 29 | 29 | 0 | 2 | 0 |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+4) | 27 | 27 | 23 | 21 | 7 | 6 | 0 |
 
@@ -22,7 +24,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 26 min | 6 min | 9 min | 10 min | 17.2 s | 10.4 s | 1 min 33 s<br>(L6-14) | 266.9 |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 26 min | 6 min | 9 min | 10 min | 17.2 s | 10.4 s | 1 min 33 s<br>(L6-14) | 266.9 |
 | 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 51 min | 17 min | 18 min | 16 min | 33.9 s | 24.3 s | 2 min 0 s<br>(L6-20) | 86.3 ‡ |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1 h 12 min | 21 min | 24 min | 27 min | 47.9 s | 30.6 s | 5 min 20 s<br>(L6-20) | 95.9 |
 
@@ -30,7 +32,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 387,561 | 4,306 | 2,796 | 23,994 |
+| 🥇 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 387,561 | 4,306 | 2,796 | 23,994 |
 | 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 228,970 | 2,544 | 1,946 | 7,091 |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 411,277 | 4,570 | 2,922 | 30,243 |
 
@@ -40,7 +42,7 @@ Reasoning tokens are included. Tokenizers differ, so token counts do not map dir
 
 | Configuration | Peak server RSS | R1 RSS | R2 RSS | R3 RSS | Peak system wired |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 19.6 GiB (3.8%) | 19.6 | 19.6 | 19.6 | 26.1 GiB (5.1%) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.3 | 42.5 GiB (8.3%) |
 
@@ -50,7 +52,7 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 
 | Configuration | Quantization | Engine | Effort | Context | Output cap | KV cache | LoRA | DFlash | Memory limit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | on | on | 72G |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | on | on | 72G |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | INT4 | muse‑inference 0.1.0rc7 | xhigh | 1,000,000 | 393,216 | q4_gs32_zpf16 | — | on | — |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | engine default | on | — | — |
 
@@ -58,7 +60,7 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 
 | Configuration | temperature | top_p | top_k | min_p | presence_penalty | repeat_penalty | seed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1.0 | 0.95 | 64 | 0 | 0 | 1.0 | 42/43/44 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 
@@ -70,7 +72,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 (+1) | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+4) |
 
@@ -80,7 +82,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 2 | 2 | 6 | 5 | 3 | 21 |
 
@@ -106,14 +108,14 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | medium | **29** (+1) | 29 | 29 | 29 | 28 | 2 | 1 | 0 |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | high | **29** (+1) | 29 | 29 | 29 | 29 | 3 | 0 | 0 |
 | 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | high | **29** | 28 | 30 | 29 | 28 | 1 | 2 | 0 |
-| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | medium | **29** | 27 | 28 | 27 | 23 | 0 | 8 | 0 |
-| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
+| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | medium | **29** | 27 | 28 | 27 | 23 | 0 | 8 | 0 |
+| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **29** | 24 | 27 | 29 | 21 | 4 | 6 | 0 |
 | 19 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **29** | 30 | 29 | 29 | 29 | 0 | 2 | 0 |
-| 20 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | medium | **28** (+1) | 28 | 28 | 29 | 28 | 1 | 4 | 0 |
+| 20 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | medium | **28** (+1) | 28 | 28 | 29 | 28 | 1 | 4 | 0 |
 | 21 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | xhigh | **28** (+1) | 29 | 27 | 29 | 27 | 2 | 3 | 0 |
 | 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | xhigh | **27** | 28 | 28 | 27 | 26 | 0 | 7 | 0 |
 | 23 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **26** (+4) | 27 | 27 | 23 | 21 | 7 | 6 | 0 |
-| 24 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
+| 24 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | high | **25** | 26 | 24 | 25 | 23 | 0 | 15 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -137,14 +139,14 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 7 min | 2 min | 2 min | 2 min | 4.9 s | 5.2 s | 10.9 s<br>(L6-14) | 18.5 ‡ |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 8 min | 3 min | 3 min | 3 min | 5.5 s | 5.7 s | 10.3 s<br>(L6-19) | 16.5 ‡ |
 | 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 11 min | 4 min | 4 min | 4 min | 7.7 s | 5.7 s | 21.4 s<br>(L6-14) | 190.4 ‡ |
-| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 15 min | 5 min | 5 min | 5 min | 9.9 s | 9.4 s | 28.6 s<br>(L6-19) | 24.7 ‡ |
-| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 26 min | 6 min | 9 min | 10 min | 17.2 s | 10.4 s | 1 min 33 s<br>(L6-14) | 266.9 |
+| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 15 min | 5 min | 5 min | 5 min | 9.9 s | 9.4 s | 28.6 s<br>(L6-19) | 24.7 ‡ |
+| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 26 min | 6 min | 9 min | 10 min | 17.2 s | 10.4 s | 1 min 33 s<br>(L6-14) | 266.9 |
 | 19 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 51 min | 17 min | 18 min | 16 min | 33.9 s | 24.3 s | 2 min 0 s<br>(L6-20) | 86.3 ‡ |
-| 20 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 10 min | 3 min | 3 min | 3 min | 6.7 s | 5.7 s | 17.0 s<br>(L6-19) | 166.8 ‡ |
+| 20 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 10 min | 3 min | 3 min | 3 min | 6.7 s | 5.7 s | 17.0 s<br>(L6-19) | 166.8 ‡ |
 | 21 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 18 min | 6 min | 6 min | 6 min | 12.2 s | 8.3 s | 38.0 s<br>(L6-20) | 189.7 ‡ |
 | 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 22 min | 7 min | 7 min | 8 min | 14.4 s | 11.4 s | 48.7 s<br>(L6-20) | 27.1 ‡ |
 | 23 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1 h 12 min | 21 min | 24 min | 27 min | 47.9 s | 30.6 s | 5 min 20 s<br>(L6-20) | 95.9 |
-| 24 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 17 min | 5 min | 6 min | 6 min | 11.4 s | 9.6 s | 38.9 s<br>(L6-19) | 25.3 ‡ |
+| 24 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 17 min | 5 min | 6 min | 6 min | 11.4 s | 9.6 s | 38.9 s<br>(L6-19) | 25.3 ‡ |
 
 ### Output tokens
 
@@ -166,14 +168,14 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 14 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 7,752 | 86 | 65 | 381 |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 8,580 | 95 | 77 | 375 |
 | 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 140,378 | 1,560 | 1,108 | 5,037 |
-| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 26,529 | 295 | 212 | 1,253 |
-| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 387,561 | 4,306 | 2,796 | 23,994 |
+| 17 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 26,529 | 295 | 212 | 1,253 |
+| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 387,561 | 4,306 | 2,796 | 23,994 |
 | 19 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 228,970 | 2,544 | 1,946 | 7,091 |
-| 20 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 110,079 | 1,223 | 947 | 3,736 |
+| 20 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 110,079 | 1,223 | 947 | 3,736 |
 | 21 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 223,109 | 2,479 | 1,576 | 8,146 |
 | 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 44,012 | 489 | 327 | 2,614 |
 | 23 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 411,277 | 4,570 | 2,922 | 30,243 |
-| 24 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 30,609 | 340 | 234 | 1,999 |
+| 24 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 30,609 | 340 | 234 | 1,999 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -199,14 +201,14 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 6 (+1) | 29 (+1) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 3 | 3 | 3 | 7 | 7 | 6 (+1) | 29 (+1) |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 5 (+1) | 28 (+1) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 3 | 3 | 3 | 7 | 6 | 5 | 27 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 3 | 2 (+1) | 6 (+1) | 6 (+1) | 6 (+1) | 26 (+4) |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 3 | 3 | 3 | 7 | 5 | 4 | 25 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 5 | 4 | 25 |
 
 ### Unanimous passes by level (3/3)
 
@@ -230,13 +232,13 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md) | 3 | 3 | 3 | 7 | 3 | 4 | 23 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md) | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 3 | 4 | 23 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 3 | 3 | 1 | 7 | 5 | 2 | 21 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 4 | 27 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md) | 3 | 3 | 3 | 7 | 6 | 4 | 26 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 3 | 2 | 2 | 6 | 5 | 3 | 21 |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md) | 3 | 3 | 3 | 7 | 4 | 3 | 23 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 4 | 3 | 23 |
 
 Time is the sum of response times over 3 rounds; tok/s is the median per-question generation speed. ‡ divides output tokens by total response time, so it includes queueing and network time for cloud models and prompt processing for muse-inference and is not directly comparable with the other local configurations. Memory is the peak RSS of the server process and its share of 512 GiB.

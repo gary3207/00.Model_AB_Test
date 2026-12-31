@@ -2,13 +2,15 @@
 
 # 모델별 상세
 
-[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · [코딩 순위](coding.md) · [추론 순위](reasoning.md) · [요약 순위](summary.md) · [분류 순위](classification.md) · **모델별 상세** · [난이도·속도·메모리](performance.md) · [v4.2 회차별 점수](../ROUND_RESULTS.md) · [시험 내용과 측정 방법](method.md)
+[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · [코딩 순위](coding.md) · [추론 순위](reasoning.md) · [요약 순위](summary.md) · [분류 순위](classification.md) · **모델별 상세** · [난이도·속도·메모리](performance.md) · [v4.3 회차별 점수](../ROUND_RESULTS.md) · [시험 내용과 측정 방법](method.md)
 
 3회를 마친 구성은 이름을 누르면 상세 페이지로 이동합니다.
 
+이름 아래 **v4.3** 표시가 있는 구성은 v4.3에서 문구가 바뀐 59문항을 새로 풀고, 문구가 같은 111문항은 v4.2 결과를 그대로 쓴 점수입니다. 표시가 없는 구성은 v4.2 점수라 조건이 조금 다릅니다.
+
 | 구⁠성 | 엔⁠진 | 추⁠론 강⁠도 | 통⁠과 / 170 | 전⁠체 순⁠위 | 상⁠태 |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | Splash 1.8.1 | xhigh | **136** (+10) | 21 | 3⁠회 완⁠료 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **144** (+3) | 20 | 3⁠회 완⁠료 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | llama.cpp b13146 | xhigh | **135** (+11) | 22 | 3⁠회 완⁠료 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | muse‑inference 0.1.0rc7 | xhigh | **167** | 10 | 3⁠회 완⁠료 |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | 잠⁠정 (2/3⁠회⁠) |
@@ -17,18 +19,18 @@
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | 결⁠과 없⁠음 |
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | OpenAI Cloud | medium | **120** (+3) | 24 | 3⁠회 완⁠료 |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | OpenAI Cloud | high | **129** (+2) | 23 | 3⁠회 완⁠료 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | OpenAI Cloud | xhigh | **140** (+2) | 20 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **122** (+2) | 24 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **132** (+2) | 23 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | OpenAI Cloud | xhigh | **140** (+2) | 21 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | OpenAI Cloud | medium | **153** (+1) | 19 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | OpenAI Cloud | high | **155** (+1) | 18 | 3⁠회 완⁠료 |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | OpenAI Cloud | xhigh | **164** | 13 | 3⁠회 완⁠료 |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | Anthropic Cloud | medium | **160** (+4) | 17 | 3⁠회 완⁠료 |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.md) | Anthropic Cloud | high | **164** (+3) | 12 | 3⁠회 완⁠료 |
-| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | Anthropic Cloud | xhigh | **163** (+3) | 14 | 3⁠회 완⁠료 |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | OpenAI Cloud | xhigh | **164** | 14 | 3⁠회 완⁠료 |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **165** (+1) | 12 | 3⁠회 완⁠료 |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.md) | Anthropic Cloud | high | **164** (+3) | 13 | 3⁠회 완⁠료 |
+| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | Anthropic Cloud | xhigh | **163** (+3) | 15 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | OpenAI Cloud | medium | **168** | 7 | 3⁠회 완⁠료 |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | Anthropic Cloud | medium | **160** (+9) | 16 | 3⁠회 완⁠료 |
-| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | OpenAI Cloud | medium | **163** | 15 | 3⁠회 완⁠료 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | Anthropic Cloud | medium | **160** (+9) | 17 | 3⁠회 완⁠료 |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | OpenAI Cloud | medium | **163** | 16 | 3⁠회 완⁠료 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | Anthropic Cloud | medium | **167** | 8 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | OpenAI Cloud | high | **169** | 5 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | Anthropic Cloud | high | **166** (+4) | 11 | 3⁠회 완⁠료 |

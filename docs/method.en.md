@@ -2,7 +2,7 @@
 
 # Benchmark and method
 
-[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · [Reasoning rankings](reasoning.en.md) · [Summary rankings](summary.en.md) · [Classification rankings](classification.en.md) · [Model details](models.en.md) · [Difficulty, speed and memory](performance.en.md) · [v4.2 scores by round](../ROUND_RESULTS.en.md) · **Benchmark and method**
+[← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · [Reasoning rankings](reasoning.en.md) · [Summary rankings](summary.en.md) · [Classification rankings](classification.en.md) · [Model details](models.en.md) · [Difficulty, speed and memory](performance.en.md) · [v4.3 scores by round](../ROUND_RESULTS.en.md) · **Benchmark and method**
 
 ## Questions (170)
 
@@ -21,7 +21,9 @@
 - **Summary:** pick only confirmed facts from conversations or records and fill the given fields.
 - **Classification:** apply prioritized rules in order.
 
-Reasoning, summary, and classification answers must match the expected JSON in value, type, and array order. Classification question L4-31 could be read in two ways, so both answers are accepted; all configurations were rescored this way on 2026-12-31.
+Reasoning, summary, and classification answers must match the expected JSON in value, type, and array order. v4.3 asks for "one JSON array" on array questions and clarifies the wording of L4-30 and L4-31; the answers are the same as in v4.2. In v4.2, L4-31 could be read in two ways, so both answers were accepted.
+
+Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and keep their v4.2 results for the 111 unchanged questions. Unmarked configurations show v4.2 scores, so conditions differ slightly.
 
 ## What is a majority pass?
 

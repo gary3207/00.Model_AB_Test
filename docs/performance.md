@@ -2,7 +2,7 @@
 
 # 난이도·속도·메모리
 
-[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · [코딩 순위](coding.md) · [추론 순위](reasoning.md) · [요약 순위](summary.md) · [분류 순위](classification.md) · [모델별 상세](models.md) · **난이도·속도·메모리** · [v4.2 회차별 점수](../ROUND_RESULTS.md) · [시험 내용과 측정 방법](method.md)
+[← 메인](../README.md) · [Open Weight 순위](open-weight.md) · [전체 순위 (클라우드 포함)](overall.md) · [코딩 순위](coding.md) · [추론 순위](reasoning.md) · [요약 순위](summary.md) · [분류 순위](classification.md) · [모델별 상세](models.md) · **난이도·속도·메모리** · [v4.3 회차별 점수](../ROUND_RESULTS.md) · [시험 내용과 측정 방법](method.md)
 
 ## 난이도별 다수결 통과
 
@@ -21,19 +21,19 @@
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 18 | 20 | 24 | 32 (+1) | 46 (+2) | 26 (+1) | 166 (+4) |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 48 | 24 (+1) | 165 (+1) |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 18 | 20 | 24 | 31 (+2) | 47 (+1) | 24 | 164 (+3) |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 18 | 20 | 24 | 31 (+2) | 47 | 23 (+1) | 163 (+3) |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 18 | 20 | 24 | 30 (+2) | 45 (+1) | 23 (+1) | 160 (+4) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 18 | 20 | 23 | 32 | 42 | 20 (+1) | 155 (+1) |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 (+2) | 36 (+1) | 18 | 144 (+3) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 18 | 20 | 23 | 30 | 31 (+2) | 18 | 140 (+2) |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 18 | 18 (+1) | 22 (+1) | 26 (+5) | 33 (+2) | 19 (+1) | 136 (+10) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 17 (+1) | 18 | 22 (+1) | 27 (+4) | 36 (+2) | 15 (+3) | 135 (+11) |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 18 | 20 | 21 | 29 | 27 (+2) | 14 | 129 (+2) |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 18 | 22 | 26 (+2) | 27 (+1) | 9 | 120 (+3) |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 18 | 20 | 22 | 28 (+1) | 30 (+1) | 14 | 132 (+2) |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18 | 18 | 22 | 27 (+1) | 27 (+1) | 10 | 122 (+2) |
 
 ## 난이도별 만장일치 통과 (3/3)
 
@@ -52,19 +52,19 @@
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 18 | 19 | 23 | 25 | 41 | 23 | 149 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 18 | 19 | 24 | 30 | 41 | 21 | 153 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18 | 20 | 24 | 31 | 42 | 20 | 155 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 18 | 20 | 24 | 31 | 45 | 21 | 159 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 18 | 20 | 24 | 28 | 37 | 20 | 147 |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 18 | 20 | 24 | 26 | 39 | 20 | 147 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 18 | 20 | 22 | 28 | 40 | 17 | 145 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 18 | 20 | 24 | 30 | 36 | 14 | 142 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 17 | 16 | 12 | 20 | 26 | 8 | 99 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 17 | 19 | 20 | 27 | 27 | 14 | 124 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 16 | 16 | 12 | 18 | 23 | 10 | 95 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 16 | 13 | 17 | 19 | 19 | 5 | 89 |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 17 | 20 | 16 | 21 | 19 | 6 | 99 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 18 | 17 | 17 | 17 | 11 | 6 | 86 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 18 | 20 | 16 | 21 | 21 | 6 | 102 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18 | 16 | 17 | 20 | 10 | 6 | 87 |
 
 ## 속도와 메모리
 
@@ -81,18 +81,18 @@
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18.9 ‡ | 2⁠시⁠간 8⁠분 | — | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 77.1 ‡ | 21⁠시⁠간 12⁠분 | 19.6 GiB<br>(3.8%) | 26.1 GiB<br>(5.1%) |
 | 11 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md) | 119.6 ‡ | 1⁠시⁠간 29⁠분 | — | — |
-| 12 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 218.6 ‡ | 4⁠시⁠간 37⁠분 | — | — |
-| 13 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 29.2 ‡ | 2⁠시⁠간 5⁠분 | — | — |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 214.3 ‡ | 6⁠시⁠간 18⁠분 | — | — |
-| 15 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 19.8 ‡ | 1⁠시⁠간 18⁠분 | — | — |
-| 16 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 107.6 ‡ | 1⁠시⁠간 7⁠분 | — | — |
-| 17 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md) | 203.8 ‡ | 4⁠시⁠간 2⁠분 | — | — |
+| 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | 205.1 ‡ | 4⁠시⁠간 3⁠분 | — | — |
+| 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.md) | 218.6 ‡ | 4⁠시⁠간 37⁠분 | — | — |
+| 14 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 29.2 ‡ | 2⁠시⁠간 5⁠분 | — | — |
+| 15 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md) | 214.3 ‡ | 6⁠시⁠간 18⁠분 | — | — |
+| 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 19.8 ‡ | 1⁠시⁠간 18⁠분 | — | — |
+| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md) | 107.6 ‡ | 1⁠시⁠간 7⁠분 | — | — |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 26.6 ‡ | 1⁠시⁠간 28⁠분 | — | — |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md) | 24.7 ‡ | 1⁠시⁠간 9⁠분 | — | — |
-| 20 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 41.9 ‡ | 7⁠시⁠간 52⁠분 | — | — |
-| 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md) | 275.9 | 10⁠시⁠간 24⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
+| 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 278.7 | 10⁠시⁠간 54⁠분 | 38.5 GiB<br>(7.5%) | 71.9 GiB<br>(14.0%) |
+| 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md) | 41.9 ‡ | 7⁠시⁠간 52⁠분 | — | — |
 | 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 95.3 | 32⁠시⁠간 0⁠분 | 51.7 GiB<br>(10.1%) | 42.5 GiB<br>(8.3%) |
-| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md) | 39.1 ‡ | 2⁠시⁠간 53⁠분 | — | — |
-| 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md) | 38.2 ‡ | 1⁠시⁠간 55⁠분 | — | — |
+| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 39.0 ‡ | 2⁠시⁠간 54⁠분 | — | — |
+| 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 37.5 ‡ | 1⁠시⁠간 55⁠분 | — | — |
 
 소요시간은 3회 응답 시간의 합이고 tok/s는 문항별 생성 속도의 중앙값입니다. ‡는 출력 토큰 수를 전체 응답 시간으로 나눈 값입니다. 클라우드 모델은 대기·통신 시간, muse-inference는 입력 처리 시간이 들어 있어 다른 로컬 구성과 직접 비교할 수 없습니다. 메모리는 서버 프로세스 RSS의 최댓값과 512 GiB 대비 비율입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.
