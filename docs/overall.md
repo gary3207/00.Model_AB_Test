@@ -31,7 +31,7 @@
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 60 | 44 | 30 | 30 | **164** | 2⁠시⁠간 5⁠분 | 29.2 ‡ | — |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 60 | 44 | 30 | 29 | **163** | 1⁠시⁠간 18⁠분 | 19.8 ‡ | — |
 | 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 51 (+9) | 49 | 30 | 30 | **160** (+9) | 1⁠시⁠간 7⁠분 | 105.7 ‡ | — |
-| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1⁠시⁠간 28⁠분 | 26.6 ‡ | — |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 60 | 37 | 29 (+1) | 30 | **156** (+1) | 1⁠시⁠간 27⁠분 | 26.1 ‡ | — |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1⁠시⁠간 8⁠분 | 25.6 ‡ | — |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 52 (+1) | 37 (+1) | 29 | 26 (+1) | **144** (+3) | 10⁠시⁠간 54⁠분 | 278.7 | 38.5 GiB<br>(7.5%) |
 | 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 57 | 33 | 27 | 22 (+3) | **139** (+3) | 7⁠시⁠간 35⁠분 | 41.6 ‡ | — |
@@ -60,7 +60,7 @@
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | xhigh | **164** | 162 | 161 | 161 | 155 | 0 | 26 | 0 |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | medium | **163** | 161 | 166 | 164 | 160 | 0 | 19 | 0 |
 | 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | medium | **160** (+9) | 156 | 159 | 156 | 145 | 28 | 11 | 0 |
-| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | high | **155** (+1) | 156 | 150 | 153 | 145 | 3 | 48 | 0 |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | high | **156** (+1) | 155 | 151 | 154 | 144 | 3 | 47 | 0 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | medium | **153** (+1) | 150 | 150 | 153 | 144 | 2 | 55 | 0 |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | xhigh | **144** (+3) | 128 | 139 | 137 | 99 | 8 | 97 | 1 |
 | 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | xhigh | **139** (+3) | 138 | 142 | 141 | 122 | 7 | 82 | 0 |
@@ -91,7 +91,7 @@
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 2⁠시⁠간 5⁠분 | 42⁠분 | 41⁠분 | 42⁠분 | 14.6⁠초 | 8.0⁠초 | 2⁠분 16⁠초<br>(L6-08) | 29.2 ‡ |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 1⁠시⁠간 18⁠분 | 25⁠분 | 26⁠분 | 26⁠분 | 9.1⁠초 | 6.0⁠초 | 1⁠분 52⁠초<br>(L6-12) | 19.8 ‡ |
 | 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 1⁠시⁠간 7⁠분 | 21⁠분 | 22⁠분 | 24⁠분 | 7.9⁠초 | 4.0⁠초 | 2⁠분 25⁠초<br>(L6-12) | 105.7 ‡ |
-| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 1⁠시⁠간 28⁠분 | 30⁠분 | 30⁠분 | 28⁠분 | 10.3⁠초 | 7.0⁠초 | 1⁠분 18⁠초<br>(L5-39) | 26.6 ‡ |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 1⁠시⁠간 27⁠분 | 29⁠분 | 30⁠분 | 28⁠분 | 10.3⁠초 | 7.2⁠초 | 1⁠분 0⁠초<br>(L6-27) | 26.1 ‡ |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 1⁠시⁠간 8⁠분 | 23⁠분 | 22⁠분 | 23⁠분 | 8.0⁠초 | 6.3⁠초 | 55.9⁠초<br>(L6-27) | 25.6 ‡ |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 10⁠시⁠간 54⁠분 | 3⁠시⁠간 24⁠분 | 3⁠시⁠간 45⁠분 | 3⁠시⁠간 45⁠분 | 1⁠분 17⁠초 | 15.7⁠초 | 18⁠분 6⁠초<br>(L5-26) | 278.7 |
 | 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 7⁠시⁠간 35⁠분 | 2⁠시⁠간 27⁠분 | 2⁠시⁠간 35⁠분 | 2⁠시⁠간 33⁠분 | 53.5⁠초 | 15.4⁠초 | 13⁠분 38⁠초<br>(L5-33) | 41.6 ‡ |
@@ -120,7 +120,7 @@
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 305,451 | 599 | 204 | 6,128 |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 130,544 | 256 | 110 | 4,035 |
 | 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 491,122 | 963 | 428 | 18,395 |
-| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 194,855 | 382 | 161 | 3,779 |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 189,264 | 371 | 162 | 3,020 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 143,967 | 282 | 132 | 2,870 |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 10,521,321 | 20,630 | 3,924 | 393,216 |
 | 21 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 1,386,144 | 2,718 | 617 | 45,270 |
@@ -153,7 +153,7 @@
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
-| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 18 | 20 | 23 | 32 | 42 | 20 (+1) | 155 (+1) |
+| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 32 | 42 | 21 (+1) | 156 (+1) |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 (+2) | 36 (+1) | 18 | 144 (+3) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 28 (+2) | 34 (+1) | 16 | 139 (+3) |
@@ -184,7 +184,7 @@
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md) | 18 | 20 | 24 | 31 | 42 | 20 | 155 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 28 | 37 | 19 | 145 |
-| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md) | 18 | 20 | 22 | 28 | 40 | 17 | 145 |
+| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 18 | 20 | 21 | 28 | 40 | 17 | 144 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 29 | 38 | 15 | 144 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 17 | 16 | 12 | 20 | 26 | 8 | 99 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18 | 19 | 19 | 28 | 26 | 12 | 122 |

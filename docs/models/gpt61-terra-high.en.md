@@ -8,16 +8,16 @@
 
 | Item | Value |
 | --- | --- |
-| Paper | v4.2 |
+| Paper | v4.3 (59 re-answered, 111 from v4.2) |
 | Overall rank | 18/24 |
 | Open-weight rank | — |
-| Majority passes | **155** (+1) / 170 |
-| Passed all 3 rounds | 145 |
-| Total time (3 rounds) | 1 h 28 min |
-| Mean / median per question | 10.3 s / 7.0 s |
-| Longest question | 1 min 18 s (L5-39) |
-| tok/s | 26.6 ‡ |
-| Output tokens: total / mean / maximum | 194,855 / 382 / 3,779 |
+| Majority passes | **156** (+1) / 170 |
+| Passed all 3 rounds | 144 |
+| Total time (3 rounds) | 1 h 27 min |
+| Mean / median per question | 10.3 s / 7.2 s |
+| Longest question | 1 min 0 s (L6-27) |
+| tok/s | 26.1 ‡ |
+| Output tokens: total / mean / maximum | 189,264 / 371 / 3,020 |
 | Peak server RSS | — |
 | Peak system wired | — |
 
@@ -25,9 +25,9 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **156** | 1 | 13 | 0 | 30 min | 66,600 | — | — |
-| R2 | **150** | 1 | 19 | 0 | 30 min | 65,793 | — | — |
-| R3 | **153** | 1 | 16 | 0 | 28 min | 62,462 | — | — |
+| R1 | **155** | 1 | 14 | 0 | 29 min | 62,790 | — | — |
+| R2 | **151** | 1 | 18 | 0 | 30 min | 65,547 | — | — |
+| R3 | **154** | 1 | 15 | 0 | 28 min | 60,927 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -36,20 +36,20 @@ Format only means the content was checked against the answer key and is right. U
 | Area | Passed | Questions | R1 | R2 | R3 | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **60** | 60 | 59 | 59 | 60 | 58 | 31 min | 10.5 s | 44.8 ‡ |
-| Reasoning | **37** | 50 | 39 | 35 | 36 | 32 | 33 min | 13.2 s | 29.0 ‡ |
+| Reasoning | **37** | 50 | 38 | 34 | 37 | 31 | 32 min | 12.8 s | 29.1 ‡ |
 | Summary | **29** (+1) | 30 | 29 | 29 | 29 | 29 | 8 min | 5.5 s | 16.5 ‡ |
-| Classification | **29** | 30 | 29 | 27 | 28 | 26 | 15 min | 10.2 s | 18.1 ‡ |
+| Classification | **30** | 30 | 29 | 29 | 28 | 26 | 16 min | 10.5 s | 19.5 ‡ |
 
 ## Scores by level
 
 | Level | Passed | Questions | R1 | R2 | R3 | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | **18** | 18 | 18 | 18 | 18 | 18 | 2 min | 2.3 s | 13.3 ‡ |
-| L2 | **20** | 20 | 20 | 20 | 20 | 20 | 4 min | 3.9 s | 18.2 ‡ |
-| L3 | **23** | 24 | 24 | 22 | 23 | 22 | 8 min | 6.3 s | 30.6 ‡ |
-| L4 | **32** | 33 | 31 | 32 | 30 | 28 | 14 min | 8.2 s | 29.5 ‡ |
-| L5 | **42** | 48 | 43 | 40 | 43 | 40 | 36 min | 15.0 s | 39.3 ‡ |
-| L6 | **20** (+1) | 27 | 20 | 18 | 19 | 17 | 25 min | 18.4 s | 38.4 ‡ |
+| L1 | **18** | 18 | 18 | 18 | 18 | 18 | 2 min | 2.5 s | 13.0 ‡ |
+| L2 | **20** | 20 | 20 | 20 | 20 | 20 | 4 min | 3.8 s | 19.4 ‡ |
+| L3 | **23** | 24 | 23 | 22 | 23 | 21 | 8 min | 6.4 s | 30.3 ‡ |
+| L4 | **32** | 33 | 30 | 30 | 32 | 28 | 14 min | 8.7 s | 29.5 ‡ |
+| L5 | **42** | 48 | 42 | 42 | 42 | 40 | 34 min | 14.4 s | 40.9 ‡ |
+| L6 | **21** (+1) | 27 | 22 | 19 | 19 | 17 | 25 min | 18.4 s | 35.1 ‡ |
 
 ## Run settings
 
@@ -140,7 +140,7 @@ Format only means the content was checked against the answer key and is right. U
 | L3-15 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L3-16 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L3-17 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L3-18 | Reasoning | ✅ | ✅ | ✅ | ✅ |
+| L3-18 | Reasoning | ❌ | ✅ | ✅ | ✅ |
 | L3-19 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L3-20 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L3-21 | Summary | ✅ | ✅ | ✅ | ✅ |
@@ -169,8 +169,8 @@ Format only means the content was checked against the answer key and is right. U
 | L4-12 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L4-13 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L4-14 | Coding | ✅ | ❌ | ✅ | ✅ |
-| L4-15 | Reasoning | ✅ | ✅ | ❌ | ✅ |
-| L4-16 | Reasoning | ✅ | ✅ | ✅ | ✅ |
+| L4-15 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L4-16 | Reasoning | ✅ | ❌ | ✅ | ✅ |
 | L4-17 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L4-18 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-19 | Classification | ✅ | ✅ | ✅ | ✅ |
@@ -178,7 +178,7 @@ Format only means the content was checked against the answer key and is right. U
 | L4-21 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-22 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-23 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-24 | Reasoning | ❌ | ✅ | ❌ | ❌ |
+| L4-24 | Reasoning | ❌ | ✅ | ✅ | ✅ |
 | L4-25 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L4-26 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-27 | Summary | ✅ | ✅ | ✅ | ✅ |
@@ -186,7 +186,7 @@ Format only means the content was checked against the answer key and is right. U
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-32 | Classification | ✅ | ✅ | ❌ | ✅ |
+| L4-32 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-33 | Classification | ✅ | ✅ | ✅ | ✅ |
 
 </details>
@@ -211,8 +211,8 @@ Format only means the content was checked against the answer key and is right. U
 | L5-13 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-14 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L5-15 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L5-16 | Reasoning | ✅ | ❌ | ✅ | ✅ |
-| L5-17 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L5-16 | Reasoning | ✅ | ✅ | ✅ | ✅ |
+| L5-17 | Reasoning | ✅ | ❌ | ❌ | ❌ |
 | L5-18 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L5-19 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L5-20 | Summary | ✅ | ✅ | ✅ | ✅ |
@@ -225,7 +225,7 @@ Format only means the content was checked against the answer key and is right. U
 | L5-27 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-28 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-29 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L5-30 | Reasoning | ❌ | ❌ | ✅ | ❌ |
+| L5-30 | Reasoning | ❌ | ✅ | ❌ | ❌ |
 | L5-31 | Reasoning | ❌ | ❌ | ❌ | ❌ |
 | L5-32 | Reasoning | ❌ | ❌ | ❌ | ❌ |
 | L5-33 | Reasoning | ❌ | ❌ | ❌ | ❌ |
@@ -234,7 +234,7 @@ Format only means the content was checked against the answer key and is right. U
 | L5-36 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-37 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-38 | Coding | ✅ | ✅ | ✅ | ✅ |
-| L5-39 | Reasoning | ✅ | ❌ | ❌ | ❌ |
+| L5-39 | Reasoning | ❌ | ❌ | ❌ | ❌ |
 | L5-40 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L5-41 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L5-42 | Summary | ✅ | ✅ | ✅ | ✅ |
@@ -243,7 +243,7 @@ Format only means the content was checked against the answer key and is right. U
 | L5-45 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L5-46 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L5-47 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L5-48 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L5-48 | Classification | ❌ | ✅ | ✅ | ✅ |
 
 </details>
 
@@ -262,9 +262,9 @@ Format only means the content was checked against the answer key and is right. U
 | L6-08 | Reasoning | ❌ | ❌ | ❌ | ❌ |
 | L6-09 | Reasoning | ❌ | ❌ | ❌ | ❌ |
 | L6-10 | Reasoning | ❌ | ❌ | ❌ | ❌ |
-| L6-11 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L6-11 | Reasoning | ✅ | ❌ | ✅ | ✅ |
 | L6-12 | Reasoning | ❌ | ❌ | ❌ | ❌ |
-| L6-13 | Reasoning | ✅ | ✅ | ❌ | ✅ |
+| L6-13 | Reasoning | ✅ | ❌ | ❌ | ❌ |
 | L6-14 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L6-15 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L6-16 | Summary | ✅ | ✅ | ✅ | ✅ |
@@ -274,10 +274,10 @@ Format only means the content was checked against the answer key and is right. U
 | L6-20 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L6-21 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L6-22 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L6-23 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L6-23 | Classification | ✅ | ❌ | ✅ | ✅ |
 | L6-24 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L6-25 | Classification | ✅ | ❌ | ✅ | ✅ |
-| L6-26 | Classification | ❌ | ❌ | ❌ | ❌ |
-| L6-27 | Classification | ✅ | ❌ | ✅ | ✅ |
+| L6-25 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L6-26 | Classification | ✅ | ✅ | ❌ | ✅ |
+| L6-27 | Classification | ✅ | ✅ | ❌ | ✅ |
 
 </details>

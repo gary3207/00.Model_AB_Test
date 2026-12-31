@@ -25,7 +25,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 124 | 122 | 132 | **132** (+2) | 102 | Done |
 | [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 138 | 142 | 141 | **139** (+3) | 122 | Done |
 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 150 | 150 | 153 | **153** (+1) | 144 | Done |
-| [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md) | OpenAI Cloud | 156 | 150 | 153 | **155** (+1) | 145 | Done |
+| [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 155 | 151 | 154 | **156** (+1) | 144 | Done |
 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md) | OpenAI Cloud | 162 | 161 | 161 | **164** | 155 | Done |
 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 162 | 163 | 158 | **165** (+1) | 149 | Done |
 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 163 | 162 | 165 | **165** | 158 | Done |
