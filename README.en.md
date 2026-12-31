@@ -28,10 +28,10 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 1 h 26 min | 94.9 ‡ | — |
-| 🥈 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 2 h 29 min | 26.6 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 9 min | 135.5 ‡ | — |
-| 4 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | 60 | 50 | 30 | 29 | **169** | 1 h 10 min | 85.4 ‡ | — |
-| 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | 60 | 49 | 30 | 30 | **169** | 1 h 56 min | 26.9 ‡ | — |
+| 🥈 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 60 | 50 | 30 | 30 | **170** | 1 h 28 min | 26.7 ‡ | — |
+| 🥉 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | 60 | 50 | 30 | 30 | **170** | 2 h 29 min | 26.6 ‡ | — |
+| 4 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 59 (+1) | 50 | 30 | 30 | **169** (+1) | 2 h 9 min | 135.5 ‡ | — |
+| 5 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | 60 | 50 | 30 | 29 | **169** | 1 h 10 min | 85.4 ‡ | — |
 
 → [Overall details: overall](docs/overall.en.md)
 
@@ -76,10 +76,10 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **50** | 34 min | 89.8 ‡ | — |
-| 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | **50** | 42 min | 99.7 ‡ | — |
-| 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **50** | 53 min | 120.3 ‡ | — |
-| 4 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | **50** | 1 h 0 min | 27.2 ‡ | — |
-| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | **50** | 1 h 9 min | 136.3 ‡ | — |
+| 🥈 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | **50** | 41 min | 23.7 ‡ | — |
+| 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | **50** | 42 min | 99.7 ‡ | — |
+| 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **50** | 53 min | 120.3 ‡ | — |
+| 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | **50** | 1 h 0 min | 27.2 ‡ | — |
 
 → [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
 
@@ -103,7 +103,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **30** | 4 min | 41.9 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | **30** | 5 min | 79.9 ‡ | — |
 | 4 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | **30** | 5 min | 58.0 ‡ | — |
-| 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **30** | 6 min | 23.0 ‡ | — |
+| 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | **30** | 6 min | 23.0 ‡ | — |
 
 → [Summary details: overall](docs/summary.en.md#overall-rankings-cloud-included)
 
@@ -125,7 +125,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | **30** | 10 min | 87.6 ‡ | — |
 | 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | **30** | 10 min | 78.8 ‡ | — |
-| 🥉 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | **30** | 11 min | 19.3 ‡ | — |
+| 🥉 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | **30** | 11 min | 22.0 ‡ | — |
 | 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **30** | 13 min | 100.4 ‡ | — |
 | 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md) | **30** | 14 min | 18.2 ‡ | — |
 

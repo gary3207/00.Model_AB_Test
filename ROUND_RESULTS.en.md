@@ -30,7 +30,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [Claude Haiku 5.5 (medium)](docs/models/haiku55-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 162 | 163 | 158 | **165** (+1) | 149 | Done |
 | [Claude Haiku 5.5 (high)](docs/models/haiku55-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 163 | 162 | 165 | **165** | 158 | Done |
 | [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 164 | 164 | 164 | **165** (+1) | 159 | Done |
-| [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md) | OpenAI Cloud | 164 | 168 | 164 | **168** | 159 | Done |
+| [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 169 | 169 | 167 | **170** | 165 | Done |
 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 156 | 159 | 156 | **160** (+9) | 145 | Done |
 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | OpenAI Cloud | 161 | 166 | 164 | **163** | 160 | Done |
 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | Anthropic Cloud | 167 | 165 | 166 | **167** | 163 | Done |

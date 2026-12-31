@@ -94,7 +94,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | medium | **30** | 29 | 30 | 30 | 29 | 0 | 1 | 0 |
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 6 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | high | **30** | 29 | 29 | 28 | 26 | 0 | 4 | 0 |
@@ -125,7 +125,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 10 min | 4 min | 3 min | 3 min | 6.6 s | 3.9 s | 49.0 s<br>(L6-27) | 87.6 ‡ |
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 10 min | 3 min | 3 min | 3 min | 6.8 s | 3.9 s | 56.7 s<br>(L6-27) | 78.8 ‡ |
-| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 11 min | 4 min | 4 min | 3 min | 7.2 s | 3.4 s | 43.5 s<br>(L6-27) | 19.3 ‡ |
+| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 11 min | 3 min | 4 min | 4 min | 7.1 s | 3.3 s | 43.3 s<br>(L6-27) | 22.0 ‡ |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 13 min | 5 min | 4 min | 4 min | 8.5 s | 4.6 s | 1 min 15 s<br>(L6-27) | 100.4 ‡ |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 14 min | 5 min | 5 min | 5 min | 9.5 s | 7.1 s | 51.9 s<br>(L6-27) | 18.2 ‡ |
 | 6 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 16 min | 5 min | 6 min | 5 min | 10.5 s | 7.7 s | 1 min 0 s<br>(L6-27) | 19.5 ‡ |
@@ -154,7 +154,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 65,588 | 729 | 330 | 7,569 |
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 62,927 | 699 | 295 | 7,971 |
-| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 17,122 | 190 | 66 | 2,010 |
+| 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 17,987 | 200 | 80 | 2,103 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 98,221 | 1,091 | 446 | 11,652 |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 22,496 | 250 | 93 | 2,399 |
 | 6 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 24,842 | 276 | 112 | 2,884 |
@@ -187,7 +187,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
@@ -218,7 +218,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 3 | 2 | 3 | 7 | 7 | 7 | 29 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 6 | 4 | 26 |

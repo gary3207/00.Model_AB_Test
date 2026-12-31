@@ -11,12 +11,12 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 24 | 32 | 47 | 27 | 167 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
@@ -42,12 +42,12 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18 | 19 | 24 | 33 | 48 | 27 | 169 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 22 | 165 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 18 | 20 | 24 | 31 | 44 | 22 | 159 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 23 | 32 | 45 | 26 | 163 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
@@ -71,12 +71,12 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | Rank | Configuration | tok/s | Total time | Server RSS | System wired |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 94.9 ‡ | 1 h 26 min | — | — |
-| 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 26.6 ‡ | 2 h 29 min | — | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 135.5 ‡ | 2 h 9 min | — | — |
-| 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 85.4 ‡ | 1 h 10 min | — | — |
-| 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 26.9 ‡ | 1 h 56 min | — | — |
-| 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 19.6 ‡ | 3 h 0 min | — | — |
-| 7 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 26.2 ‡ | 1 h 30 min | — | — |
+| 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 26.7 ‡ | 1 h 28 min | — | — |
+| 🥉 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 26.6 ‡ | 2 h 29 min | — | — |
+| 4 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 135.5 ‡ | 2 h 9 min | — | — |
+| 5 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 85.4 ‡ | 1 h 10 min | — | — |
+| 6 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 26.9 ‡ | 1 h 56 min | — | — |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 19.6 ‡ | 3 h 0 min | — | — |
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 77.4 ‡ | 1 h 4 min | — | — |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.9 ‡ | 2 h 8 min | — | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 77.1 ‡ | 21 h 12 min | 19.6 GiB<br>(3.8%) | 26.1 GiB<br>(5.1%) |

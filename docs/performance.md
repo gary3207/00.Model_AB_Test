@@ -11,12 +11,12 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 (+1) | 27 | 169 (+1) |
 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 18 | 19 | 24 | 32 | 47 | 27 | 167 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
@@ -42,12 +42,12 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 18 | 19 | 24 | 33 | 48 | 27 | 169 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 22 | 165 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 18 | 20 | 24 | 31 | 44 | 22 | 159 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 18 | 19 | 23 | 32 | 45 | 26 | 163 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 18 | 20 | 22 | 32 | 39 | 20 | 151 |
@@ -71,12 +71,12 @@
 | 순⁠위 | 구⁠성 | tok/s | 총 소⁠요⁠시⁠간 | 서⁠버 RSS | 시⁠스⁠템 wired |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 94.9 ‡ | 1⁠시⁠간 26⁠분 | — | — |
-| 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 26.6 ‡ | 2⁠시⁠간 29⁠분 | — | — |
-| 🥉 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 135.5 ‡ | 2⁠시⁠간 9⁠분 | — | — |
-| 4 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 85.4 ‡ | 1⁠시⁠간 10⁠분 | — | — |
-| 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 26.9 ‡ | 1⁠시⁠간 56⁠분 | — | — |
-| 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 19.6 ‡ | 3⁠시⁠간 0⁠분 | — | — |
-| 7 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md) | 26.2 ‡ | 1⁠시⁠간 30⁠분 | — | — |
+| 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 26.7 ‡ | 1⁠시⁠간 28⁠분 | — | — |
+| 🥉 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 26.6 ‡ | 2⁠시⁠간 29⁠분 | — | — |
+| 4 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 135.5 ‡ | 2⁠시⁠간 9⁠분 | — | — |
+| 5 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 85.4 ‡ | 1⁠시⁠간 10⁠분 | — | — |
+| 6 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md) | 26.9 ‡ | 1⁠시⁠간 56⁠분 | — | — |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 19.6 ‡ | 3⁠시⁠간 0⁠분 | — | — |
 | 8 | [Claude Opus 5.6 (medium)](models/opus56-medium.md) | 77.4 ‡ | 1⁠시⁠간 4⁠분 | — | — |
 | 9 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18.9 ‡ | 2⁠시⁠간 8⁠분 | — | — |
 | 10 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 77.1 ‡ | 21⁠시⁠간 12⁠분 | 19.6 GiB<br>(3.8%) | 26.1 GiB<br>(5.1%) |
