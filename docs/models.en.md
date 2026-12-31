@@ -11,7 +11,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Configuration | Engine | Effort | Passed / 170 | Overall rank | Status |
 | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **144** (+3) | 20 | Done |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | llama.cpp b13146 | xhigh | **135** (+11) | 22 | Done |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | llama.cpp b13146 | xhigh | **140** (+6) | 21 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | muse‑inference 0.1.0rc7 | xhigh | **167** | 10 | Done |
 | Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | xhigh | — | — | Provisional (2/3) |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |
@@ -21,7 +21,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | No results yet |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **122** (+2) | 24 | Done |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **132** (+2) | 23 | Done |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **139** (+3) | 21 | Done |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **139** (+3) | 22 | Done |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **153** (+1) | 19 | Done |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **156** (+1) | 18 | Done |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **166** | 12 | Done |

@@ -16,7 +16,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | xhigh | **60** | 58 | 58 | 58 | 54 | 0 | 3 | 3 |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
 
 형식만 틀림·실제 오답·답 미완성은 3회를 더한 횟수입니다.
 
@@ -26,7 +26,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 8⁠시⁠간 52⁠분 | 2⁠시⁠간 52⁠분 | 2⁠시⁠간 56⁠분 | 3⁠시⁠간 4⁠분 | 2⁠분 57⁠초 | 1⁠분 23⁠초 | 16⁠분 8⁠초<br>(L6-03) | 65.0 ‡ |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 4⁠시⁠간 50⁠분 | 1⁠시⁠간 27⁠분 | 1⁠시⁠간 39⁠분 | 1⁠시⁠간 44⁠분 | 1⁠분 37⁠초 | 17.2⁠초 | 18⁠분 6⁠초<br>(L5-26) | 308.3 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 15⁠시⁠간 6⁠분 | 4⁠시⁠간 54⁠분 | 5⁠시⁠간 15⁠분 | 4⁠시⁠간 57⁠분 | 5⁠분 2⁠초 | 1⁠분 9⁠초 | 69⁠분 46⁠초<br>(L5-26) | 94.6 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 15⁠시⁠간 6⁠분 | 4⁠시⁠간 54⁠분 | 5⁠시⁠간 15⁠분 | 4⁠시⁠간 57⁠분 | 5⁠분 2⁠초 | 1⁠분 9⁠초 | 69⁠분 46⁠초<br>(L5-26) | 94.6 |
 
 ### 출력 토큰
 
@@ -34,7 +34,7 @@
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 1,922,084 | 10,678 | 5,457 | 56,001 |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 5,020,791 | 27,893 | 4,952 | 393,216 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 4,737,399 | 26,319 | 6,552 | 308,616 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 4,737,399 | 26,319 | 6,552 | 308,616 |
 
 추론 과정까지 포함한 토큰 수입니다. 모델마다 토큰을 나누는 방식이 달라 글자 수와 비례하지 않습니다.
 
@@ -44,7 +44,7 @@
 | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 19.6 GiB (3.8%) | 19.6 | 19.6 | 19.6 | 26.1 GiB (5.1%) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.3 | 42.5 GiB (8.3%) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.6 | 42.5 GiB (8.3%) |
 
 단위는 GiB이고 괄호는 512 GiB 대비 비율입니다. 30초마다 잰 값의 최댓값이며, 영역별로 나눌 수 없어 170문항 전체 실행 기준입니다. wired는 시스템 전체 값이라 RSS와 더하면 안 됩니다.
 
@@ -54,7 +54,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | INT4 | muse‑inference 0.1.0rc7 | xhigh | 1,000,000 | 393,216 | q4_gs32_zpf16 | — | 사⁠용 | — |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | 사⁠용 | 사⁠용 | 72G |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | 엔⁠진 기⁠본⁠값 | 사⁠용 | — | — |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | 엔⁠진 기⁠본⁠값 | 사⁠용 | — | — |
 
 ### 샘플링
 
@@ -62,7 +62,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 1.0 | 0.95 | 64 | 0 | 0 | 1.0 | 42/43/44 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 
 모델 파일 출처와 리비전, 서버 실행 인자는 구성 이름을 눌러 모델 상세 페이지에서 볼 수 있습니다.
 
@@ -74,7 +74,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 13 (+1) | 5 | 52 (+1) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
 
 ### 난이도별 만장일치 통과 (3/3)
 
@@ -84,7 +84,7 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md) | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
 
 ## 전체 순위 (클라우드 포함)
 
@@ -113,7 +113,7 @@
 | 19 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | xhigh | **57** | 56 | 57 | 57 | 55 | 0 | 10 | 0 |
 | 20 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | high | **56** (+4) | 55 | 55 | 57 | 52 | 13 | 0 | 0 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
+| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
 | 23 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | medium | **51** (+9) | 48 | 52 | 50 | 42 | 28 | 2 | 0 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
 
@@ -144,7 +144,7 @@
 | 19 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 1⁠시⁠간 48⁠분 | 32⁠분 | 38⁠분 | 38⁠분 | 36.0⁠초 | 15.1⁠초 | 4⁠분 58⁠초<br>(L5-26) | 51.6 ‡ |
 | 20 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 20⁠분 | 7⁠분 | 7⁠분 | 7⁠분 | 6.7⁠초 | 5.4⁠초 | 22.7⁠초<br>(L6-06) | 135.2 ‡ |
 | 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 4⁠시⁠간 50⁠분 | 1⁠시⁠간 27⁠분 | 1⁠시⁠간 39⁠분 | 1⁠시⁠간 44⁠분 | 1⁠분 37⁠초 | 17.2⁠초 | 18⁠분 6⁠초<br>(L5-26) | 308.3 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 15⁠시⁠간 6⁠분 | 4⁠시⁠간 54⁠분 | 5⁠시⁠간 15⁠분 | 4⁠시⁠간 57⁠분 | 5⁠분 2⁠초 | 1⁠분 9⁠초 | 69⁠분 46⁠초<br>(L5-26) | 94.6 |
+| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 15⁠시⁠간 6⁠분 | 4⁠시⁠간 54⁠분 | 5⁠시⁠간 15⁠분 | 4⁠시⁠간 57⁠분 | 5⁠분 2⁠초 | 1⁠분 9⁠초 | 69⁠분 46⁠초<br>(L5-26) | 94.6 |
 | 23 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 16⁠분 | 5⁠분 | 5⁠분 | 5⁠분 | 5.2⁠초 | 4.0⁠초 | 16.9⁠초<br>(L6-06) | 128.8 ‡ |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 41⁠분 | 14⁠분 | 14⁠분 | 14⁠분 | 13.8⁠초 | 9.5⁠초 | 50.0⁠초<br>(L6-04) | 48.6 ‡ |
 
@@ -173,7 +173,7 @@
 | 19 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 342,008 | 1,900 | 764 | 16,504 |
 | 20 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 166,118 | 923 | 728 | 3,530 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 5,020,791 | 27,893 | 4,952 | 393,216 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 4,737,399 | 26,319 | 6,552 | 308,616 |
+| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 4,737,399 | 26,319 | 6,552 | 308,616 |
 | 23 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 125,790 | 699 | 519 | 2,597 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 123,350 | 685 | 393 | 2,724 |
 
@@ -206,7 +206,7 @@
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 16 | 7 | 57 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 (+1) | 17 (+2) | 6 (+1) | 56 (+4) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 13 (+1) | 5 | 52 (+1) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 6 (+3) | 15 (+4) | 5 (+2) | 51 (+9) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 7 | 7 | 10 | 9 | 15 | 2 | 50 |
 
@@ -237,7 +237,7 @@
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 7 | 8 | 9 | 9 | 15 | 7 | 55 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 7 | 15 | 5 | 52 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md) | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 4 | 10 | 3 | 42 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 7 | 7 | 9 | 7 | 6 | 2 | 38 |
 

@@ -16,7 +16,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **60** | 58 | 58 | 58 | 54 | 0 | 3 | 3 |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -26,7 +26,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 8 h 52 min | 2 h 52 min | 2 h 56 min | 3 h 4 min | 2 min 57 s | 1 min 23 s | 16 min 8 s<br>(L6-03) | 65.0 ‡ |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4 h 50 min | 1 h 27 min | 1 h 39 min | 1 h 44 min | 1 min 37 s | 17.2 s | 18 min 6 s<br>(L5-26) | 308.3 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 15 h 6 min | 4 h 54 min | 5 h 15 min | 4 h 57 min | 5 min 2 s | 1 min 9 s | 69 min 46 s<br>(L5-26) | 94.6 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 15 h 6 min | 4 h 54 min | 5 h 15 min | 4 h 57 min | 5 min 2 s | 1 min 9 s | 69 min 46 s<br>(L5-26) | 94.6 |
 
 ### Output tokens
 
@@ -34,7 +34,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1,922,084 | 10,678 | 5,457 | 56,001 |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5,020,791 | 27,893 | 4,952 | 393,216 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 4,737,399 | 26,319 | 6,552 | 308,616 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4,737,399 | 26,319 | 6,552 | 308,616 |
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
@@ -44,7 +44,7 @@ Reasoning tokens are included. Tokenizers differ, so token counts do not map dir
 | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 19.6 GiB (3.8%) | 19.6 | 19.6 | 19.6 | 26.1 GiB (5.1%) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.3 | 42.5 GiB (8.3%) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.6 | 42.5 GiB (8.3%) |
 
 In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples over the full 170-question run, because memory cannot be split by area. Wired is system-wide, so do not add it to RSS.
 
@@ -54,7 +54,7 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | INT4 | muse‑inference 0.1.0rc7 | xhigh | 1,000,000 | 393,216 | q4_gs32_zpf16 | — | on | — |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | on | on | 72G |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | engine default | on | — | — |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | engine default | on | — | — |
 
 ### Sampling
 
@@ -62,7 +62,7 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1.0 | 0.95 | 64 | 0 | 0 | 1.0 | 42/43/44 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 
 Open a configuration for its model files, revisions, and server arguments.
 
@@ -74,7 +74,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 13 (+1) | 5 | 52 (+1) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
 
 ### Unanimous passes by level (3/3)
 
@@ -84,7 +84,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
 
 ## Overall rankings (cloud included)
 
@@ -113,7 +113,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | 19 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **57** | 56 | 57 | 57 | 55 | 0 | 10 | 0 |
 | 20 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **56** (+4) | 55 | 55 | 57 | 52 | 13 | 0 | 0 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 48 | 51 | 48 | 36 | 1 | 31 | 1 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
+| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **52** (+1) | 49 | 47 | 47 | 32 | 2 | 35 | 0 |
 | 23 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | medium | **51** (+9) | 48 | 52 | 50 | 42 | 28 | 2 | 0 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | medium | **50** | 47 | 50 | 46 | 38 | 0 | 37 | 0 |
 
@@ -144,7 +144,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 19 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 1 h 48 min | 32 min | 38 min | 38 min | 36.0 s | 15.1 s | 4 min 58 s<br>(L5-26) | 51.6 ‡ |
 | 20 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 20 min | 7 min | 7 min | 7 min | 6.7 s | 5.4 s | 22.7 s<br>(L6-06) | 135.2 ‡ |
 | 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4 h 50 min | 1 h 27 min | 1 h 39 min | 1 h 44 min | 1 min 37 s | 17.2 s | 18 min 6 s<br>(L5-26) | 308.3 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 15 h 6 min | 4 h 54 min | 5 h 15 min | 4 h 57 min | 5 min 2 s | 1 min 9 s | 69 min 46 s<br>(L5-26) | 94.6 |
+| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 15 h 6 min | 4 h 54 min | 5 h 15 min | 4 h 57 min | 5 min 2 s | 1 min 9 s | 69 min 46 s<br>(L5-26) | 94.6 |
 | 23 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 16 min | 5 min | 5 min | 5 min | 5.2 s | 4.0 s | 16.9 s<br>(L6-06) | 128.8 ‡ |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 41 min | 14 min | 14 min | 14 min | 13.8 s | 9.5 s | 50.0 s<br>(L6-04) | 48.6 ‡ |
 
@@ -173,7 +173,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 19 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 342,008 | 1,900 | 764 | 16,504 |
 | 20 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 166,118 | 923 | 728 | 3,530 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5,020,791 | 27,893 | 4,952 | 393,216 |
-| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 4,737,399 | 26,319 | 6,552 | 308,616 |
+| 22 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4,737,399 | 26,319 | 6,552 | 308,616 |
 | 23 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 125,790 | 699 | 519 | 2,597 |
 | 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 123,350 | 685 | 393 | 2,724 |
 
@@ -206,7 +206,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 16 | 7 | 57 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 (+1) | 17 (+2) | 6 (+1) | 56 (+4) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 13 (+1) | 5 | 52 (+1) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 15 | 4 (+1) | 52 (+1) |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 6 (+3) | 15 (+4) | 5 (+2) | 51 (+9) |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 7 | 7 | 10 | 9 | 15 | 2 | 50 |
 
@@ -237,7 +237,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 9 | 9 | 15 | 7 | 55 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 7 | 15 | 5 | 52 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md) | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 4 | 10 | 3 | 42 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 7 | 7 | 9 | 7 | 6 | 2 | 38 |
 

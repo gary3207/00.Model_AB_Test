@@ -8,16 +8,16 @@
 
 | Item | Value |
 | --- | --- |
-| Paper | v4.2 |
-| Overall rank | 22/24 |
+| Paper | v4.3 (59 re-answered, 111 from v4.2) |
+| Overall rank | 21/24 |
 | Open-weight rank | 3/3 |
-| Majority passes | **135** (+11) / 170 |
-| Passed all 3 rounds | 89 |
-| Total time (3 rounds) | 32 h 0 min |
-| Mean / median per question | 3 min 46 s / 48.2 s |
+| Majority passes | **140** (+6) / 170 |
+| Passed all 3 rounds | 92 |
+| Total time (3 rounds) | 32 h 14 min |
+| Mean / median per question | 3 min 48 s / 45.1 s |
 | Longest question | 69 min 46 s (L5-26) |
 | tok/s | 95.3 |
-| Output tokens: total / mean / maximum | 10,169,947 / 19,941 / 308,616 |
+| Output tokens: total / mean / maximum | 10,259,861 / 20,117 / 308,616 |
 | Peak server RSS | 51.7 GiB<br>(10.1%) |
 | Peak system wired | 42.5 GiB<br>(8.3%) |
 
@@ -25,9 +25,9 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **133** | 7 | 30 | 0 | 9 h 57 min | 3,181,719 | 51.4 GiB | 41.7 GiB |
-| R2 | **125** | 12 | 32 | 1 | 11 h 21 min | 3,567,743 | 51.7 GiB | 42.5 GiB |
-| R3 | **127** | 10 | 33 | 0 | 10 h 43 min | 3,420,485 | 51.3 GiB | 41.7 GiB |
+| R1 | **134** | 3 | 33 | 0 | 10 h 0 min | 3,217,466 | 51.4 GiB | 42.1 GiB |
+| R2 | **129** | 4 | 37 | 0 | 11 h 19 min | 3,559,498 | 51.7 GiB | 42.5 GiB |
+| R3 | **132** | 6 | 32 | 0 | 10 h 55 min | 3,482,897 | 51.6 GiB | 41.7 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -36,20 +36,20 @@ Format only means the content was checked against the answer key and is right. U
 | Area | Passed | Questions | R1 | R2 | R3 | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **52** (+1) | 60 | 49 | 47 | 47 | 32 | 15 h 6 min | 5 min 2 s | 94.6 |
-| Reasoning | **33** (+5) | 50 | 32 | 33 | 31 | 20 | 13 h 8 min | 5 min 15 s | 95.0 |
+| Reasoning | **36** (+1) | 50 | 33 | 32 | 39 | 22 | 13 h 21 min | 5 min 20 s | 95.0 |
 | Summary | **26** (+4) | 30 | 27 | 27 | 23 | 21 | 1 h 12 min | 47.9 s | 95.9 |
-| Classification | **24** (+1) | 30 | 25 | 18 | 26 | 16 | 2 h 34 min | 1 min 43 s | 95.9 |
+| Classification | **26** | 30 | 25 | 23 | 23 | 17 | 2 h 36 min | 1 min 44 s | 95.9 |
 
 ## Scores by level
 
 | Level | Passed | Questions | R1 | R2 | R3 | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | **17** (+1) | 18 | 18 | 16 | 17 | 16 | 3 min | 3.8 s | 95.9 |
-| L2 | **18** | 20 | 16 | 17 | 18 | 13 | 10 min | 9.7 s | 95.3 |
-| L3 | **22** (+1) | 24 | 21 | 20 | 21 | 17 | 36 min | 29.6 s | 94.9 |
-| L4 | **27** (+4) | 33 | 26 | 26 | 25 | 19 | 1 h 51 min | 1 min 7 s | 95.4 |
-| L5 | **36** (+2) | 48 | 35 | 33 | 32 | 19 | 14 h 56 min | 6 min 13 s | 95.3 |
-| L6 | **15** (+3) | 27 | 17 | 13 | 14 | 5 | 14 h 25 min | 10 min 40 s | 93.7 |
+| L1 | **17** | 18 | 17 | 18 | 17 | 17 | 3 min | 3.2 s | 95.9 |
+| L2 | **19** | 20 | 17 | 18 | 16 | 13 | 10 min | 9.6 s | 95.5 |
+| L3 | **22** (+1) | 24 | 22 | 20 | 21 | 18 | 37 min | 30.7 s | 94.8 |
+| L4 | **27** (+1) | 33 | 27 | 24 | 26 | 17 | 1 h 45 min | 1 min 4 s | 95.6 |
+| L5 | **38** (+2) | 48 | 37 | 34 | 33 | 19 | 15 h 24 min | 6 min 25 s | 95.2 |
+| L6 | **17** (+2) | 27 | 14 | 15 | 19 | 8 | 14 h 16 min | 10 min 34 s | 93.6 |
 
 ## Run settings
 
@@ -107,12 +107,12 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L1-09 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L1-10 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L1-11 | Coding | ✅ | ✅ | ✅ | ✅ |
-| L1-12 | Reasoning | ✅ | ❌ | ✅ | ✅ |
+| L1-12 | Reasoning | ❌ | ✅ | ❌ | ❌ |
 | L1-13 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L1-14 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L1-15 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L1-16 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L1-17 | Classification | ✅ | 🔶 | 🔶 | 🔶 |
+| L1-17 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L1-18 | Classification | ✅ | ✅ | ✅ | ✅ |
 
 </details>
@@ -135,13 +135,13 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L2-11 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L2-12 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L2-13 | Coding | ✅ | ✅ | ✅ | ✅ |
-| L2-14 | Reasoning | ✅ | 🔶 | ✅ | ✅ |
+| L2-14 | Reasoning | ✅ | ❌ | ✅ | ✅ |
 | L2-15 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L2-16 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L2-17 | Summary | ✅ | ✅ | ❌ | ✅ |
 | L2-18 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L2-19 | Classification | ❌ | ❌ | ✅ | ❌ |
-| L2-20 | Classification | ❌ | ❌ | ✅ | ❌ |
+| L2-19 | Classification | ❌ | ❌ | ❌ | ❌ |
+| L2-20 | Classification | ✅ | ✅ | ❌ | ✅ |
 
 </details>
 
@@ -166,14 +166,14 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L3-14 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L3-15 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L3-16 | Coding | ✅ | ✅ | ✅ | ✅ |
-| L3-17 | Reasoning | ✅ | ❌ | ✅ | ✅ |
-| L3-18 | Reasoning | ✅ | ✅ | 🔶 | ✅ |
+| L3-17 | Reasoning | ❌ | ❌ | 🔶 | ❌ |
+| L3-18 | Reasoning | ✅ | ❌ | ✅ | ✅ |
 | L3-19 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L3-20 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L3-21 | Summary | ✅ | 🔶 | 🔶 | 🔶 |
 | L3-22 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L3-23 | Classification | ❌ | ❌ | ❌ | ❌ |
-| L3-24 | Classification | ❌ | ✅ | ✅ | ✅ |
+| L3-23 | Classification | ✅ | ✅ | ❌ | ✅ |
+| L3-24 | Classification | ✅ | ✅ | ✅ | ✅ |
 
 </details>
 
@@ -188,7 +188,7 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L4-04 | Coding | ✅ | ❌ | ✅ | ✅ |
 | L4-05 | Coding | ✅ | ✅ | ❌ | ✅ |
 | L4-06 | Coding | ✅ | ❌ | ✅ | ✅ |
-| L4-07 | Reasoning | 🔶 | ✅ | ❌ | 🔶 |
+| L4-07 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L4-08 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L4-09 | Reasoning | ❌ | ✅ | ✅ | ✅ |
 | L4-10 | Reasoning | ❌ | ✅ | ❌ | ❌ |
@@ -196,25 +196,25 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L4-12 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L4-13 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L4-14 | Coding | ✅ | ✅ | ✅ | ✅ |
-| L4-15 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L4-16 | Reasoning | ✅ | ✅ | 🔶 | ✅ |
-| L4-17 | Reasoning | 🔶 | 🔶 | 🔶 | 🔶 |
+| L4-15 | Reasoning | ✅ | ✅ | ❌ | ✅ |
+| L4-16 | Reasoning | ❌ | ❌ | ✅ | ❌ |
+| L4-17 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L4-18 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-19 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L4-20 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-21 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-22 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-23 | Classification | ✅ | 🔶 | ✅ | ✅ |
-| L4-24 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L4-25 | Reasoning | 🔶 | 🔶 | 🔶 | 🔶 |
+| L4-23 | Classification | ❌ | ❌ | ✅ | ❌ |
+| L4-24 | Reasoning | ✅ | ❌ | ✅ | ✅ |
+| L4-25 | Reasoning | ✅ | ❌ | ❌ | ❌ |
 | L4-26 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-27 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-28 | Summary | ✅ | 🔶 | 🔶 | 🔶 |
 | L4-29 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L4-30 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-31 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L4-31 | Classification | ✅ | ✅ | ❌ | ✅ |
 | L4-32 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L4-33 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L4-33 | Classification | ✅ | ❌ | ✅ | ✅ |
 
 </details>
 
@@ -236,40 +236,40 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L5-11 | Coding | ❌ | ❌ | ✅ | ❌ |
 | L5-12 | Coding | ✅ | ✅ | ❌ | ✅ |
 | L5-13 | Coding | ✅ | ✅ | ❌ | ✅ |
-| L5-14 | Reasoning | ✅ | 🔶 | ✅ | ✅ |
+| L5-14 | Reasoning | 🔶 | ✅ | 🔶 | 🔶 |
 | L5-15 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L5-16 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L5-16 | Reasoning | ❌ | ❌ | ✅ | ❌ |
 | L5-17 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L5-18 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L5-19 | Classification | ❌ | ✅ | ✅ | ✅ |
+| L5-19 | Classification | ✅ | ✅ | ❌ | ✅ |
 | L5-20 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L5-21 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L5-22 | Classification | ✅ | ❌ | ✅ | ✅ |
-| L5-23 | Classification | ✅ | ❌ | ✅ | ✅ |
+| L5-22 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L5-23 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L5-24 | Coding | ❌ | ✅ | ✅ | ✅ |
 | L5-25 | Coding | ❌ | ✅ | ✅ | ✅ |
 | L5-26 | Coding | ✅ | ❌ | ✅ | ✅ |
 | L5-27 | Coding | ❌ | ✅ | ❌ | ❌ |
 | L5-28 | Coding | ✅ | ❌ | ❌ | ❌ |
-| L5-29 | Reasoning | ❌ | ✅ | ❌ | ❌ |
-| L5-30 | Reasoning | ✅ | ❌ | ❌ | ❌ |
-| L5-31 | Reasoning | ❌ | ✅ | ❌ | ❌ |
+| L5-29 | Reasoning | ✅ | ❌ | ✅ | ✅ |
+| L5-30 | Reasoning | ✅ | ✅ | ❌ | ✅ |
+| L5-31 | Reasoning | ✅ | ❌ | ❌ | ❌ |
 | L5-32 | Reasoning | ✅ | ✅ | ✅ | ✅ |
-| L5-33 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L5-33 | Reasoning | ❌ | ❌ | ✅ | ❌ |
 | L5-34 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-35 | Coding | ✅ | ❌ | ✅ | ✅ |
 | L5-36 | Coding | ✅ | ❌ | ✅ | ✅ |
 | L5-37 | Coding | ✅ | ✅ | ✅ | ✅ |
 | L5-38 | Coding | ✅ | ✅ | ✅ | ✅ |
-| L5-39 | Reasoning | ❌ | 🔶 | ❌ | ❌ |
-| L5-40 | Reasoning | ✅ | 🔶 | ❌ | 🔶 |
+| L5-39 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L5-40 | Reasoning | ✅ | ✅ | ✅ | ✅ |
 | L5-41 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L5-42 | Summary | ✅ | ✅ | ❌ | ✅ |
 | L5-43 | Summary | ❌ | ✅ | 🔶 | 🔶 |
 | L5-44 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L5-45 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L5-46 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L5-47 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L5-45 | Classification | ✅ | ❌ | ✅ | ✅ |
+| L5-46 | Classification | ✅ | ✅ | ❌ | ✅ |
+| L5-47 | Classification | ✅ | ❌ | ✅ | ✅ |
 | L5-48 | Classification | ✅ | ✅ | ✅ | ✅ |
 
 </details>
@@ -286,12 +286,12 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L6-05 | Coding | ✅ | ❌ | ✅ | ✅ |
 | L6-06 | Coding | ❌ | ❌ | ✅ | ❌ |
 | L6-07 | Coding | ❌ | ✅ | ✅ | ✅ |
-| L6-08 | Reasoning | ❌ | ❌ | ❌ | ❌ |
-| L6-09 | Reasoning | 🔶 | ✅ | 🔶 | 🔶 |
-| L6-10 | Reasoning | 🔶 | ❌ | ❌ | ❌ |
-| L6-11 | Reasoning | ❌ | ✅ | ❌ | ❌ |
-| L6-12 | Reasoning | ❌ | ✅ | ❌ | ❌ |
-| L6-13 | Reasoning | ✅ | ❌ | ❌ | ❌ |
+| L6-08 | Reasoning | ❌ | ❌ | ✅ | ❌ |
+| L6-09 | Reasoning | ✅ | ✅ | ✅ | ✅ |
+| L6-10 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L6-11 | Reasoning | ❌ | ❌ | ✅ | ❌ |
+| L6-12 | Reasoning | ❌ | ❌ | ❌ | ❌ |
+| L6-13 | Reasoning | ❌ | ✅ | ✅ | ✅ |
 | L6-14 | Summary | ✅ | ✅ | ❌ | ✅ |
 | L6-15 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L6-16 | Summary | ❌ | ✅ | ✅ | ✅ |
@@ -299,12 +299,12 @@ llama-server -m Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf --host 127.0.0.1 --port
 | L6-18 | Summary | ✅ | ✅ | ✅ | ✅ |
 | L6-19 | Summary | ✅ | ✅ | 🔶 | ✅ |
 | L6-20 | Summary | ✅ | ✅ | ✅ | ✅ |
-| L6-21 | Classification | ✅ | ❌ | ✅ | ✅ |
-| L6-22 | Classification | ✅ | ❌ | ❌ | ❌ |
-| L6-23 | Classification | ✅ | ❌ | ✅ | ✅ |
+| L6-21 | Classification | ❌ | ❌ | ❌ | ❌ |
+| L6-22 | Classification | ❌ | ✅ | ✅ | ✅ |
+| L6-23 | Classification | ✅ | ✅ | ✅ | ✅ |
 | L6-24 | Classification | ✅ | ✅ | ✅ | ✅ |
-| L6-25 | Classification | ✅ | ❌ | ✅ | ✅ |
-| L6-26 | Classification | ✅ | ❌ | ❌ | ❌ |
+| L6-25 | Classification | ✅ | ✅ | ✅ | ✅ |
+| L6-26 | Classification | ❌ | ❌ | ✅ | ❌ |
 | L6-27 | Classification | ✅ | ✅ | ✅ | ✅ |
 
 </details>
