@@ -30,7 +30,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 60 | 46 | 29 | 30 | **165** | 4 h 42 min | 216.2 ‡ | — |
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 60 | 44 | 30 | 30 | **164** | 2 h 5 min | 29.2 ‡ | — |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 60 | 44 | 30 | 29 | **163** | 1 h 18 min | 19.8 ‡ | — |
-| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 51 (+9) | 49 | 30 | 30 | **160** (+9) | 1 h 7 min | 107.6 ‡ | — |
+| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 51 (+9) | 49 | 30 | 30 | **160** (+9) | 1 h 7 min | 105.7 ‡ | — |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 60 | 37 | 29 (+1) | 29 | **155** (+1) | 1 h 28 min | 26.6 ‡ | — |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 60 | 37 | 29 (+1) | 27 | **153** (+1) | 1 h 9 min | 24.7 ‡ | — |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 52 (+1) | 37 (+1) | 29 | 26 (+1) | **144** (+3) | 10 h 54 min | 278.7 | 38.5 GiB<br>(7.5%) |
@@ -59,7 +59,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **165** | 163 | 162 | 165 | 158 | 3 | 8 | 9 |
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | xhigh | **164** | 162 | 161 | 161 | 155 | 0 | 26 | 0 |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **163** | 161 | 166 | 164 | 160 | 0 | 19 | 0 |
-| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | medium | **160** (+9) | 156 | 159 | 159 | 147 | 28 | 8 | 0 |
+| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | medium | **160** (+9) | 156 | 159 | 156 | 145 | 28 | 11 | 0 |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | high | **155** (+1) | 156 | 150 | 153 | 145 | 3 | 48 | 0 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | medium | **153** (+1) | 150 | 149 | 153 | 142 | 2 | 56 | 0 |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **144** (+3) | 128 | 139 | 137 | 99 | 8 | 97 | 1 |
@@ -90,7 +90,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 4 h 42 min | 1 h 34 min | 1 h 32 min | 1 h 36 min | 33.2 s | 9.1 s | 9 min 4 s<br>(L5-33) | 216.2 ‡ |
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 2 h 5 min | 42 min | 41 min | 42 min | 14.6 s | 8.0 s | 2 min 16 s<br>(L6-08) | 29.2 ‡ |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 1 h 18 min | 25 min | 26 min | 26 min | 9.1 s | 6.0 s | 1 min 52 s<br>(L6-12) | 19.8 ‡ |
-| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 1 h 7 min | 22 min | 22 min | 23 min | 7.9 s | 3.9 s | 2 min 10 s<br>(L6-12) | 107.6 ‡ |
+| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 1 h 7 min | 21 min | 22 min | 24 min | 7.9 s | 4.0 s | 2 min 25 s<br>(L6-12) | 105.7 ‡ |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 1 h 28 min | 30 min | 30 min | 28 min | 10.3 s | 7.0 s | 1 min 18 s<br>(L5-39) | 26.6 ‡ |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 1 h 9 min | 23 min | 22 min | 24 min | 8.2 s | 6.5 s | 50.3 s<br>(L6-27) | 24.7 ‡ |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 10 h 54 min | 3 h 24 min | 3 h 45 min | 3 h 45 min | 1 min 17 s | 15.7 s | 18 min 6 s<br>(L5-26) | 278.7 |
@@ -119,7 +119,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 14 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 3,987,344 | 7,818 | 1,932 | 128,000 |
 | 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 305,451 | 599 | 204 | 6,128 |
 | 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 130,544 | 256 | 110 | 4,035 |
-| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 523,049 | 1,026 | 441 | 19,782 |
+| 17 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 491,122 | 963 | 428 | 18,395 |
 | 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 194,855 | 382 | 161 | 3,779 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 144,675 | 284 | 132 | 2,625 |
 | 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 10,521,321 | 20,630 | 3,924 | 393,216 |
@@ -152,7 +152,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 32 | 47 | 23 | 164 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 30 (+3) | 43 (+4) | 25 (+2) | 160 (+9) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 18 | 20 | 23 | 32 | 42 | 20 (+1) | 155 (+1) |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 32 | 42 | 17 (+1) | 153 (+1) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 (+2) | 36 (+1) | 18 | 144 (+3) |
@@ -183,7 +183,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md) | 18 | 20 | 24 | 31 | 42 | 20 | 155 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 18 | 20 | 24 | 28 | 37 | 20 | 147 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 28 | 37 | 19 | 145 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md) | 18 | 20 | 22 | 28 | 40 | 17 | 145 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md) | 18 | 20 | 24 | 30 | 36 | 14 | 142 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 17 | 16 | 12 | 20 | 26 | 8 | 99 |

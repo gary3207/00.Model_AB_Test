@@ -92,7 +92,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Rank | Configuration | Effort | Passed / 30 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | medium | **30** | 29 | 30 | 30 | 29 | 0 | 1 | 0 |
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | xhigh | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | medium | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | high | **30** | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
@@ -123,7 +123,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 10 min | 3 min | 3 min | 3 min | 6.6 s | 3.7 s | 48.0 s<br>(L6-26) | 90.5 ‡ |
+| 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 10 min | 4 min | 3 min | 3 min | 6.6 s | 3.9 s | 49.0 s<br>(L6-27) | 87.6 ‡ |
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 10 min | 3 min | 3 min | 3 min | 6.8 s | 3.9 s | 56.7 s<br>(L6-27) | 78.8 ‡ |
 | 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 11 min | 4 min | 4 min | 3 min | 7.2 s | 3.4 s | 43.5 s<br>(L6-27) | 19.3 ‡ |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 13 min | 4 min | 4 min | 5 min | 8.7 s | 4.5 s | 1 min 42 s<br>(L6-27) | 106.1 ‡ |
@@ -152,7 +152,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 72,117 | 801 | 332 | 8,075 |
+| 🥇 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 65,588 | 729 | 330 | 7,569 |
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 62,927 | 699 | 295 | 7,971 |
 | 🥉 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 17,122 | 190 | 66 | 2,010 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 109,437 | 1,216 | 482 | 20,289 |
@@ -185,7 +185,7 @@ Questions passed in at least 2 of 3 rounds. The number under each level is its q
 
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
@@ -216,7 +216,7 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 | Configuration | L1<br>3 | L2<br>3 | L3<br>3 | L4<br>7 | L5<br>7 | L6<br>7 | Total<br>30 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 3 | 2 | 3 | 7 | 7 | 7 | 29 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
