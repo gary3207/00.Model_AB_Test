@@ -55,7 +55,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.md) | **60.0** | 27⁠분 | 34.4 ‡ | — |
 | 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md) | **60.0** | 29⁠분 | 112.9 ‡ | — |
 | 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | **60.0** | 31⁠분 | 39.9 ‡ | — |
-| 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | **60.0** | 43⁠분 | 41.0 ‡ | — |
+| 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md)<br><sup>v4.3</sup> | **60.0** | 43⁠분 | 41.0 ‡ | — |
 
 → [코딩 전체 순위 상세 보기](docs/coding.md#전체-순위-클라우드-포함)
 
@@ -126,7 +126,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥇 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md) | **30.0** | 10⁠분 | 78.8 ‡ | — |
 | 🥈 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | **30.0** | 11⁠분 | 22.0 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **30.0** | 13⁠분 | 100.4 ‡ | — |
-| 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md) | **30.0** | 14⁠분 | 18.2 ‡ | — |
+| 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md)<br><sup>v4.3</sup> | **30.0** | 14⁠분 | 18.5 ‡ | — |
 | 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | **30.0** | 18⁠분 | 19.4 ‡ | — |
 
 → [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)

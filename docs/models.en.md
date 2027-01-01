@@ -32,7 +32,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **157.0** (+9.3) | 17 | Done |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | OpenAI Cloud | medium | **163.7** | 12 | Done |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **164.3** (+2.0) | 10 | Done |
-| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | OpenAI Cloud | high | **168.3** | 6 | Done |
+| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **168.3** | 6 | Done |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **165.3** (+4.3) | 9 | Done |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | OpenAI Cloud | high | **168.0** | 7 | Done |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | Anthropic Cloud | high | **168.7** | 4 | Done |
