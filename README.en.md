@@ -127,7 +127,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md)<br><sup>v4.3</sup> | **30.0** | 11 min | 61.9 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **30.0** | 13 min | 100.4 ‡ | — |
 | 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | **30.0** | 14 min | 18.5 ‡ | — |
-| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | **30.0** | 18 min | 131.1 ‡ | — |
+| 5 | [GPT‑6.3 Astra (high)](docs/models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | **30.0** | 15 min | 13.7 ‡ | — |
 
 → [Classification details: overall](docs/classification.en.md#overall-rankings-cloud-included)
 

@@ -127,7 +127,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **30.0** | 11⁠분 | 61.9 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **30.0** | 13⁠분 | 100.4 ‡ | — |
 | 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md)<br><sup>v4.3</sup> | **30.0** | 14⁠분 | 18.5 ‡ | — |
-| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | **30.0** | 18⁠분 | 131.1 ‡ | — |
+| 5 | [GPT‑6.3 Astra (high)](docs/models/gpt63-astra-high.md)<br><sup>v4.3</sup> | **30.0** | 15⁠분 | 13.7 ‡ | — |
 
 → [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)
 
