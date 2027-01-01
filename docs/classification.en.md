@@ -115,7 +115,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **29.3** | 30 | 30 | 28 | 30 | 28 | 0 | 2 | 0 |
 | 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **29.3** | 30 | 29 | 29 | 30 | 28 | 0 | 2 | 0 |
 | 13 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | high | **29.0** | 29 | 28 | 30 | 29 | 28 | 0 | 3 | 0 |
-| 14 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **29.0** | 29 | 29 | 29 | 29 | 28 | 0 | 3 | 0 |
+| 14 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | medium | **29.0** | 30 | 29 | 28 | 29 | 28 | 0 | 3 | 0 |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | high | **28.7** | 29 | 29 | 28 | 30 | 26 | 0 | 4 | 0 |
 | 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **28.3** (+0.3) | 28 | 29 | 28 | 29 | 27 | 1 | 4 | 0 |
 | 17 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | medium | **27.3** (+0.3) | 27 | 27 | 28 | 27 | 27 | 1 | 7 | 0 |
@@ -146,7 +146,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 17 min | 6 min | 6 min | 6 min | 11.2 s | 7.8 s | 1 min 5 s<br>(L6-26) | 18.7 ‡ |
 | 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 45 min | 15 min | 15 min | 14 min | 29.8 s | 9.1 s | 5 min 16 s<br>(L6-27) | 221.1 ‡ |
 | 13 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 9 min | 3 min | 3 min | 3 min | 6.3 s | 4.7 s | 41.8 s<br>(L6-27) | 52.0 ‡ |
-| 14 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 11 min | 4 min | 3 min | 4 min | 7.3 s | 4.0 s | 42.6 s<br>(L6-26) | 13.8 ‡ |
+| 14 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | 9 min | 3 min | 3 min | 3 min | 6.3 s | 3.8 s | 32.0 s<br>(L6-27) | 16.7 ‡ |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 16 min | 5 min | 6 min | 5 min | 10.5 s | 7.7 s | 1 min 0 s<br>(L6-27) | 19.5 ‡ |
 | 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 2 h 4 min | 38 min | 45 min | 41 min | 1 min 23 s | 30.0 s | 16 min 30 s<br>(L6-27) | 84.0 ‡ |
 | 17 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 8 min | 3 min | 3 min | 3 min | 5.5 s | 2.2 s | 38.8 s<br>(L6-27) | 37.3 ‡ |
@@ -175,7 +175,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 31,263 | 347 | 140 | 3,408 |
 | 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 686,599 | 7,629 | 1,862 | 98,266 |
 | 13 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 47,633 | 529 | 258 | 5,851 |
-| 14 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 11,758 | 131 | 70 | 1,294 |
+| 14 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | 11,780 | 131 | 69 | 1,162 |
 | 15 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 24,842 | 276 | 112 | 2,884 |
 | 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 621,176 | 6,902 | 2,586 | 103,652 |
 | 17 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 40,094 | 445 | 80 | 5,208 |
@@ -208,7 +208,7 @@ Questions passed, averaged over 3 rounds. The number under each level is its que
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 2.7 | 7.0 | 7.0 | 6.7 | 29.3 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 6.3 | 7.0 | 29.3 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 6.3 | 7.0 | 6.7 | 29.0 |
-| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 6.0 | 29.0 |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 6.0 | 29.0 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 6.7 | 6.0 | 28.7 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3.0 | 3.0 | 3.0 | 6.7 (+0.3) | 6.0 | 6.7 | 28.3 (+0.3) |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 2.0 (+0.3) | 6.0 | 6.3 | 7.0 | 27.3 (+0.3) |
@@ -239,7 +239,7 @@ Questions passed in at least 2 of 3 rounds.
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 6 | 7 | 7 | 29 |
-| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 6 | 6 | 7 | 27 |
@@ -270,7 +270,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 7 | 7 | 6 | 28 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 5 | 7 | 28 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 6 | 7 | 6 | 28 |
-| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 5 | 28 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 6 | 4 | 26 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 3 | 3 | 3 | 6 | 6 | 6 | 27 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 6 | 6 | 7 | 27 |

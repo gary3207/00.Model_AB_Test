@@ -52,7 +52,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 평⁠균 통⁠과 / 60 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | **60.0** | 23⁠분 | 108.8 ‡ | — |
-| 🥈 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.md) | **60.0** | 27⁠분 | 34.4 ‡ | — |
+| 🥈 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.md)<br><sup>v4.3</sup> | **60.0** | 27⁠분 | 34.4 ‡ | — |
 | 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **60.0** | 29⁠분 | 112.9 ‡ | — |
 | 4 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | **60.0** | 31⁠분 | 39.9 ‡ | — |
 | 5 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md)<br><sup>v4.3</sup> | **60.0** | 43⁠분 | 41.0 ‡ | — |
@@ -103,7 +103,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | **30.0** | 4⁠분 | 41.9 ‡ | — |
 | 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **30.0** | 5⁠분 | 58.0 ‡ | — |
 | 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **30.0** | 6⁠분 | 93.0 ‡ | — |
-| 5 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.md) | **30.0** | 6⁠분 | 14.3 ‡ | — |
+| 5 | [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.md)<br><sup>v4.3</sup> | **30.0** | 6⁠분 | 14.3 ‡ | — |
 
 → [요약 전체 순위 상세 보기](docs/summary.md#전체-순위-클라우드-포함)
 

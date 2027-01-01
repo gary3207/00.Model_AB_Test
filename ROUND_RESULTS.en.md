@@ -32,7 +32,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [Claude Haiku 5.5 (xhigh)](docs/models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 164 | 164 | 164 | **164.0** (+1.0) | 165 | 159 | Done |
 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 169 | 169 | 167 | **168.3** | 170 | 165 | Done |
 | [Claude Sonnet 5.6 (medium)](docs/models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 156 | 159 | 156 | **157.0** (+9.3) | 160 | 145 | Done |
-| [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md) | OpenAI Cloud | 161 | 166 | 164 | **163.7** | 163 | 160 | Done |
+| [GPT‑6.3 Astra (medium)](docs/models/gpt63-astra-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 164 | 163 | 161 | **162.7** | 163 | 157 | Done |
 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 164 | 164 | 165 | **164.3** (+2.0) | 165 | 160 | Done |
 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 169 | 169 | 167 | **168.3** | 170 | 165 | Done |
 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 164 | 165 | 167 | **165.3** (+4.3) | 166 | 161 | Done |

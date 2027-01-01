@@ -24,13 +24,13 @@
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **140.3** (+2.3) | 20 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **151.0** (+0.7) | 19 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **153.3** (+1.0) | 18 | 3⁠회 완⁠료 |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **163.0** | 14 | 3⁠회 완⁠료 |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **163.0** | 13 | 3⁠회 완⁠료 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **161.0** (+0.7) | 16 | 3⁠회 완⁠료 |
-| [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **163.3** (+1.0) | 13 | 3⁠회 완⁠료 |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **163.3** (+1.0) | 12 | 3⁠회 완⁠료 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | Anthropic Cloud | xhigh | **164.0** (+1.0) | 11 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **168.3** | 5 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **157.0** (+9.3) | 17 | 3⁠회 완⁠료 |
-| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md) | OpenAI Cloud | medium | **163.7** | 12 | 3⁠회 완⁠료 |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **162.7** | 14 | 3⁠회 완⁠료 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md)<br><sup>v4.3</sup> | Anthropic Cloud | medium | **164.3** (+2.0) | 10 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **168.3** | 6 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **165.3** (+4.3) | 9 | 3⁠회 완⁠료 |
