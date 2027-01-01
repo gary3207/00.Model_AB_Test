@@ -4,7 +4,7 @@
 
 [← Home](README.en.md) · [Open-weight rankings](docs/open-weight.en.md) · [Overall rankings (cloud included)](docs/overall.en.md) · [Coding rankings](docs/coding.en.md) · [Reasoning rankings](docs/reasoning.en.md) · [Summary rankings](docs/summary.en.md) · [Classification rankings](docs/classification.en.md) · [Model details](docs/models.en.md) · [Difficulty, speed and memory](docs/performance.en.md) · **v4.3 scores by round** · [Benchmark and method](docs/method.en.md)
 
-Passes for rounds where all 170 questions were answered and graded. 74 of 90 rounds are done.
+Passes for rounds where all 170 questions were answered and graded. 75 of 90 rounds are done.
 
 Single-round scores are provisional and the order is not a ranking. Average is the mean number of passes per round, majority counts questions passed in at least 2 rounds, and unanimous those passed in all 3 ([explained](#average-majority-and-unanimous)). See the [open-weight](docs/open-weight.en.md) and [overall](docs/overall.en.md) rankings.
 
@@ -15,7 +15,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | 128 | 139 | 137 | **134.7** (+2.7) | 144 | 99 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | llama.cpp b13146 | 134 | 129 | 132 | **131.7** (+4.3) | 140 | 92 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | muse‑inference 0.1.0rc7 | 163 | 163 | 164 | **163.3** | 167 | 155 | Done |
-| Muse Glimmer 1.5<br>+ DFlash | llama.cpp b13494 | 162 | 167 | pending | - | - | - | Provisional (2/3) |
+| [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | 162 | 169 | 166 | **165.7** (+0.3) | 169 | 158 | Done |
 | Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
 | Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | - | - | No results yet |

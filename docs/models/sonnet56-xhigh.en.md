@@ -9,7 +9,7 @@
 | Item | Value |
 | --- | --- |
 | Paper | v4.3 (59 re-answered, 111 from v4.2) |
-| Overall rank | 8/24 |
+| Overall rank | 8/25 |
 | Open-weight rank | — |
 | Average passes (3 rounds) | **167.3** (+2.7) / 170 |
 | Majority passes (2 of 3) | 169 |
