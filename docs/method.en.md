@@ -25,17 +25,18 @@ Reasoning, summary, and classification answers must match the expected JSON in v
 
 Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and keep their v4.2 results for the 111 unchanged questions. Unmarked configurations show v4.2 scores, so conditions differ slightly.
 
-## What is a majority pass?
+## Average, majority, and unanimous
 
-Each question is answered 3 times and counts **only when at least 2 answers pass**. This reduces the effect of one lucky or unlucky round.
+All 170 questions are answered 3 times, and the average is **the number of passes in each round, added up and divided by 3**. It is shown to one decimal; rankings use the unrounded value. Area and level scores work the same way, so their sum can differ from the total by 0.1 to 0.2 because of rounding.
 
-| Example | R1 | R2 | R3 | Majority | Unanimous (3/3) |
-| --- | --- | --- | --- | --- | --- |
-| A | ○ | ○ | ○ | pass | pass |
-| B | ○ | ✕ | ○ | pass | fail |
-| C | ✕ | ○ | ✕ | fail | fail |
+| Example | R1 | R2 | R3 | Average |
+| --- | --- | --- | --- | --- |
+| A | 160 | 163 | 161 | 161.3 |
 
-It is decided per question, not by averaging rounds, so it can exceed every single-round score: when each round misses different questions, ones like B still pass. `Unanimous` (`Passed 3/3`) counts questions passed in all 3 rounds; a large gap from the majority count means results vary between rounds.
+- **Majority:** questions passed in at least 2 of 3 rounds. It can exceed every single-round score when each round misses different questions.
+- **Unanimous (3/3):** questions passed in all 3 rounds; a large gap from the average means results vary between rounds.
+
+Rankings and headline scores use the average only.
 
 ## What is a format-only failure?
 
@@ -46,7 +47,7 @@ The content is right but the submission has the wrong shape. The raw count of fo
 - When several answers were given, only the last one is checked.
 - Most checks are automatic. Answers that cannot be parsed, such as broken brackets, are included only after a manual check and count as wrong until then.
 
-`(+N)` means N more questions would reach a majority if format-only failures were accepted. It is not part of the pass count and only breaks ties.
+`(+N)` means an average of N format-only failures per round. It is not part of the pass count and only breaks ties.
 
 ## Measurement
 

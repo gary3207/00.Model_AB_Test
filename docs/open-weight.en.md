@@ -6,7 +6,7 @@
 
 Only configurations run on this Mac, without cloud models, with scores, times, tokens, memory, and settings.
 
-Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
+Scores are **the average number of questions passed over 3 rounds**, ranked by **average passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+1.3)` means an average of 1.3 answers per round had the right content but the wrong format; they do not count as passed.
 
 Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and keep their v4.2 results for the 111 unchanged questions. Unmarked configurations show v4.2 scores, so conditions differ slightly.
 
@@ -14,17 +14,17 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 60 | 49 | 29 | 29 | **167** | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 52 (+1) | 37 (+1) | 29 | 26 (+1) | **144** (+3) | 10 h 54 min | 278.7 | 38.5 GiB<br>(7.5%) |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 52 (+1) | 36 (+1) | 26 (+4) | 26 | **140** (+6) | 32 h 14 min | 95.3 | 51.7 GiB<br>(10.1%) |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 58.0 | 46.3 | 29.3 | 28.3 (+0.3) | **162.0** (+0.3) | 21 h 12 min | 77.1 ‡ | 19.6 GiB<br>(3.8%) |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 49.0 (+0.3) | 35.3 (+0.3) | 26.7 (+1.3) | 23.7 (+0.7) | **134.7** (+2.7) | 10 h 54 min | 278.7 | 38.5 GiB<br>(7.5%) |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 47.7 (+0.7) | 34.7 (+1.3) | 25.7 (+2.3) | 23.7 | **131.7** (+4.3) | 32 h 14 min | 95.3 | 51.7 GiB<br>(10.1%) |
 
 ### Scores
 
-| Rank | Configuration | Effort | Passed / 170 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **167** | 161 | 162 | 163 | 151 | 1 | 20 | 3 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **144** (+3) | 128 | 139 | 137 | 99 | 8 | 97 | 1 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **140** (+6) | 134 | 129 | 132 | 92 | 13 | 102 | 0 |
+| Rank | Configuration | Effort | Avg. passed / 170 | R1 | R2 | R3 | Majority | Unanimous (3/3) | Format only | Wrong | Unfinished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **162.0** (+0.3) | 161 | 162 | 163 | 167 | 151 | 1 | 20 | 3 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **134.7** (+2.7) | 128 | 139 | 137 | 144 | 99 | 8 | 97 | 1 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **131.7** (+4.3) | 134 | 129 | 132 | 140 | 92 | 13 | 102 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -74,19 +74,29 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 
 Open a configuration for its model files, revisions, and server arguments.
 
+## Average passes by level
+
+Questions passed, averaged over 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+
+| Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18.0 | 20.0 | 23.3 | 32.7 (+0.3) | 44.0 | 24.0 | 162.0 (+0.3) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 17.7 | 18.7 | 19.7 (+0.3) | 27.0 (+1.0) | 35.3 (+0.7) | 16.3 (+0.7) | 134.7 (+2.7) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 17.3 | 17.0 | 21.0 (+1.0) | 25.7 (+0.7) | 34.7 (+1.3) | 16.0 (+1.3) | 131.7 (+4.3) |
+
 ## Majority passes by level
 
-Questions passed in at least 2 of 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+Questions passed in at least 2 of 3 rounds.
 
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 18 | 20 | 24 | 33 | 46 | 26 | 167 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 (+2) | 36 (+1) | 18 | 144 (+3) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 17 | 19 | 22 (+1) | 27 (+1) | 38 (+2) | 17 (+2) | 140 (+6) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 | 36 | 18 | 144 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 17 | 19 | 22 | 27 | 38 | 17 | 140 |
 
 ## Unanimous passes by level (3/3)
 
-Questions passed in all 3 rounds. A large gap from the majority count means results vary between rounds.
+Questions passed in all 3 rounds. A large gap from the average means results vary between rounds.
 
 | Configuration | L1<br>18 | L2<br>20 | L3<br>24 | L4<br>33 | L5<br>48 | L6<br>27 | Total<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

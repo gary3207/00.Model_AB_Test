@@ -4,7 +4,7 @@
 
 [← Home](../README.en.md) · [Open-weight rankings](open-weight.en.md) · [Overall rankings (cloud included)](overall.en.md) · [Coding rankings](coding.en.md) · **Reasoning rankings** · [Summary rankings](summary.en.md) · [Classification rankings](classification.en.md) · [Model details](models.en.md) · [Difficulty, speed and memory](performance.en.md) · [v4.3 scores by round](../ROUND_RESULTS.en.md) · [Benchmark and method](method.en.md)
 
-Ranked by **majority passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+10)` means ten more questions would pass if answers with the right content but the wrong format were accepted; they do not count as passed.
+Scores are **the average number of questions passed over 3 rounds**, ranked by **average passes → correct answers in the wrong format → shorter time → higher tok/s**. `(+1.3)` means an average of 1.3 answers per round had the right content but the wrong format; they do not count as passed.
 
 Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and keep their v4.2 results for the 111 unchanged questions. Unmarked configurations show v4.2 scores, so conditions differ slightly. Scores, times, and tokens on this page cover only this area.
 
@@ -12,11 +12,11 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 ### Scores
 
-| Rank | Configuration | Effort | Passed / 50 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **49** | 45 | 46 | 48 | 41 | 0 | 11 | 0 |
-| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **37** (+1) | 35 | 34 | 37 | 25 | 1 | 43 | 0 |
-| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **36** (+1) | 33 | 32 | 39 | 22 | 4 | 42 | 0 |
+| Rank | Configuration | Effort | Avg. passed / 50 | R1 | R2 | R3 | Majority | Unanimous (3/3) | Format only | Wrong | Unfinished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **46.3** | 45 | 46 | 48 | 49 | 41 | 0 | 11 | 0 |
+| 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **35.3** (+0.3) | 35 | 34 | 37 | 37 | 25 | 1 | 43 | 0 |
+| 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **34.7** (+1.3) | 33 | 32 | 39 | 36 | 22 | 4 | 42 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -66,19 +66,29 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 
 Open a configuration for its model files, revisions, and server arguments.
 
+### Average passes by level
+
+Questions passed, averaged over 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+
+| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5.0 | 6.0 | 8.0 | 10.0 | 13.3 | 4.0 | 46.3 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5.0 | 5.3 | 6.0 | 7.7 (+0.3) | 9.3 | 2.0 | 35.3 (+0.3) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4.3 | 5.3 | 6.0 (+0.3) | 6.7 | 10.0 (+1.0) | 2.3 | 34.7 (+1.3) |
+
 ### Majority passes by level
 
-Questions passed in at least 2 of 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+Questions passed in at least 2 of 3 rounds.
 
 | Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 (+1) | 9 | 2 | 37 (+1) |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4 | 6 | 7 | 7 | 10 (+1) | 2 | 36 (+1) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 | 9 | 2 | 37 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4 | 6 | 7 | 7 | 10 | 2 | 36 |
 
 ### Unanimous passes by level (3/3)
 
-Questions passed in all 3 rounds. A large gap from the majority count means results vary between rounds.
+Questions passed in all 3 rounds. A large gap from the average means results vary between rounds.
 
 | Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -90,32 +100,32 @@ Questions passed in all 3 rounds. A large gap from the majority count means resu
 
 ### Scores
 
-| Rank | Configuration | Effort | Passed / 50 | R1 | R2 | R3 | Passed 3/3 | Format only | Wrong | Unfinished |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | high | **50** | 50 | 49 | 50 | 49 | 0 | 1 | 0 |
-| 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | medium | **50** | 49 | 49 | 49 | 47 | 0 | 3 | 0 |
-| 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | xhigh | **50** | 50 | 50 | 49 | 49 | 0 | 1 | 0 |
-| 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **50** | 49 | 50 | 50 | 49 | 0 | 1 | 0 |
-| 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | xhigh | **50** | 50 | 49 | 50 | 49 | 0 | 1 | 0 |
-| 6 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **50** | 50 | 50 | 50 | 50 | 0 | 0 | 0 |
-| 7 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | medium | **49** | 50 | 48 | 49 | 48 | 0 | 3 | 0 |
-| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | medium | **49** | 49 | 48 | 47 | 46 | 0 | 6 | 0 |
-| 9 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | high | **49** | 49 | 48 | 48 | 46 | 0 | 5 | 0 |
-| 10 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | xhigh | **49** | 49 | 50 | 49 | 49 | 0 | 2 | 0 |
-| 11 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **49** | 45 | 46 | 48 | 41 | 0 | 11 | 0 |
-| 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | medium | **48** | 46 | 47 | 44 | 39 | 1 | 9 | 3 |
-| 13 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | high | **47** | 49 | 47 | 48 | 47 | 0 | 6 | 0 |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **47** | 46 | 48 | 46 | 45 | 1 | 0 | 9 |
-| 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **46** | 46 | 43 | 43 | 39 | 0 | 18 | 0 |
-| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **46** | 45 | 45 | 46 | 43 | 2 | 3 | 9 |
-| 17 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **44** | 42 | 47 | 45 | 42 | 0 | 16 | 0 |
-| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **37** (+1) | 35 | 34 | 37 | 25 | 1 | 43 | 0 |
-| 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | medium | **37** | 34 | 35 | 38 | 32 | 0 | 43 | 0 |
-| 20 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | high | **37** | 38 | 34 | 37 | 31 | 0 | 41 | 0 |
-| 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **36** (+1) | 33 | 32 | 39 | 22 | 4 | 42 | 0 |
-| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **33** | 33 | 36 | 34 | 25 | 0 | 47 | 0 |
-| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | high | **28** | 27 | 26 | 30 | 21 | 0 | 67 | 0 |
-| 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | medium | **27** | 22 | 25 | 27 | 15 | 0 | 76 | 0 |
+| Rank | Configuration | Effort | Avg. passed / 50 | R1 | R2 | R3 | Majority | Unanimous (3/3) | Format only | Wrong | Unfinished |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **50.0** | 50 | 50 | 50 | 50 | 50 | 0 | 0 | 0 |
+| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | high | **49.7** | 50 | 49 | 50 | 50 | 49 | 0 | 1 | 0 |
+| 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | xhigh | **49.7** | 50 | 50 | 49 | 50 | 49 | 0 | 1 | 0 |
+| 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **49.7** | 49 | 50 | 50 | 50 | 49 | 0 | 1 | 0 |
+| 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | xhigh | **49.7** | 50 | 49 | 50 | 50 | 49 | 0 | 1 | 0 |
+| 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | xhigh | **49.3** | 49 | 50 | 49 | 49 | 49 | 0 | 2 | 0 |
+| 7 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | medium | **49.0** | 50 | 48 | 49 | 49 | 48 | 0 | 3 | 0 |
+| 8 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | medium | **49.0** | 49 | 49 | 49 | 50 | 47 | 0 | 3 | 0 |
+| 9 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | high | **48.3** | 49 | 48 | 48 | 49 | 46 | 0 | 5 | 0 |
+| 10 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | medium | **48.0** | 49 | 48 | 47 | 49 | 46 | 0 | 6 | 0 |
+| 11 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | high | **48.0** | 49 | 47 | 48 | 47 | 47 | 0 | 6 | 0 |
+| 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **46.7** (+0.3) | 46 | 48 | 46 | 47 | 45 | 1 | 0 | 9 |
+| 13 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **46.3** | 45 | 46 | 48 | 49 | 41 | 0 | 11 | 0 |
+| 14 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | medium | **45.7** (+0.3) | 46 | 47 | 44 | 48 | 39 | 1 | 9 | 3 |
+| 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **45.3** (+0.7) | 45 | 45 | 46 | 46 | 43 | 2 | 3 | 9 |
+| 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | medium | **44.7** | 42 | 47 | 45 | 44 | 42 | 0 | 16 | 0 |
+| 17 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **44.0** | 46 | 43 | 43 | 46 | 39 | 0 | 18 | 0 |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | high | **36.3** | 38 | 34 | 37 | 37 | 31 | 0 | 41 | 0 |
+| 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | medium | **35.7** | 34 | 35 | 38 | 37 | 32 | 0 | 43 | 0 |
+| 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **35.3** (+0.3) | 35 | 34 | 37 | 37 | 25 | 1 | 43 | 0 |
+| 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **34.7** (+1.3) | 33 | 32 | 39 | 36 | 22 | 4 | 42 | 0 |
+| 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **34.3** | 33 | 36 | 34 | 33 | 25 | 0 | 47 | 0 |
+| 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | high | **27.7** | 27 | 26 | 30 | 28 | 21 | 0 | 67 | 0 |
+| 24 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | medium | **24.7** | 22 | 25 | 27 | 27 | 15 | 0 | 76 | 0 |
 
 Format only, wrong, and unfinished are totals over the 3 rounds.
 
@@ -123,26 +133,26 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 34 min | 12 min | 11 min | 11 min | 13.7 s | 5.4 s | 1 min 53 s<br>(L6-08) | 89.8 ‡ |
-| 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 41 min | 13 min | 14 min | 14 min | 16.6 s | 7.9 s | 2 min 14 s<br>(L6-08) | 23.7 ‡ |
+| 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 1 h 9 min | 24 min | 23 min | 23 min | 27.7 s | 8.5 s | 3 min 45 s<br>(L6-12) | 136.3 ‡ |
+| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 34 min | 12 min | 11 min | 11 min | 13.7 s | 5.4 s | 1 min 53 s<br>(L6-08) | 89.8 ‡ |
 | 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 42 min | 14 min | 14 min | 14 min | 16.8 s | 5.5 s | 2 min 28 s<br>(L6-08) | 99.7 ‡ |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 53 min | 18 min | 17 min | 18 min | 21.1 s | 6.6 s | 2 min 49 s<br>(L6-08) | 120.3 ‡ |
 | 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 1 h 0 min | 21 min | 19 min | 19 min | 24.0 s | 9.8 s | 4 min 24 s<br>(L6-08) | 27.2 ‡ |
-| 6 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 1 h 9 min | 24 min | 23 min | 23 min | 27.7 s | 8.5 s | 3 min 45 s<br>(L6-12) | 136.3 ‡ |
+| 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 1 h 3 min | 20 min | 21 min | 21 min | 25.1 s | 11.8 s | 3 min 27 s<br>(L6-08) | 21.4 ‡ |
 | 7 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 32 min | 11 min | 11 min | 11 min | 12.9 s | 5.2 s | 1 min 49 s<br>(L6-08) | 84.5 ‡ |
-| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 37 min | 11 min | 12 min | 14 min | 14.6 s | 5.5 s | 2 min 25 s<br>(L6-12) | 107.6 ‡ |
+| 8 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 41 min | 13 min | 14 min | 14 min | 16.6 s | 7.9 s | 2 min 14 s<br>(L6-08) | 23.7 ‡ |
 | 9 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 52 min | 17 min | 17 min | 17 min | 20.8 s | 8.6 s | 2 min 49 s<br>(L6-08) | 25.8 ‡ |
-| 10 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 1 h 3 min | 20 min | 21 min | 21 min | 25.1 s | 11.8 s | 3 min 27 s<br>(L6-08) | 21.4 ‡ |
-| 11 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 9 h 26 min | 3 h 2 min | 3 h 11 min | 3 h 13 min | 3 min 46 s | 52.2 s | 28 min 53 s<br>(L6-12) | 83.6 ‡ |
-| 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 2 h 48 min | 54 min | 55 min | 59 min | 1 min 7 s | 11.3 s | 9 min 21 s<br>(L6-08) | 208.0 ‡ |
-| 13 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 46 min | 15 min | 15 min | 16 min | 18.4 s | 8.9 s | 2 min 16 s<br>(L6-08) | 19.6 ‡ |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3 h 42 min | 1 h 16 min | 1 h 16 min | 1 h 10 min | 1 min 29 s | 18.4 s | 9 min 22 s<br>(L6-08) | 220.3 ‡ |
-| 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 58 min | 18 min | 21 min | 19 min | 23.3 s | 10.6 s | 4 min 7 s<br>(L6-08) | 34.2 ‡ |
-| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 3 h 16 min | 1 h 6 min | 1 h 4 min | 1 h 6 min | 1 min 18 s | 12.7 s | 9 min 4 s<br>(L5-33) | 217.1 ‡ |
-| 17 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 33 min | 11 min | 12 min | 11 min | 13.3 s | 7.8 s | 1 min 52 s<br>(L6-12) | 18.2 ‡ |
-| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4 h 50 min | 1 h 37 min | 1 h 40 min | 1 h 34 min | 1 min 56 s | 20.0 s | 15 min 1 s<br>(L6-12) | 254.3 |
+| 10 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 37 min | 11 min | 12 min | 14 min | 14.6 s | 5.5 s | 2 min 25 s<br>(L6-12) | 107.6 ‡ |
+| 11 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 46 min | 15 min | 15 min | 16 min | 18.4 s | 8.9 s | 2 min 16 s<br>(L6-08) | 19.6 ‡ |
+| 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3 h 42 min | 1 h 16 min | 1 h 16 min | 1 h 10 min | 1 min 29 s | 18.4 s | 9 min 22 s<br>(L6-08) | 220.3 ‡ |
+| 13 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 9 h 26 min | 3 h 2 min | 3 h 11 min | 3 h 13 min | 3 min 46 s | 52.2 s | 28 min 53 s<br>(L6-12) | 83.6 ‡ |
+| 14 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 2 h 48 min | 54 min | 55 min | 59 min | 1 min 7 s | 11.3 s | 9 min 21 s<br>(L6-08) | 208.0 ‡ |
+| 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 3 h 16 min | 1 h 6 min | 1 h 4 min | 1 h 6 min | 1 min 18 s | 12.7 s | 9 min 4 s<br>(L5-33) | 217.1 ‡ |
+| 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 33 min | 11 min | 12 min | 11 min | 13.3 s | 7.8 s | 1 min 52 s<br>(L6-12) | 18.2 ‡ |
+| 17 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 58 min | 18 min | 21 min | 19 min | 23.3 s | 10.6 s | 4 min 7 s<br>(L6-08) | 34.2 ‡ |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 32 min | 11 min | 11 min | 10 min | 12.8 s | 9.6 s | 57.2 s<br>(L5-30) | 29.1 ‡ |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 22 min | 8 min | 7 min | 8 min | 8.9 s | 7.4 s | 38.7 s<br>(L5-31) | 21.7 ‡ |
-| 20 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 32 min | 11 min | 11 min | 10 min | 12.8 s | 9.6 s | 57.2 s<br>(L5-30) | 29.1 ‡ |
+| 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4 h 50 min | 1 h 37 min | 1 h 40 min | 1 h 34 min | 1 min 56 s | 20.0 s | 15 min 1 s<br>(L6-12) | 254.3 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 13 h 21 min | 3 h 55 min | 4 h 57 min | 4 h 29 min | 5 min 20 s | 57.3 s | 38 min 35 s<br>(L6-10) | 95.0 |
 | 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 4 h 33 min | 1 h 33 min | 1 h 33 min | 1 h 27 min | 1 min 49 s | 24.1 s | 13 min 38 s<br>(L5-33) | 44.7 ‡ |
 | 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 1 h 13 min | 25 min | 24 min | 23 min | 29.2 s | 19.9 s | 1 min 53 s<br>(L5-39) | 43.2 ‡ |
@@ -152,26 +162,26 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 216,986 | 1,447 | 484 | 12,445 |
-| 🥈 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 97,126 | 648 | 163 | 6,344 |
+| 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 666,623 | 4,444 | 1,168 | 37,714 |
+| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 216,986 | 1,447 | 484 | 12,445 |
 | 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 281,283 | 1,875 | 560 | 17,084 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 443,123 | 2,954 | 842 | 23,859 |
 | 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 148,035 | 987 | 232 | 13,058 |
-| 6 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 666,623 | 4,444 | 1,168 | 37,714 |
+| 6 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 107,312 | 715 | 199 | 6,870 |
 | 7 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 197,227 | 1,315 | 443 | 11,556 |
-| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 271,849 | 1,812 | 614 | 18,395 |
+| 8 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 97,126 | 648 | 163 | 6,344 |
 | 9 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 124,293 | 829 | 185 | 8,259 |
-| 10 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 107,312 | 715 | 199 | 6,870 |
-| 11 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 2,341,696 | 15,611 | 4,000 | 110,472 |
-| 12 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 2,373,518 | 15,823 | 2,283 | 128,000 |
-| 13 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 82,415 | 549 | 159 | 4,263 |
-| 14 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3,269,112 | 21,794 | 3,900 | 128,000 |
-| 15 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 155,803 | 1,039 | 340 | 13,483 |
-| 16 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 2,812,739 | 18,752 | 2,716 | 128,000 |
-| 17 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 52,244 | 348 | 122 | 4,035 |
-| 18 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4,335,424 | 28,903 | 5,345 | 209,143 |
+| 10 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 271,849 | 1,812 | 614 | 18,395 |
+| 11 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 82,415 | 549 | 159 | 4,263 |
+| 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 3,269,112 | 21,794 | 3,900 | 128,000 |
+| 13 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 2,341,696 | 15,611 | 4,000 | 110,472 |
+| 14 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 2,373,518 | 15,823 | 2,283 | 128,000 |
+| 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 2,812,739 | 18,752 | 2,716 | 128,000 |
+| 16 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 52,244 | 348 | 122 | 4,035 |
+| 17 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 155,803 | 1,039 | 340 | 13,483 |
+| 18 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 66,625 | 444 | 238 | 3,020 |
 | 19 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 39,380 | 263 | 154 | 1,469 |
-| 20 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 66,625 | 444 | 238 | 3,020 |
+| 20 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4,335,424 | 28,903 | 5,345 | 209,143 |
 | 21 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4,256,260 | 28,375 | 5,410 | 188,833 |
 | 22 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 859,303 | 5,729 | 1,020 | 45,270 |
 | 23 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 205,241 | 1,368 | 755 | 6,082 |
@@ -179,63 +189,94 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 Reasoning tokens are included. Tokenizers differ, so token counts do not map directly to text length.
 
-### Majority passes by level
+### Average passes by level
 
-Questions passed in at least 2 of 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
+Questions passed, averaged over 3 rounds. The number under each level is its question count; L1 is the easiest and L6 the hardest.
 
 | Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 6.0 | 50.0 |
+| [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 5.0 | 5.7 | 8.0 | 10.0 | 15.0 | 6.0 | 49.7 |
+| [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 5.0 | 5.7 | 8.0 | 10.0 | 15.0 | 6.0 | 49.7 |
+| [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 10.0 | 14.7 | 6.0 | 49.7 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 5.7 | 49.7 |
+| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 5.3 | 49.3 |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 5.0 | 5.3 | 8.0 | 10.0 | 15.0 | 5.7 | 49.0 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 5.0 | 49.0 |
+| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 5.0 | 6.0 | 8.0 | 9.7 | 14.0 | 5.7 | 48.3 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 10.0 | 13.7 | 5.3 | 48.0 |
+| [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 4.0 | 48.0 |
+| [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 9.7 (+0.3) | 14.0 | 4.0 | 46.7 (+0.3) |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5.0 | 6.0 | 8.0 | 10.0 | 13.3 | 4.0 | 46.3 |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 8.0 (+0.3) | 13.7 | 5.0 | 45.7 (+0.3) |
+| [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 5.0 | 5.7 (+0.3) | 8.0 | 9.0 (+0.3) | 13.7 | 4.0 | 45.3 (+0.7) |
+| [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 5.0 | 6.0 | 8.0 | 9.3 | 14.0 | 2.3 | 44.7 |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 9.3 | 12.7 | 3.0 | 44.0 |
+| [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 6.7 | 8.3 | 9.3 | 1.0 | 36.3 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 8.3 | 8.3 | 0.0 | 35.7 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5.0 | 5.3 | 6.0 | 7.7 (+0.3) | 9.3 | 2.0 | 35.3 (+0.3) |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4.3 | 5.3 | 6.0 (+0.3) | 6.7 | 10.0 (+1.0) | 2.3 | 34.7 (+1.3) |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 5.0 | 5.7 | 6.7 | 8.7 | 7.7 | 0.7 | 34.3 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 6.0 | 7.0 | 3.7 | 0.0 | 27.7 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 5.0 | 4.7 | 6.0 | 6.7 | 2.3 | 0.0 | 24.7 |
+
+### Majority passes by level
+
+Questions passed in at least 2 of 3 rounds.
+
+| Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
-| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 14 | 6 | 49 |
-| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 5 | 6 | 8 | 10 | 14 | 6 | 49 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 9 | 15 | 5 | 48 |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
+| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 5 | 6 | 8 | 10 | 14 | 6 | 49 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 14 | 6 | 49 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 5 | 6 | 8 | 10 | 15 | 3 | 47 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 14 | 4 | 47 |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 13 | 4 | 46 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 9 | 15 | 5 | 48 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 9 | 14 | 4 | 46 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 5 | 6 | 8 | 9 | 14 | 2 | 44 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 (+1) | 9 | 2 | 37 (+1) |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 9 | 9 | 0 | 37 |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 13 | 4 | 46 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 9 | 9 | 1 | 37 |
-| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4 | 6 | 7 | 7 | 10 (+1) | 2 | 36 (+1) |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 9 | 9 | 0 | 37 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 | 9 | 2 | 37 |
+| [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4 | 6 | 7 | 7 | 10 | 2 | 36 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 8 | 7 | 0 | 33 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 7 | 7 | 3 | 0 | 28 |
 | [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | 5 | 5 | 7 | 8 | 2 | 0 | 27 |
 
 ### Unanimous passes by level (3/3)
 
-Questions passed in all 3 rounds. A large gap from the majority count means results vary between rounds.
+Questions passed in all 3 rounds. A large gap from the average means results vary between rounds.
 
 | Configuration | L1<br>5 | L2<br>6 | L3<br>8 | L4<br>10 | L5<br>15 | L6<br>6 | Total<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
-| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 3 | 47 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 14 | 6 | 49 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
-| [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
-| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 5 | 5 | 8 | 10 | 15 | 5 | 48 |
-| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 13 | 4 | 46 |
-| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 5 | 6 | 8 | 9 | 13 | 5 | 46 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5 | 6 | 8 | 10 | 10 | 2 | 41 |
-| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 5 | 11 | 4 | 39 |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 5 | 5 | 8 | 10 | 15 | 5 | 48 |
+| [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 3 | 47 |
+| [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 5 | 6 | 8 | 9 | 13 | 5 | 46 |
+| [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 13 | 4 | 46 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 5 | 6 | 8 | 10 | 15 | 3 | 47 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 9 | 13 | 4 | 45 |
-| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 8 | 11 | 1 | 39 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 5 | 6 | 8 | 10 | 10 | 2 | 41 |
+| [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 5 | 11 | 4 | 39 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 5 | 5 | 8 | 8 | 13 | 4 | 43 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 5 | 6 | 8 | 9 | 13 | 1 | 42 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 4 | 3 | 5 | 7 | 1 | 25 |
-| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 6 | 7 | 0 | 32 |
+| [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 8 | 11 | 1 | 39 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 5 | 7 | 8 | 0 | 31 |
+| [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 6 | 7 | 0 | 32 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5 | 4 | 3 | 5 | 7 | 1 | 25 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4 | 4 | 4 | 3 | 6 | 1 | 22 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 5 | 5 | 5 | 8 | 2 | 0 | 25 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | 5 | 6 | 3 | 5 | 2 | 0 | 21 |
