@@ -35,7 +35,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **168.3** | 6 | Done |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **165.3** (+4.3) | 9 | Done |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | OpenAI Cloud | high | **168.0** | 7 | Done |
-| [Claude Opus 5.6 (high)](models/opus56-high.en.md) | Anthropic Cloud | high | **168.7** | 4 | Done |
+| [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **168.7** | 4 | Done |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | OpenAI Cloud | xhigh | **169.3** | 🥈 | Done |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | xhigh | **167.3** (+2.7) | 8 | Done |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | OpenAI Cloud | xhigh | **169.3** | 🥉 | Done |

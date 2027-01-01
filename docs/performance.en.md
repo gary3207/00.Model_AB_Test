@@ -13,7 +13,7 @@ Questions passed, averaged over 3 rounds. The number under each level is its que
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18.0 | 19.7 | 24.0 | 33.0 | 48.0 | 27.0 | 169.7 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18.0 | 20.0 | 24.0 | 33.0 | 47.7 | 26.7 | 169.3 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18.0 | 20.0 | 24.0 | 33.0 | 48.0 | 26.3 | 169.3 |
-| [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18.0 | 19.7 | 24.0 | 32.3 | 48.0 | 26.7 | 168.7 |
+| [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 18.0 | 19.7 | 24.0 | 32.3 | 48.0 | 26.7 | 168.7 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 33.0 | 48.0 | 25.3 | 168.3 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.7 | 47.7 | 26.0 | 168.3 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.0 | 20.0 | 24.0 | 33.0 | 48.0 | 25.0 | 168.0 |
@@ -44,7 +44,7 @@ Questions passed in at least 2 of 3 rounds.
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
-| [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
+| [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
@@ -75,7 +75,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 18 | 19 | 24 | 33 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
-| [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
+| [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 22 | 165 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
@@ -104,7 +104,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.en.md) | 94.9 ‡ | 1 h 26 min | — | — |
 | 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.en.md) | 26.6 ‡ | 2 h 29 min | — | — |
 | 🥉 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 19.6 ‡ | 3 h 0 min | — | — |
-| 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md) | 85.4 ‡ | 1 h 10 min | — | — |
+| 4 | [Claude Opus 5.6 (high)](models/opus56-high.en.md)<br><sup>v4.3</sup> | 82.3 ‡ | 1 h 11 min | — | — |
 | 5 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 26.7 ‡ | 1 h 28 min | — | — |
 | 6 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 27.4 ‡ | 1 h 55 min | — | — |
 | 7 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.9 ‡ | 2 h 8 min | — | — |

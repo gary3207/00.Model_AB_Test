@@ -35,7 +35,7 @@
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **168.3** | 6 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **165.3** (+4.3) | 9 | 3⁠회 완⁠료 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | OpenAI Cloud | high | **168.0** | 7 | 3⁠회 완⁠료 |
-| [Claude Opus 5.6 (high)](models/opus56-high.md) | Anthropic Cloud | high | **168.7** | 4 | 3⁠회 완⁠료 |
+| [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | Anthropic Cloud | high | **168.7** | 4 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | OpenAI Cloud | xhigh | **169.3** | 🥈 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | Anthropic Cloud | xhigh | **167.3** (+2.7) | 8 | 3⁠회 완⁠료 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | OpenAI Cloud | xhigh | **169.3** | 🥉 | 3⁠회 완⁠료 |

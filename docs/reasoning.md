@@ -103,7 +103,7 @@
 | 순⁠위 | 구⁠성 | 추⁠론 강⁠도 | 평⁠균 통⁠과 / 50 | 1⁠회 | 2⁠회 | 3⁠회 | 다⁠수⁠결 | 만⁠장⁠일⁠치 (3/3) | 형⁠식⁠만 틀⁠림 | 실⁠제 오⁠답 | 답 미⁠완⁠성 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | xhigh | **50.0** | 50 | 50 | 50 | 50 | 50 | 0 | 0 | 0 |
-| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md) | high | **49.7** | 50 | 49 | 50 | 50 | 49 | 0 | 1 | 0 |
+| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | high | **49.7** | 50 | 49 | 50 | 50 | 49 | 0 | 1 | 0 |
 | 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | xhigh | **49.7** | 50 | 50 | 49 | 50 | 49 | 0 | 1 | 0 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | high | **49.7** | 49 | 50 | 50 | 50 | 49 | 0 | 1 | 0 |
 | 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | xhigh | **49.7** | 50 | 49 | 50 | 50 | 49 | 0 | 1 | 0 |
@@ -134,7 +134,7 @@
 | 순⁠위 | 구⁠성 | 3⁠회 합⁠계 | 1⁠회 | 2⁠회 | 3⁠회 | 문⁠항 평⁠균 | 문⁠항 중⁠앙⁠값 | 가⁠장 긴 문⁠항 | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 1⁠시⁠간 9⁠분 | 24⁠분 | 23⁠분 | 23⁠분 | 27.7⁠초 | 8.5⁠초 | 3⁠분 45⁠초<br>(L6-12) | 136.3 ‡ |
-| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 34⁠분 | 12⁠분 | 11⁠분 | 11⁠분 | 13.7⁠초 | 5.4⁠초 | 1⁠분 53⁠초<br>(L6-08) | 89.8 ‡ |
+| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 34⁠분 | 11⁠분 | 11⁠분 | 12⁠분 | 13.7⁠초 | 5.6⁠초 | 1⁠분 42⁠초<br>(L6-08) | 86.8 ‡ |
 | 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 42⁠분 | 14⁠분 | 14⁠분 | 14⁠분 | 16.8⁠초 | 5.5⁠초 | 2⁠분 28⁠초<br>(L6-08) | 99.7 ‡ |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 53⁠분 | 18⁠분 | 17⁠분 | 18⁠분 | 21.1⁠초 | 6.6⁠초 | 2⁠분 49⁠초<br>(L6-08) | 120.3 ‡ |
 | 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 1⁠시⁠간 0⁠분 | 21⁠분 | 19⁠분 | 19⁠분 | 24.0⁠초 | 9.8⁠초 | 4⁠분 24⁠초<br>(L6-08) | 27.2 ‡ |
@@ -163,7 +163,7 @@
 | 순⁠위 | 구⁠성 | 3⁠회 합⁠계 | 문⁠항 평⁠균 | 문⁠항 중⁠앙⁠값 | 최⁠대 |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 666,623 | 4,444 | 1,168 | 37,714 |
-| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md) | 216,986 | 1,447 | 484 | 12,445 |
+| 🥈 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 213,289 | 1,422 | 494 | 11,286 |
 | 🥉 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 281,283 | 1,875 | 560 | 17,084 |
 | 4 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 443,123 | 2,954 | 842 | 23,859 |
 | 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 148,035 | 987 | 232 | 13,058 |
@@ -196,7 +196,7 @@
 | 구⁠성 | L1 · 하⁠<br>5 | L2 · 중⁠하⁠<br>6 | L3 · 중⁠<br>8 | L4 · 중⁠상⁠<br>10 | L5 · 상⁠<br>15 | L6 · 최⁠상⁠<br>6 | 합⁠계⁠<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 6.0 | 50.0 |
-| [Claude Opus 5.6 (high)](models/opus56-high.md) | 5.0 | 5.7 | 8.0 | 10.0 | 15.0 | 6.0 | 49.7 |
+| [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 5.0 | 5.7 | 8.0 | 10.0 | 15.0 | 6.0 | 49.7 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 5.0 | 5.7 | 8.0 | 10.0 | 15.0 | 6.0 | 49.7 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 5.0 | 6.0 | 8.0 | 10.0 | 14.7 | 6.0 | 49.7 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 5.0 | 6.0 | 8.0 | 10.0 | 15.0 | 5.7 | 49.7 |
@@ -227,7 +227,7 @@
 | 구⁠성 | L1 · 하⁠<br>5 | L2 · 중⁠하⁠<br>6 | L3 · 중⁠<br>8 | L4 · 중⁠상⁠<br>10 | L5 · 상⁠<br>15 | L6 · 최⁠상⁠<br>6 | 합⁠계⁠<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
-| [Claude Opus 5.6 (high)](models/opus56-high.md) | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
+| [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
@@ -258,7 +258,7 @@
 | 구⁠성 | L1 · 하⁠<br>5 | L2 · 중⁠하⁠<br>6 | L3 · 중⁠<br>8 | L4 · 중⁠상⁠<br>10 | L5 · 상⁠<br>15 | L6 · 최⁠상⁠<br>6 | 합⁠계⁠<br>50 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 15 | 6 | 50 |
-| [Claude Opus 5.6 (high)](models/opus56-high.md) | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
+| [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md) | 5 | 5 | 8 | 10 | 15 | 6 | 49 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 5 | 6 | 8 | 10 | 14 | 6 | 49 |
 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 5 | 6 | 8 | 10 | 15 | 5 | 49 |
