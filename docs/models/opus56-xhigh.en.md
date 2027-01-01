@@ -8,17 +8,17 @@
 
 | Item | Value |
 | --- | --- |
-| Paper | v4.2 |
+| Paper | v4.3 (59 re-answered, 111 from v4.2) |
 | Overall rank | 1/24 |
 | Open-weight rank | — |
 | Average passes (3 rounds) | **169.7** / 170 |
 | Majority passes (2 of 3) | 170 |
 | Unanimous passes (3/3) | 169 |
-| Total time (3 rounds) | 1 h 26 min |
-| Mean / median per question | 10.2 s / 4.4 s |
-| Longest question | 2 min 28 s (L6-08) |
-| tok/s | 94.9 ‡ |
-| Output tokens: total / mean / maximum | 563,262 / 1,104 / 17,084 |
+| Total time (3 rounds) | 1 h 28 min |
+| Mean / median per question | 10.4 s / 4.8 s |
+| Longest question | 2 min 12 s (L6-08) |
+| tok/s | 89.5 ‡ |
+| Output tokens: total / mean / maximum | 565,170 / 1,108 / 16,093 |
 | Peak server RSS | — |
 | Peak system wired | — |
 
@@ -26,9 +26,9 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **170** | 0 | 0 | 0 | 29 min | 186,877 | — | — |
-| R2 | **170** | 0 | 0 | 0 | 29 min | 188,834 | — | — |
-| R3 | **169** | 0 | 1 | 0 | 28 min | 187,551 | — | — |
+| R1 | **170** | 0 | 0 | 0 | 29 min | 184,606 | — | — |
+| R2 | **170** | 0 | 0 | 0 | 30 min | 192,013 | — | — |
+| R3 | **169** | 0 | 1 | 0 | 29 min | 188,551 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -37,20 +37,20 @@ Format only means the content was checked against the answer key and is right. U
 | Area | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **60.0** | 60 | 60 | 60 | 60 | 60 | 60 | 29 min | 9.7 s | 112.9 ‡ |
-| Reasoning | **49.7** | 50 | 50 | 50 | 49 | 50 | 49 | 42 min | 16.8 s | 99.7 ‡ |
+| Reasoning | **49.7** | 50 | 50 | 50 | 49 | 50 | 49 | 43 min | 17.1 s | 95.7 ‡ |
 | Summary | **30.0** | 30 | 30 | 30 | 30 | 30 | 30 | 5 min | 3.4 s | 58.0 ‡ |
-| Classification | **30.0** | 30 | 30 | 30 | 30 | 30 | 30 | 10 min | 6.8 s | 78.8 ‡ |
+| Classification | **30.0** | 30 | 30 | 30 | 30 | 30 | 30 | 11 min | 7.3 s | 61.9 ‡ |
 
 ## Scores by level
 
 | Level | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | **18.0** | 18 | 18 | 18 | 18 | 18 | 18 | 1 min | 1.5 s | 32.5 ‡ |
-| L2 | **19.7** | 20 | 20 | 20 | 19 | 20 | 19 | 2 min | 2.0 s | 57.9 ‡ |
-| L3 | **24.0** | 24 | 24 | 24 | 24 | 24 | 24 | 4 min | 3.5 s | 95.2 ‡ |
-| L4 | **33.0** | 33 | 33 | 33 | 33 | 33 | 33 | 9 min | 5.3 s | 94.6 ‡ |
-| L5 | **48.0** | 48 | 48 | 48 | 48 | 48 | 48 | 38 min | 15.6 s | 109.6 ‡ |
-| L6 | **27.0** | 27 | 27 | 27 | 27 | 27 | 27 | 33 min | 24.2 s | 107.3 ‡ |
+| L1 | **18.0** | 18 | 18 | 18 | 18 | 18 | 18 | 2 min | 1.7 s | 31.4 ‡ |
+| L2 | **19.7** | 20 | 20 | 20 | 19 | 20 | 19 | 2 min | 2.2 s | 52.8 ‡ |
+| L3 | **24.0** | 24 | 24 | 24 | 24 | 24 | 24 | 4 min | 3.7 s | 95.0 ‡ |
+| L4 | **33.0** | 33 | 33 | 33 | 33 | 33 | 33 | 9 min | 5.5 s | 80.7 ‡ |
+| L5 | **48.0** | 48 | 48 | 48 | 48 | 48 | 48 | 39 min | 16.1 s | 108.9 ‡ |
+| L6 | **27.0** | 27 | 27 | 27 | 27 | 27 | 27 | 32 min | 23.7 s | 105.8 ‡ |
 
 ## Run settings
 
