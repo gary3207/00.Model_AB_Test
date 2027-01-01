@@ -28,8 +28,8 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 30.0 | **169.7** | 1⁠시⁠간 28⁠분 | 89.5 ‡ | — |
-| 🥈 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | 59.7 | 49.7 | 30.0 | 30.0 | **169.3** | 2⁠시⁠간 29⁠분 | 26.6 ‡ | — |
-| 🥉 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md) | 60.0 | 49.3 | 30.0 | 30.0 | **169.3** | 3⁠시⁠간 0⁠분 | 19.6 ‡ | — |
+| 🥈 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md) | 60.0 | 49.3 | 30.0 | 30.0 | **169.3** | 3⁠시⁠간 0⁠분 | 19.6 ‡ | — |
+| 🥉 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 59.7 | 49.7 | 30.0 | 29.7 | **169.0** | 2⁠시⁠간 29⁠분 | 26.8 ‡ | — |
 | 4 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 29.0 | **168.7** | 1⁠시⁠간 11⁠분 | 82.3 ‡ | — |
 | 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 60.0 | 49.0 | 29.3 | 30.0 | **168.3** | 1⁠시⁠간 28⁠분 | 26.7 ‡ | — |
 
@@ -79,7 +79,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | **49.7** | 34⁠분 | 86.8 ‡ | — |
 | 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **49.7** | 43⁠분 | 95.7 ‡ | — |
 | 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **49.7** | 53⁠분 | 120.3 ‡ | — |
-| 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | **49.7** | 1⁠시⁠간 0⁠분 | 27.2 ‡ | — |
+| 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | **49.7** | 1⁠시⁠간 0⁠분 | 27.6 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 
@@ -127,7 +127,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 | 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **30.0** | 11⁠분 | 61.9 ‡ | — |
 | 🥉 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **30.0** | 13⁠분 | 100.4 ‡ | — |
 | 4 | [GPT‑6.2 Sol (high)](docs/models/gpt62-sol-high.md)<br><sup>v4.3</sup> | **30.0** | 14⁠분 | 18.5 ‡ | — |
-| 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md) | **30.0** | 18⁠분 | 19.4 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | **30.0** | 18⁠분 | 131.1 ‡ | — |
 
 → [분류 전체 순위 상세 보기](docs/classification.md#전체-순위-클라우드-포함)
 

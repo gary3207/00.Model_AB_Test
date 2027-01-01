@@ -38,7 +38,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 164 | 165 | 167 | **165.3** (+4.3) | 166 | 161 | Done |
 | [GPT‑6.3 Astra (high)](docs/models/gpt63-astra-high.en.md) | OpenAI Cloud | 169 | 167 | 168 | **168.0** | 167 | 167 | Done |
 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 169 | 167 | 170 | **168.7** | 169 | 167 | Done |
-| [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md) | OpenAI Cloud | 170 | 169 | 169 | **169.3** | 170 | 168 | Done |
+| [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 168 | 170 | 169 | **169.0** | 170 | 167 | Done |
 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 168 | 168 | 166 | **167.3** (+2.7) | 169 | 164 | Done |
 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.en.md) | OpenAI Cloud | 169 | 170 | 169 | **169.3** | 169 | 169 | Done |
 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md)<br><sup>v4.3</sup> | Anthropic Cloud | 170 | 170 | 169 | **169.7** | 170 | 169 | Done |

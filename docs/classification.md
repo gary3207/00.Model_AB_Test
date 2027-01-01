@@ -106,11 +106,11 @@
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | xhigh | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 🥉 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | high | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
 | 4 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | high | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | xhigh | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 6 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | xhigh | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 7 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | high | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 8 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | xhigh | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
-| 9 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | medium | **29.7** | 29 | 30 | 30 | 30 | 29 | 0 | 1 | 0 |
+| 5 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | xhigh | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 6 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | high | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | xhigh | **30.0** | 30 | 30 | 30 | 30 | 30 | 0 | 0 | 0 |
+| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | medium | **29.7** | 29 | 30 | 30 | 30 | 29 | 0 | 1 | 0 |
+| 9 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | xhigh | **29.7** | 29 | 30 | 30 | 30 | 29 | 0 | 1 | 0 |
 | 10 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | high | **29.7** | 30 | 29 | 30 | 30 | 29 | 0 | 1 | 0 |
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | xhigh | **29.3** | 30 | 30 | 28 | 30 | 28 | 0 | 2 | 0 |
 | 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | xhigh | **29.3** | 30 | 29 | 29 | 30 | 28 | 0 | 2 | 0 |
@@ -137,11 +137,11 @@
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 11⁠분 | 4⁠분 | 4⁠분 | 4⁠분 | 7.3⁠초 | 4.8⁠초 | 50.4⁠초<br>(L6-27) | 61.9 ‡ |
 | 🥉 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 13⁠분 | 5⁠분 | 4⁠분 | 4⁠분 | 8.5⁠초 | 4.6⁠초 | 1⁠분 15⁠초<br>(L6-27) | 100.4 ‡ |
 | 4 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 14⁠분 | 5⁠분 | 5⁠분 | 5⁠분 | 9.5⁠초 | 6.6⁠초 | 1⁠분 2⁠초<br>(L6-27) | 18.5 ‡ |
-| 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 11.9⁠초 | 7.8⁠초 | 1⁠분 50⁠초<br>(L6-27) | 19.4 ‡ |
-| 6 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18⁠분 | 6⁠분 | 5⁠분 | 6⁠분 | 11.9⁠초 | 6.0⁠초 | 2⁠분 12⁠초<br>(L6-27) | 131.1 ‡ |
-| 7 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.1⁠초 | 9.4⁠초 | 55.2⁠초<br>(L6-27) | 11.1 ‡ |
-| 8 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 21⁠분 | 7⁠분 | 7⁠분 | 8⁠분 | 13.8⁠초 | 10.0⁠초 | 1⁠분 22⁠초<br>(L6-27) | 12.9 ‡ |
-| 9 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 10⁠분 | 4⁠분 | 3⁠분 | 3⁠분 | 6.6⁠초 | 3.9⁠초 | 49.0⁠초<br>(L6-27) | 87.6 ‡ |
+| 5 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18⁠분 | 6⁠분 | 5⁠분 | 6⁠분 | 11.9⁠초 | 6.0⁠초 | 2⁠분 12⁠초<br>(L6-27) | 131.1 ‡ |
+| 6 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.1⁠초 | 9.4⁠초 | 55.2⁠초<br>(L6-27) | 11.1 ‡ |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 21⁠분 | 7⁠분 | 7⁠분 | 8⁠분 | 13.8⁠초 | 10.0⁠초 | 1⁠분 22⁠초<br>(L6-27) | 12.9 ‡ |
+| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 10⁠분 | 4⁠분 | 3⁠분 | 3⁠분 | 6.6⁠초 | 3.9⁠초 | 49.0⁠초<br>(L6-27) | 87.6 ‡ |
+| 9 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 18⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 12.1⁠초 | 9.3⁠초 | 1⁠분 41⁠초<br>(L6-27) | 18.2 ‡ |
 | 10 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 31⁠분 | 10⁠분 | 11⁠분 | 11⁠분 | 20.5⁠초 | 7.8⁠초 | 3⁠분 41⁠초<br>(L6-26) | 199.1 ‡ |
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | 17⁠분 | 6⁠분 | 6⁠분 | 6⁠분 | 11.2⁠초 | 7.8⁠초 | 1⁠분 5⁠초<br>(L6-26) | 18.7 ‡ |
 | 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 45⁠분 | 15⁠분 | 15⁠분 | 14⁠분 | 29.8⁠초 | 9.1⁠초 | 5⁠분 16⁠초<br>(L6-27) | 221.1 ‡ |
@@ -166,11 +166,11 @@
 | 🥈 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 60,766 | 675 | 302 | 7,352 |
 | 🥉 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 98,221 | 1,091 | 446 | 11,652 |
 | 4 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 23,707 | 263 | 96 | 2,968 |
-| 5 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 31,671 | 352 | 126 | 5,376 |
-| 6 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 172,579 | 1,918 | 792 | 27,174 |
-| 7 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 17,779 | 198 | 92 | 1,825 |
-| 8 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 25,427 | 283 | 124 | 3,608 |
-| 9 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 65,588 | 729 | 330 | 7,569 |
+| 5 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 172,579 | 1,918 | 792 | 27,174 |
+| 6 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 17,779 | 198 | 92 | 1,825 |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 25,427 | 283 | 124 | 3,608 |
+| 8 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 65,588 | 729 | 330 | 7,569 |
+| 9 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 30,744 | 342 | 126 | 4,896 |
 | 10 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 439,800 | 4,887 | 1,615 | 56,685 |
 | 11 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | 31,263 | 347 | 140 | 3,408 |
 | 12 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 686,599 | 7,629 | 1,862 | 98,266 |
@@ -199,11 +199,11 @@
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
-| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 7.0 | 30.0 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 3.0 | 2.7 | 3.0 | 7.0 | 7.0 | 7.0 | 29.7 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 7.0 | 6.7 | 29.7 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 6.7 | 7.0 | 29.7 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 2.7 | 7.0 | 7.0 | 6.7 | 29.3 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 3.0 | 3.0 | 3.0 | 7.0 | 6.3 | 7.0 | 29.3 |
@@ -230,11 +230,11 @@
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
-| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
@@ -261,11 +261,11 @@
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
-| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 3 | 3 | 3 | 7 | 7 | 7 | 30 |
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 3 | 2 | 3 | 7 | 7 | 7 | 29 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 7 | 6 | 29 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 6 | 7 | 29 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 2 | 7 | 7 | 6 | 28 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 3 | 3 | 3 | 7 | 5 | 7 | 28 |

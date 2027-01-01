@@ -8,17 +8,17 @@
 
 | Item | Value |
 | --- | --- |
-| Paper | v4.2 |
-| Overall rank | 2/24 |
+| Paper | v4.3 (59 re-answered, 111 from v4.2) |
+| Overall rank | 3/24 |
 | Open-weight rank | — |
-| Average passes (3 rounds) | **169.3** / 170 |
+| Average passes (3 rounds) | **169.0** / 170 |
 | Majority passes (2 of 3) | 170 |
-| Unanimous passes (3/3) | 168 |
+| Unanimous passes (3/3) | 167 |
 | Total time (3 rounds) | 2 h 29 min |
-| Mean / median per question | 17.5 s / 8.1 s |
-| Longest question | 4 min 24 s (L6-08) |
-| tok/s | 26.6 ‡ |
-| Output tokens: total / mean / maximum | 359,844 / 706 / 13,058 |
+| Mean / median per question | 17.5 s / 8.4 s |
+| Longest question | 2 min 53 s (L6-08) |
+| tok/s | 26.8 ‡ |
+| Output tokens: total / mean / maximum | 358,825 / 704 / 8,475 |
 | Peak server RSS | — |
 | Peak system wired | — |
 
@@ -26,9 +26,9 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **170** | 0 | 0 | 0 | 50 min | 121,477 | — | — |
-| R2 | **169** | 0 | 1 | 0 | 48 min | 117,156 | — | — |
-| R3 | **169** | 0 | 1 | 0 | 50 min | 121,211 | — | — |
+| R1 | **168** | 0 | 2 | 0 | 48 min | 115,779 | — | — |
+| R2 | **170** | 0 | 0 | 0 | 49 min | 118,450 | — | — |
+| R3 | **169** | 0 | 1 | 0 | 52 min | 124,596 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -37,20 +37,20 @@ Format only means the content was checked against the answer key and is right. U
 | Area | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **59.7** | 60 | 60 | 60 | 59 | 60 | 59 | 1 h 1 min | 20.3 s | 43.4 ‡ |
-| Reasoning | **49.7** | 50 | 50 | 49 | 50 | 50 | 49 | 1 h 0 min | 24.0 s | 27.2 ‡ |
+| Reasoning | **49.7** | 50 | 49 | 50 | 50 | 50 | 49 | 1 h 0 min | 24.0 s | 27.6 ‡ |
 | Summary | **30.0** | 30 | 30 | 30 | 30 | 30 | 30 | 10 min | 6.8 s | 16.4 ‡ |
-| Classification | **30.0** | 30 | 30 | 30 | 30 | 30 | 30 | 18 min | 11.9 s | 19.4 ‡ |
+| Classification | **29.7** | 30 | 29 | 30 | 30 | 30 | 29 | 18 min | 12.1 s | 18.2 ‡ |
 
 ## Scores by level
 
 | Level | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | **18.0** | 18 | 18 | 18 | 18 | 18 | 18 | 3 min | 2.9 s | 14.1 ‡ |
-| L2 | **20.0** | 20 | 20 | 20 | 20 | 20 | 20 | 5 min | 4.9 s | 19.6 ‡ |
-| L3 | **24.0** | 24 | 24 | 24 | 24 | 24 | 24 | 9 min | 7.4 s | 26.0 ‡ |
-| L4 | **33.0** | 33 | 33 | 33 | 33 | 33 | 33 | 17 min | 10.2 s | 23.4 ‡ |
-| L5 | **47.7** | 48 | 48 | 48 | 47 | 48 | 47 | 59 min | 24.7 s | 43.2 ‡ |
-| L6 | **26.7** | 27 | 27 | 26 | 27 | 27 | 26 | 56 min | 41.6 s | 45.0 ‡ |
+| L1 | **18.0** | 18 | 18 | 18 | 18 | 18 | 18 | 2 min | 2.6 s | 15.0 ‡ |
+| L2 | **20.0** | 20 | 20 | 20 | 20 | 20 | 20 | 4 min | 4.2 s | 20.3 ‡ |
+| L3 | **24.0** | 24 | 24 | 24 | 24 | 24 | 24 | 9 min | 7.4 s | 27.2 ‡ |
+| L4 | **33.0** | 33 | 33 | 33 | 33 | 33 | 33 | 17 min | 10.6 s | 25.1 ‡ |
+| L5 | **47.7** | 48 | 48 | 48 | 47 | 48 | 47 | 1 h 1 min | 25.2 s | 42.5 ‡ |
+| L6 | **26.3** | 27 | 25 | 27 | 27 | 27 | 25 | 55 min | 41.1 s | 43.4 ‡ |
 
 ## Run settings
 
@@ -260,9 +260,9 @@ Format only means the content was checked against the answer key and is right. U
 | L6-05 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-06 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-07 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-08 | Reasoning | ✅ | ❌ | ✅ | 2/3 | ✅ |
+| L6-08 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-09 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-10 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
+| L6-10 | Reasoning | ❌ | ✅ | ✅ | 2/3 | ✅ |
 | L6-11 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-12 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-13 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
@@ -279,6 +279,6 @@ Format only means the content was checked against the answer key and is right. U
 | L6-24 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-25 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-26 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-27 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
+| L6-27 | Classification | ❌ | ✅ | ✅ | 2/3 | ✅ |
 
 </details>

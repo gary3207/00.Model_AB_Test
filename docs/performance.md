@@ -11,8 +11,8 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 18.0 | 19.7 | 24.0 | 33.0 | 48.0 | 27.0 | 169.7 |
-| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18.0 | 20.0 | 24.0 | 33.0 | 47.7 | 26.7 | 169.3 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18.0 | 20.0 | 24.0 | 33.0 | 48.0 | 26.3 | 169.3 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 33.0 | 47.7 | 26.3 | 169.0 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 18.0 | 19.7 | 24.0 | 32.3 | 48.0 | 26.7 | 168.7 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 33.0 | 48.0 | 25.3 | 168.3 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.7 | 47.7 | 26.0 | 168.3 |
@@ -42,8 +42,8 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
-| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 48 | 27 | 169 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 27 | 170 |
@@ -73,8 +73,8 @@
 | 구⁠성 | L1 · 하⁠<br>18 | L2 · 중⁠하⁠<br>20 | L3 · 중⁠<br>24 | L4 · 중⁠상⁠<br>33 | L5 · 상⁠<br>48 | L6 · 최⁠상⁠<br>27 | 합⁠계⁠<br>170 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 33 | 48 | 27 | 169 |
-| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 18 | 20 | 24 | 33 | 47 | 26 | 168 |
 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 18 | 20 | 24 | 33 | 48 | 26 | 169 |
+| [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 25 | 167 |
 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 32 | 48 | 26 | 167 |
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 48 | 22 | 165 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
@@ -102,8 +102,8 @@
 | 순⁠위 | 구⁠성 | tok/s | 총 소⁠요⁠시⁠간 | 서⁠버 RSS | 시⁠스⁠템 wired |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Claude Opus 5.6 (xhigh)](models/opus56-xhigh.md)<br><sup>v4.3</sup> | 89.5 ‡ | 1⁠시⁠간 28⁠분 | — | — |
-| 🥈 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md) | 26.6 ‡ | 2⁠시⁠간 29⁠분 | — | — |
-| 🥉 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 19.6 ‡ | 3⁠시⁠간 0⁠분 | — | — |
+| 🥈 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.md) | 19.6 ‡ | 3⁠시⁠간 0⁠분 | — | — |
+| 🥉 | [GPT‑6.2 Sol (xhigh)](models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 26.8 ‡ | 2⁠시⁠간 29⁠분 | — | — |
 | 4 | [Claude Opus 5.6 (high)](models/opus56-high.md)<br><sup>v4.3</sup> | 82.3 ‡ | 1⁠시⁠간 11⁠분 | — | — |
 | 5 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 26.7 ‡ | 1⁠시⁠간 28⁠분 | — | — |
 | 6 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 27.4 ‡ | 1⁠시⁠간 55⁠분 | — | — |
