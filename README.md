@@ -99,7 +99,7 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 평⁠균 통⁠과 / 30 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.md) | **30.0** | 4⁠분 | 34.5 ‡ | — |
+| 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.md)<br><sup>v4.3</sup> | **30.0** | 4⁠분 | 34.5 ‡ | — |
 | 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md) | **30.0** | 4⁠분 | 41.9 ‡ | — |
 | 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md) | **30.0** | 5⁠분 | 58.0 ‡ | — |
 | 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **30.0** | 6⁠분 | 93.0 ‡ | — |

@@ -18,8 +18,8 @@ Questions passed, averaged over 3 rounds. The number under each level is its que
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18.0 | 20.0 | 24.0 | 32.7 | 47.0 | 26.7 | 168.3 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.0 | 20.0 | 24.0 | 33.0 | 48.0 | 25.0 | 168.0 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 33.0 | 46.3 (+1.7) | 26.0 (+1.0) | 167.3 (+2.7) |
-| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18.0 | 19.3 | 23.7 | 32.0 | 46.3 (+0.7) | 26.7 | 166.0 (+0.7) |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 31.7 (+1.3) | 45.7 (+2.0) | 26.0 (+1.0) | 165.3 (+4.3) |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 18.0 | 19.3 | 22.0 (+0.7) | 31.3 (+0.7) | 46.7 (+0.7) | 27.0 | 164.3 (+2.0) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.7 (+0.3) | 46.3 | 23.0 (+0.7) | 164.0 (+1.0) |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18.0 | 20.0 | 24.0 | 32.3 | 47.0 | 22.3 | 163.7 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18.0 | 19.7 (+0.3) | 24.0 | 32.0 (+0.3) | 45.7 | 24.0 (+0.3) | 163.3 (+1.0) |
@@ -49,8 +49,8 @@ Questions passed in at least 2 of 3 rounds.
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 27 | 169 |
-| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 24 | 32 | 47 | 27 | 167 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 22 | 32 | 47 | 27 | 165 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 47 | 23 | 165 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 47 | 22 | 163 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
@@ -80,8 +80,8 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 18 | 20 | 24 | 32 | 46 | 26 | 166 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18 | 20 | 24 | 33 | 48 | 24 | 167 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
-| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 18 | 19 | 23 | 32 | 45 | 26 | 163 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
+| [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 18 | 19 | 21 | 30 | 45 | 27 | 160 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 44 | 21 | 159 |
 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 18 | 20 | 24 | 32 | 46 | 20 | 160 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 31 | 43 | 23 | 158 |
@@ -109,8 +109,8 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | 6 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md) | 26.9 ‡ | 1 h 56 min | — | — |
 | 7 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md) | 18.9 ‡ | 2 h 8 min | — | — |
 | 8 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 135.5 ‡ | 2 h 9 min | — | — |
-| 9 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md) | 77.4 ‡ | 1 h 4 min | — | — |
-| 10 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 116.9 ‡ | 1 h 32 min | — | — |
+| 9 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 116.9 ‡ | 1 h 32 min | — | — |
+| 10 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 75.1 ‡ | 1 h 3 min | — | — |
 | 11 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.en.md)<br><sup>v4.3</sup> | 217.1 ‡ | 6 h 7 min | — | — |
 | 12 | [GPT‑6.3 Astra (medium)](models/gpt63-astra-medium.en.md) | 19.8 ‡ | 1 h 18 min | — | — |
 | 13 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 216.2 ‡ | 4 h 42 min | — | — |

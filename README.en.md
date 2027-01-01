@@ -99,7 +99,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Rank | Configuration | Avg. passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md) | **30.0** | 4 min | 34.5 ‡ | — |
+| 🥇 | [Claude Opus 5.6 (medium)](docs/models/opus56-medium.en.md)<br><sup>v4.3</sup> | **30.0** | 4 min | 34.5 ‡ | — |
 | 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md) | **30.0** | 4 min | 41.9 ‡ | — |
 | 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md) | **30.0** | 5 min | 58.0 ‡ | — |
 | 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **30.0** | 6 min | 93.0 ‡ | — |
