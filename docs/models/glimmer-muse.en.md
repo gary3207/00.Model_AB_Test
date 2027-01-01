@@ -8,27 +8,27 @@
 
 | Item | Value |
 | --- | --- |
-| Paper | v4.2 |
-| Overall rank | 15/24 |
+| Paper | v4.3 (59 re-answered, 111 from v4.2) |
+| Overall rank | 13/24 |
 | Open-weight rank | 1/3 |
-| Average passes (3 rounds) | **162.0** (+0.3) / 170 |
+| Average passes (3 rounds) | **163.3** / 170 |
 | Majority passes (2 of 3) | 167 |
-| Unanimous passes (3/3) | 151 |
-| Total time (3 rounds) | 21 h 12 min |
-| Mean / median per question | 2 min 30 s / 46.4 s |
-| Longest question | 28 min 53 s (L6-12) |
-| tok/s | 77.1 ‡ |
-| Output tokens: total / mean / maximum | 5,113,926 / 10,027 / 110,472 |
+| Unanimous passes (3/3) | 155 |
+| Total time (3 rounds) | 21 h 0 min |
+| Mean / median per question | 2 min 28 s / 41.5 s |
+| Longest question | 68 min 23 s (L6-12) |
+| tok/s | 79.7 ‡ |
+| Output tokens: total / mean / maximum | 5,121,225 / 10,042 / 226,350 |
 | Peak server RSS | 19.6 GiB<br>(3.8%) |
-| Peak system wired | 26.1 GiB<br>(5.1%) |
+| Peak system wired | 27.6 GiB<br>(5.4%) |
 
 ## Results by round
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **161** | 1 | 7 | 1 | 6 h 48 min | 1,648,471 | 19.6 GiB | 25.9 GiB |
-| R2 | **162** | 0 | 7 | 1 | 7 h 10 min | 1,711,103 | 19.6 GiB | 26.1 GiB |
-| R3 | **163** | 0 | 6 | 1 | 7 h 15 min | 1,754,352 | 19.6 GiB | 26.0 GiB |
+| R1 | **163** | 0 | 6 | 1 | 6 h 47 min | 1,684,179 | 19.6 GiB | 26.7 GiB |
+| R2 | **163** | 0 | 6 | 1 | 6 h 51 min | 1,682,244 | 19.6 GiB | 27.2 GiB |
+| R3 | **164** | 0 | 5 | 1 | 7 h 22 min | 1,754,802 | 19.6 GiB | 27.6 GiB |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
 
@@ -37,20 +37,20 @@ Format only means the content was checked against the answer key and is right. U
 | Area | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Coding | **58.0** | 60 | 58 | 58 | 58 | 60 | 54 | 8 h 52 min | 2 min 57 s | 65.0 ‡ |
-| Reasoning | **46.3** | 50 | 45 | 46 | 48 | 49 | 41 | 9 h 26 min | 3 min 46 s | 83.6 ‡ |
+| Reasoning | **47.3** | 50 | 47 | 47 | 48 | 49 | 44 | 9 h 34 min | 3 min 50 s | 84.8 ‡ |
 | Summary | **29.3** | 30 | 30 | 29 | 29 | 29 | 29 | 51 min | 33.9 s | 86.3 ‡ |
-| Classification | **28.3** (+0.3) | 30 | 28 | 29 | 28 | 29 | 27 | 2 h 4 min | 1 min 23 s | 84.0 ‡ |
+| Classification | **28.7** | 30 | 28 | 29 | 29 | 29 | 28 | 1 h 43 min | 1 min 9 s | 88.6 ‡ |
 
 ## Scores by level
 
 | Level | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| L1 | **18.0** | 18 | 18 | 18 | 18 | 18 | 18 | 7 min | 8.2 s | 104.0 ‡ |
-| L2 | **20.0** | 20 | 20 | 20 | 20 | 20 | 20 | 18 min | 18.4 s | 90.4 ‡ |
-| L3 | **23.3** | 24 | 23 | 23 | 24 | 24 | 22 | 39 min | 32.9 s | 84.8 ‡ |
-| L4 | **32.7** (+0.3) | 33 | 32 | 33 | 33 | 33 | 32 | 1 h 47 min | 1 min 5 s | 77.7 ‡ |
-| L5 | **44.0** | 48 | 45 | 42 | 45 | 46 | 39 | 9 h 38 min | 4 min 1 s | 67.6 ‡ |
-| L6 | **24.0** | 27 | 23 | 26 | 23 | 26 | 20 | 8 h 42 min | 6 min 27 s | 65.1 ‡ |
+| L1 | **18.0** | 18 | 18 | 18 | 18 | 18 | 18 | 7 min | 7.5 s | 104.3 ‡ |
+| L2 | **20.0** | 20 | 20 | 20 | 20 | 20 | 20 | 18 min | 18.1 s | 90.5 ‡ |
+| L3 | **23.3** | 24 | 23 | 23 | 24 | 24 | 22 | 39 min | 32.6 s | 84.6 ‡ |
+| L4 | **33.0** | 33 | 33 | 33 | 33 | 33 | 33 | 1 h 41 min | 1 min 1 s | 80.9 ‡ |
+| L5 | **44.7** | 48 | 47 | 43 | 44 | 46 | 41 | 9 h 5 min | 3 min 47 s | 68.9 ‡ |
+| L6 | **24.3** | 27 | 22 | 26 | 25 | 26 | 21 | 9 h 10 min | 6 min 47 s | 67.1 ‡ |
 
 ## Run settings
 
@@ -198,7 +198,7 @@ python muse-inference serve --port 8096 --context 1000000 --concurrency 1 --pref
 | L4-20 | Summary | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L4-21 | Summary | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L4-22 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L4-23 | Classification | 🔶 | ✅ | ✅ | 2/3 | ✅ |
+| L4-23 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L4-24 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L4-25 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L4-26 | Summary | ✅ | ✅ | ✅ | 3/3 | ✅ |
@@ -231,7 +231,7 @@ python muse-inference serve --port 8096 --context 1000000 --concurrency 1 --pref
 | L5-12 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-13 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-14 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L5-15 | Reasoning | ❌ | ✅ | ✅ | 2/3 | ✅ |
+| L5-15 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-16 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-17 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-18 | Summary | ✅ | ✅ | ✅ | 3/3 | ✅ |
@@ -245,11 +245,11 @@ python muse-inference serve --port 8096 --context 1000000 --concurrency 1 --pref
 | L5-26 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-27 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-28 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L5-29 | Reasoning | ✅ | ❌ | ✅ | 2/3 | ✅ |
+| L5-29 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-30 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L5-31 | Reasoning | ✅ | ❌ | ✅ | 2/3 | ✅ |
-| L5-32 | Reasoning | ❌ | ✅ | ✅ | 2/3 | ✅ |
-| L5-33 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
+| L5-31 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
+| L5-32 | Reasoning | ✅ | ✅ | ❌ | 2/3 | ✅ |
+| L5-33 | Reasoning | ✅ | ❌ | ✅ | 2/3 | ✅ |
 | L5-34 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-35 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-36 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
@@ -282,9 +282,9 @@ python muse-inference serve --port 8096 --context 1000000 --concurrency 1 --pref
 | L6-07 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-08 | Reasoning | ❌ | ❌ | ❌ | 0/3 | ❌ |
 | L6-09 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-10 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-11 | Reasoning | ✅ | ✅ | ❌ | 2/3 | ✅ |
-| L6-12 | Reasoning | ❌ | ✅ | ✅ | 2/3 | ✅ |
+| L6-10 | Reasoning | ❌ | ✅ | ✅ | 2/3 | ✅ |
+| L6-11 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
+| L6-12 | Reasoning | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-13 | Reasoning | ❌ | ✅ | ✅ | 2/3 | ✅ |
 | L6-14 | Summary | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-15 | Summary | ✅ | ✅ | ✅ | 3/3 | ✅ |
@@ -298,7 +298,7 @@ python muse-inference serve --port 8096 --context 1000000 --concurrency 1 --pref
 | L6-23 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-24 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-25 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-26 | Classification | ✅ | ✅ | ❌ | 2/3 | ✅ |
+| L6-26 | Classification | ❌ | ✅ | ✅ | 2/3 | ✅ |
 | L6-27 | Classification | ✅ | ✅ | ✅ | 3/3 | ✅ |
 
 </details>

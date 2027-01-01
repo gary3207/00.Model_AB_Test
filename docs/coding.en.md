@@ -14,7 +14,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Rank | Configuration | Effort | Avg. passed / 60 | R1 | R2 | R3 | Majority | Unanimous (3/3) | Format only | Wrong | Unfinished |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **58.0** | 58 | 58 | 58 | 60 | 54 | 0 | 3 | 3 |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | xhigh | **58.0** | 58 | 58 | 58 | 60 | 54 | 0 | 3 | 3 |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | xhigh | **49.0** (+0.3) | 48 | 51 | 48 | 52 | 36 | 1 | 31 | 1 |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | xhigh | **47.7** (+0.7) | 49 | 47 | 47 | 52 | 32 | 2 | 35 | 0 |
 
@@ -24,7 +24,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | R1 | R2 | R3 | Mean / question | Median / question | Longest question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 8 h 52 min | 2 h 52 min | 2 h 56 min | 3 h 4 min | 2 min 57 s | 1 min 23 s | 16 min 8 s<br>(L6-03) | 65.0 ‡ |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 8 h 52 min | 2 h 52 min | 2 h 56 min | 3 h 4 min | 2 min 57 s | 1 min 23 s | 16 min 8 s<br>(L6-03) | 65.0 ‡ |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 4 h 50 min | 1 h 27 min | 1 h 39 min | 1 h 44 min | 1 min 37 s | 17.2 s | 18 min 6 s<br>(L5-26) | 308.3 |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 15 h 6 min | 4 h 54 min | 5 h 15 min | 4 h 57 min | 5 min 2 s | 1 min 9 s | 69 min 46 s<br>(L5-26) | 94.6 |
 
@@ -32,7 +32,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 
 | Rank | Configuration | 3 rounds | Mean / question | Median / question | Maximum |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1,922,084 | 10,678 | 5,457 | 56,001 |
+| 🥇 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 1,922,084 | 10,678 | 5,457 | 56,001 |
 | 🥈 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 5,020,791 | 27,893 | 4,952 | 393,216 |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 4,737,399 | 26,319 | 6,552 | 308,616 |
 
@@ -42,7 +42,7 @@ Reasoning tokens are included. Tokenizers differ, so token counts do not map dir
 
 | Configuration | Peak server RSS | R1 RSS | R2 RSS | R3 RSS | Peak system wired |
 | --- | --- | --- | --- | --- | --- |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 19.6 GiB (3.8%) | 19.6 | 19.6 | 19.6 | 26.1 GiB (5.1%) |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 19.6 GiB (3.8%) | 19.6 | 19.6 | 19.6 | 27.6 GiB (5.4%) |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 38.5 GiB (7.5%) | 36.5 | 38.5 | 37.1 | 71.9 GiB (14.0%) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 51.7 GiB (10.1%) | 51.4 | 51.7 | 51.6 | 42.5 GiB (8.3%) |
 
@@ -52,7 +52,7 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 
 | Configuration | Quantization | Engine | Effort | Context | Output cap | KV cache | LoRA | DFlash | Memory limit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | INT4 | muse‑inference 0.1.0rc7 | xhigh | 1,000,000 | 393,216 | q4_gs32_zpf16 | — | on | — |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | INT4 | muse‑inference 0.1.0rc7 | xhigh | 1,000,000 | 393,216 | q4_gs32_zpf16 | — | on | — |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Q4_K_M | Splash 1.8.1 | xhigh | 1,000,000 | 393,216 | int8 | on | on | 72G |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | Q4_K_M | llama.cpp b13146 | xhigh | 524,288 | 393,216 | engine default | on | — | — |
 
@@ -60,7 +60,7 @@ In GiB, with the share of 512 GiB in parentheses. Peaks of 30-second samples ove
 
 | Configuration | temperature | top_p | top_k | min_p | presence_penalty | repeat_penalty | seed |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1.0 | 0.95 | 64 | 0 | 0 | 1.0 | 42/43/44 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 64 | 0 | 0 | 1.0 | 42/43/44 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 1.0 | 0.95 | 20 | 0 | 0 | 1.0 | 42/43/44 |
 
@@ -72,7 +72,7 @@ Questions passed, averaged over 3 rounds. The number under each level is its que
 
 | Configuration | L1<br>7 | L2<br>8 | L3<br>10 | L4<br>9 | L5<br>19 | L6<br>7 | Total<br>60 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7.0 | 8.0 | 9.3 | 9.0 | 18.3 | 6.3 | 58.0 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 9.3 | 9.0 | 18.3 | 6.3 | 58.0 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7.0 | 7.7 | 8.3 | 7.7 | 13.3 (+0.3) | 5.0 | 49.0 (+0.3) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7.0 | 7.3 | 10.0 | 7.0 | 13.0 | 3.3 (+0.7) | 47.7 (+0.7) |
 
@@ -82,7 +82,7 @@ Questions passed in at least 2 of 3 rounds.
 
 | Configuration | L1<br>7 | L2<br>8 | L3<br>10 | L4<br>9 | L5<br>19 | L6<br>7 | Total<br>60 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 13 | 5 | 52 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 15 | 4 | 52 |
 
@@ -92,7 +92,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 
 | Configuration | L1<br>7 | L2<br>8 | L3<br>10 | L4<br>9 | L5<br>19 | L6<br>7 | Total<br>60 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 7 | 7 | 5 | 5 | 9 | 3 | 36 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 7 | 6 | 10 | 4 | 5 | 0 | 32 |
 
@@ -117,7 +117,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | 13 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | medium | **59.3** (+0.7) | 59 | 59 | 60 | 60 | 58 | 2 | 0 | 0 |
 | 14 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | high | **59.3** | 59 | 59 | 60 | 60 | 58 | 0 | 2 | 0 |
 | 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | high | **59.3** | 60 | 58 | 60 | 60 | 58 | 0 | 2 | 0 |
-| 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | xhigh | **58.0** | 58 | 58 | 58 | 60 | 54 | 0 | 3 | 3 |
+| 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | xhigh | **58.0** | 58 | 58 | 58 | 60 | 54 | 0 | 3 | 3 |
 | 17 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **57.3** (+2.7) | 58 | 58 | 56 | 59 | 54 | 8 | 0 | 0 |
 | 18 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **56.7** | 56 | 57 | 57 | 57 | 55 | 0 | 10 | 0 |
 | 19 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | high | **55.7** (+4.3) | 55 | 55 | 57 | 56 | 52 | 13 | 0 | 0 |
@@ -148,7 +148,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 13 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 20 min | 7 min | 7 min | 7 min | 6.7 s | 3.5 s | 29.6 s<br>(L5-28) | 107.3 ‡ |
 | 14 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 31 min | 11 min | 10 min | 10 min | 10.5 s | 6.7 s | 37.0 s<br>(L6-06) | 44.8 ‡ |
 | 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 44 min | 14 min | 15 min | 15 min | 14.5 s | 11.1 s | 1 min 48 s<br>(L6-06) | 227.1 ‡ |
-| 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 8 h 52 min | 2 h 52 min | 2 h 56 min | 3 h 4 min | 2 min 57 s | 1 min 23 s | 16 min 8 s<br>(L6-03) | 65.0 ‡ |
+| 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 8 h 52 min | 2 h 52 min | 2 h 56 min | 3 h 4 min | 2 min 57 s | 1 min 23 s | 16 min 8 s<br>(L6-03) | 65.0 ‡ |
 | 17 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 32 min | 11 min | 10 min | 11 min | 10.7 s | 8.1 s | 42.0 s<br>(L6-06) | 146.3 ‡ |
 | 18 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 1 h 48 min | 32 min | 38 min | 38 min | 36.0 s | 15.1 s | 4 min 58 s<br>(L5-26) | 51.6 ‡ |
 | 19 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 20 min | 7 min | 7 min | 7 min | 6.7 s | 5.4 s | 22.7 s<br>(L6-06) | 135.2 ‡ |
@@ -177,7 +177,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 13 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 131,970 | 733 | 400 | 3,165 |
 | 14 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 89,217 | 496 | 288 | 1,989 |
 | 15 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 594,427 | 3,302 | 2,492 | 25,162 |
-| 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 1,922,084 | 10,678 | 5,457 | 56,001 |
+| 16 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 1,922,084 | 10,678 | 5,457 | 56,001 |
 | 17 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 282,258 | 1,568 | 1,179 | 6,550 |
 | 18 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 342,008 | 1,900 | 764 | 16,504 |
 | 19 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 166,118 | 923 | 728 | 3,530 |
@@ -210,7 +210,7 @@ Questions passed, averaged over 3 rounds. The number under each level is its que
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 18.3 (+0.7) | 7.0 | 59.3 (+0.7) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 8.3 | 19.0 | 7.0 | 59.3 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 18.3 | 7.0 | 59.3 |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7.0 | 8.0 | 9.3 | 9.0 | 18.3 | 6.3 | 58.0 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 9.3 | 9.0 | 18.3 | 6.3 | 58.0 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 17.3 (+1.7) | 6.0 (+1.0) | 57.3 (+2.7) |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 9.7 | 9.0 | 16.0 | 7.0 | 56.7 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 7.7 (+1.3) | 17.0 (+2.0) | 6.0 (+1.0) | 55.7 (+4.3) |
@@ -241,7 +241,7 @@ Questions passed in at least 2 of 3 rounds.
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 16 | 7 | 57 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 17 | 6 | 56 |
@@ -272,7 +272,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | [Claude Opus 5.6 (medium)](models/opus56-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 17 | 7 | 58 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 7 | 19 | 7 | 58 |
 | [Claude Haiku 5.5 (high)](models/haiku55-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 17 | 7 | 58 |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md) | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 7 | 8 | 8 | 9 | 17 | 5 | 54 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 16 | 4 | 54 |
 | [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 9 | 9 | 15 | 7 | 55 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 7 | 15 | 5 | 52 |
