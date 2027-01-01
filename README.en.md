@@ -5,7 +5,7 @@
 How many of 170 Korean-language questions can open-weight models solve on a single Mac Studio M5 Ultra (512 GiB)? Each combination of model, engine, LoRA, and DFlash is measured separately, with cloud models for comparison. Every configuration runs 3 rounds, and its score is the average number of questions passed. Only configurations that finished all 3 rounds are ranked: 3/9 local and 21/21 cloud so far.
 
 - **Best open-weight model:** [Muse Glimmer 1.5 + DFlash (muse-inference)](docs/models/glimmer-muse.en.md), 163.3 of 170 passed on average
-- **Best overall (cloud included):** [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md), 169.7 of 170 passed on average
+- **Best overall (cloud included):** [GPT-6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.en.md), 170.0 of 170 passed on average
 
 Scores are **the average number of questions passed over 3 rounds**, ranked by **average passes → average correct answers in the wrong format → shorter time → higher tok/s**. `(+1.3)` means an average of 1.3 answers per round had the right content but the wrong format; they do not count as passed.
 
@@ -27,8 +27,8 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 30.0 | **169.7** | 1 h 28 min | 89.5 ‡ | — |
-| 🥈 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.en.md) | 60.0 | 49.3 | 30.0 | 30.0 | **169.3** | 3 h 0 min | 19.6 ‡ | — |
+| 🥇 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | 60.0 | 50.0 | 30.0 | 30.0 | **170.0** | 2 h 47 min | 21.1 ‡ | — |
+| 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 30.0 | **169.7** | 1 h 28 min | 89.5 ‡ | — |
 | 🥉 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md)<br><sup>v4.3</sup> | 59.7 | 49.7 | 30.0 | 29.7 | **169.0** | 2 h 29 min | 26.8 ‡ | — |
 | 4 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 29.0 | **168.7** | 1 h 11 min | 82.3 ‡ | — |
 | 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 60.0 | 49.0 | 29.3 | 30.0 | **168.3** | 1 h 28 min | 26.7 ‡ | — |
@@ -75,11 +75,11 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Rank | Configuration | Avg. passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | **50.0** | 1 h 9 min | 136.3 ‡ | — |
-| 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md)<br><sup>v4.3</sup> | **49.7** | 34 min | 86.8 ‡ | — |
-| 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md)<br><sup>v4.3</sup> | **49.7** | 43 min | 95.7 ‡ | — |
-| 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **49.7** | 53 min | 120.3 ‡ | — |
-| 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.en.md)<br><sup>v4.3</sup> | **49.7** | 1 h 0 min | 27.6 ‡ | — |
+| 🥇 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | **50.0** | 53 min | 21.8 ‡ | — |
+| 🥈 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.en.md)<br><sup>v4.3</sup> | **50.0** | 1 h 9 min | 136.3 ‡ | — |
+| 🥉 | [Claude Opus 5.6 (high)](docs/models/opus56-high.en.md)<br><sup>v4.3</sup> | **49.7** | 34 min | 86.8 ‡ | — |
+| 4 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.en.md)<br><sup>v4.3</sup> | **49.7** | 43 min | 95.7 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.en.md)<br><sup>v4.3</sup> | **49.7** | 53 min | 120.3 ‡ | — |
 
 → [Reasoning details: overall](docs/reasoning.en.md#overall-rankings-cloud-included)
 

@@ -5,7 +5,7 @@
 Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한국어 문제 170개를 얼마나 맞히는지 비교합니다. 모델이 같아도 엔진, LoRA, DFlash 사용 여부에 따라 따로 측정하고, 비교용으로 클라우드 모델도 함께 풉니다. 구성마다 3회 풀고, 통과 문항 수의 3회 평균을 점수로 씁니다. 3회를 마친 구성만 순위에 올리며, 지금은 로컬 3/9개, 클라우드 21/21개입니다.
 
 - **Open Weight 1위:** [Muse Glimmer 1.5 + DFlash (muse-inference)](docs/models/glimmer-muse.md), 170문항 중 평균 163.3문항 통과
-- **전체 1위(클라우드 포함):** [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md), 170문항 중 평균 169.7문항 통과
+- **전체 1위(클라우드 포함):** [GPT-6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md), 170문항 중 평균 170.0문항 통과
 
 점수는 **3회 평균 통과 문항 수**이고, 순위는 **평균 통과 수 → 형식만 틀린 정답의 평균 수 → 소요시간(짧은 순) → tok/s(빠른 순)**입니다. `(+1.3)`은 내용은 정답인데 제출 형식만 틀린 답이 회차당 평균 1.3개라는 뜻입니다. 통과 수에는 넣지 않습니다.
 
@@ -27,8 +27,8 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 코⁠딩⁠<br>60 | 추⁠론⁠<br>50 | 요⁠약⁠<br>30 | 분⁠류⁠<br>30 | 전⁠체⁠<br>170 | 총 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 30.0 | **169.7** | 1⁠시⁠간 28⁠분 | 89.5 ‡ | — |
-| 🥈 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md) | 60.0 | 49.3 | 30.0 | 30.0 | **169.3** | 3⁠시⁠간 0⁠분 | 19.6 ‡ | — |
+| 🥇 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md)<br><sup>v4.3</sup> | 60.0 | 50.0 | 30.0 | 30.0 | **170.0** | 2⁠시⁠간 47⁠분 | 21.1 ‡ | — |
+| 🥈 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 30.0 | **169.7** | 1⁠시⁠간 28⁠분 | 89.5 ‡ | — |
 | 🥉 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | 59.7 | 49.7 | 30.0 | 29.7 | **169.0** | 2⁠시⁠간 29⁠분 | 26.8 ‡ | — |
 | 4 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | 60.0 | 49.7 | 30.0 | 29.0 | **168.7** | 1⁠시⁠간 11⁠분 | 82.3 ‡ | — |
 | 5 | [GPT‑6.2 Sol (medium)](docs/models/gpt62-sol-medium.md)<br><sup>v4.3</sup> | 60.0 | 49.0 | 29.3 | 30.0 | **168.3** | 1⁠시⁠간 28⁠분 | 26.7 ‡ | — |
@@ -75,11 +75,11 @@ Mac Studio M5 Ultra(512 GiB) 한 대에서 돌린 오픈웨이트 모델이 한�
 
 | 순⁠위 | 구⁠성 | 평⁠균 통⁠과 / 50 | 소⁠요⁠시⁠간 | tok/s | 메⁠모⁠리 |
 | --- | --- | --- | --- | --- | --- |
-| 🥇 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | **50.0** | 1⁠시⁠간 9⁠분 | 136.3 ‡ | — |
-| 🥈 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | **49.7** | 34⁠분 | 86.8 ‡ | — |
-| 🥉 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **49.7** | 43⁠분 | 95.7 ‡ | — |
-| 4 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **49.7** | 53⁠분 | 120.3 ‡ | — |
-| 5 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | **49.7** | 1⁠시⁠간 0⁠분 | 27.6 ‡ | — |
+| 🥇 | [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md)<br><sup>v4.3</sup> | **50.0** | 53⁠분 | 21.8 ‡ | — |
+| 🥈 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | **50.0** | 1⁠시⁠간 9⁠분 | 136.3 ‡ | — |
+| 🥉 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | **49.7** | 34⁠분 | 86.8 ‡ | — |
+| 4 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | **49.7** | 43⁠분 | 95.7 ‡ | — |
+| 5 | [Claude Sonnet 5.6 (high)](docs/models/sonnet56-high.md)<br><sup>v4.3</sup> | **49.7** | 53⁠분 | 120.3 ‡ | — |
 
 → [추론 전체 순위 상세 보기](docs/reasoning.md#전체-순위-클라우드-포함)
 

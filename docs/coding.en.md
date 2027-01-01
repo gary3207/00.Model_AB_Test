@@ -108,7 +108,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | 4 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | medium | **60.0** | 60 | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | high | **60.0** | 60 | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 6 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | high | **60.0** | 60 | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
-| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | xhigh | **60.0** | 60 | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **60.0** | 60 | 60 | 60 | 60 | 60 | 0 | 0 | 0 |
 | 8 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | medium | **59.7** | 60 | 60 | 59 | 60 | 59 | 0 | 1 | 0 |
 | 9 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | medium | **59.7** | 59 | 60 | 60 | 60 | 59 | 0 | 1 | 0 |
 | 10 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | xhigh | **59.7** | 60 | 60 | 59 | 60 | 59 | 0 | 1 | 0 |
@@ -139,7 +139,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 4 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 31 min | 10 min | 10 min | 10 min | 10.2 s | 6.4 s | 41.9 s<br>(L6-06) | 39.9 ‡ |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 43 min | 15 min | 14 min | 14 min | 14.3 s | 7.1 s | 59.3 s<br>(L6-07) | 41.0 ‡ |
 | 6 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | 52 min | 17 min | 17 min | 18 min | 17.3 s | 9.2 s | 3 min 3 s<br>(L5-28) | 31.3 ‡ |
-| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 1 h 23 min | 26 min | 28 min | 29 min | 27.7 s | 13.0 s | 4 min 56 s<br>(L5-01) | 33.6 ‡ |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | 1 h 23 min | 26 min | 28 min | 29 min | 27.7 s | 13.0 s | 4 min 56 s<br>(L5-01) | 33.6 ‡ |
 | 8 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 27 min | 9 min | 9 min | 9 min | 9.0 s | 6.2 s | 31.3 s<br>(L6-06) | 44.6 ‡ |
 | 9 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 35 min | 12 min | 11 min | 12 min | 11.8 s | 9.0 s | 1 min 17 s<br>(L6-06) | 219.8 ‡ |
 | 10 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 42 min | 14 min | 14 min | 14 min | 14.1 s | 8.1 s | 1 min 2 s<br>(L5-01) | 46.0 ‡ |
@@ -168,7 +168,7 @@ Format only, wrong, and unfinished are totals over the 3 rounds.
 | 4 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 79,043 | 439 | 244 | 2,038 |
 | 5 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 117,291 | 652 | 288 | 2,896 |
 | 6 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | 103,799 | 577 | 286 | 3,766 |
-| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 171,165 | 951 | 396 | 7,663 |
+| 7 | [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | 171,165 | 951 | 396 | 7,663 |
 | 8 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 77,091 | 428 | 266 | 1,689 |
 | 9 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 464,626 | 2,581 | 1,980 | 17,754 |
 | 10 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 123,080 | 684 | 363 | 3,314 |
@@ -201,7 +201,7 @@ Questions passed, averaged over 3 rounds. The number under each level is its que
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 19.0 | 7.0 | 60.0 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 19.0 | 7.0 | 60.0 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 19.0 | 7.0 | 60.0 |
-| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 7.0 | 8.0 | 10.0 | 9.0 | 19.0 | 7.0 | 60.0 |
+| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 19.0 | 7.0 | 60.0 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 18.7 | 7.0 | 59.7 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 9.0 | 18.7 | 7.0 | 59.7 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 7.0 | 8.0 | 10.0 | 8.7 | 19.0 | 7.0 | 59.7 |
@@ -232,7 +232,7 @@ Questions passed in at least 2 of 3 rounds.
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
@@ -263,7 +263,7 @@ Questions passed in all 3 rounds. A large gap from the average means results var
 | [GPT‑6.2 Sol (medium)](models/gpt62-sol-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
-| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md) | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
+| [GPT‑6.3 Astra (xhigh)](models/gpt63-astra-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 19 | 7 | 60 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [Claude Haiku 5.5 (medium)](models/haiku55-medium.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 9 | 18 | 7 | 59 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | 7 | 8 | 10 | 8 | 19 | 7 | 59 |

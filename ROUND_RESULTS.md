@@ -40,7 +40,7 @@
 | [Claude Opus 5.6 (high)](docs/models/opus56-high.md)<br><sup>v4.3</sup> | Anthropic Cloud | 169 | 167 | 170 | **168.7** | 169 | 167 | 3⁠회 완⁠료 |
 | [GPT‑6.2 Sol (xhigh)](docs/models/gpt62-sol-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | 168 | 170 | 169 | **169.0** | 170 | 167 | 3⁠회 완⁠료 |
 | [Claude Sonnet 5.6 (xhigh)](docs/models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | Anthropic Cloud | 168 | 168 | 166 | **167.3** (+2.7) | 169 | 164 | 3⁠회 완⁠료 |
-| [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md) | OpenAI Cloud | 169 | 170 | 169 | **169.3** | 169 | 169 | 3⁠회 완⁠료 |
+| [GPT‑6.3 Astra (xhigh)](docs/models/gpt63-astra-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | 170 | 170 | 170 | **170.0** | 170 | 170 | 3⁠회 완⁠료 |
 | [Claude Opus 5.6 (xhigh)](docs/models/opus56-xhigh.md)<br><sup>v4.3</sup> | Anthropic Cloud | 170 | 170 | 169 | **169.7** | 170 | 169 | 3⁠회 완⁠료 |
 
 ## 평균, 다수결, 만장일치란?
