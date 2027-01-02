@@ -18,7 +18,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Coding<br>60 | Reasoning<br>50 | Summary<br>30 | Classification<br>30 | Overall<br>170 | Total time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | 58.7 | 47.7 | 30.0 | 29.7 (+0.3) | **166.0** (+0.3) | 20 h 24 min | 72.2 | 41.2 GiB<br>(8.1%) |
-| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | 58.0 | 47.3 | 29.3 | 28.7 | **163.3** | 21 h 0 min | 79.7 ‡ | 19.6 GiB<br>(3.8%) |
+| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | 58.0 | 47.3 | 29.3 | 28.7 | **163.3** | 21 h 0 min | 79.7 ‡ | 19.6 GiB<br>(3.8%) |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | 49.3 (+0.3) | 35.3 (+0.3) | 26.7 (+1.3) | 23.7 (+0.7) | **135.0** (+2.7) | 10 h 54 min | 278.7 | 38.5 GiB<br>(7.5%) |
 | 4 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | 47.7 (+0.7) | 34.7 (+1.3) | 25.7 (+2.3) | 23.7 | **131.7** (+4.3) | 32 h 14 min | 95.3 | 51.7 GiB<br>(10.1%) |
 
@@ -43,7 +43,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Avg. passed / 60 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | **58.7** | 8 h 4 min | 64.3 | 41.2 GiB (8.1%) |
-| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | **58.0** | 8 h 52 min | 65.0 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | **58.0** | 8 h 52 min | 65.0 ‡ | 19.6 GiB (3.8%) |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | **49.3** (+0.3) | 4 h 50 min | 308.3 | 38.5 GiB (7.5%) |
 | 4 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | **47.7** (+0.7) | 15 h 6 min | 94.6 | 51.7 GiB (10.1%) |
 
@@ -68,7 +68,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Avg. passed / 50 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | **47.7** | 9 h 38 min | 75.0 | 41.2 GiB (8.1%) |
-| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | **47.3** | 9 h 34 min | 84.8 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | **47.3** | 9 h 34 min | 84.8 ‡ | 19.6 GiB (3.8%) |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | **35.3** (+0.3) | 4 h 50 min | 254.3 | 38.5 GiB (7.5%) |
 | 4 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | **34.7** (+1.3) | 13 h 21 min | 95.0 | 51.7 GiB (10.1%) |
 
@@ -93,7 +93,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Avg. passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | **30.0** | 54 min | 74.3 | 41.2 GiB (8.1%) |
-| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | **29.3** | 51 min | 86.3 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | **29.3** | 51 min | 86.3 ‡ | 19.6 GiB (3.8%) |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | **26.7** (+1.3) | 26 min | 266.9 | 38.5 GiB (7.5%) |
 | 4 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | **25.7** (+2.3) | 1 h 12 min | 95.9 | 51.7 GiB (10.1%) |
 
@@ -118,7 +118,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | Rank | Configuration | Avg. passed / 30 | Time | tok/s | Memory |
 | --- | --- | --- | --- | --- | --- |
 | 🥇 | [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | **29.7** (+0.3) | 1 h 48 min | 77.4 | 41.2 GiB (8.1%) |
-| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | **28.7** | 1 h 43 min | 88.6 ‡ | 19.6 GiB (3.8%) |
+| 🥈 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | **28.7** | 1 h 43 min | 88.6 ‡ | 19.6 GiB (3.8%) |
 | 🥉 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | **23.7** (+0.7) | 48 min | 252.1 | 38.5 GiB (7.5%) |
 | 4 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | **23.7** | 2 h 36 min | 95.9 | 51.7 GiB (10.1%) |
 

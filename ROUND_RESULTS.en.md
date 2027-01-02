@@ -14,7 +14,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | 128 | 139 | 138 | **135.0** (+2.7) | 145 | 99 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | llama.cpp b13146 | 134 | 129 | 132 | **131.7** (+4.3) | 140 | 92 | Done |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | muse‑inference 0.1.0rc7 | 163 | 163 | 164 | **163.3** | 167 | 155 | Done |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | muse‑inference 0.1.0rc7 | 163 | 163 | 164 | **163.3** | 167 | 155 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | 163 | 169 | 166 | **166.0** (+0.3) | 169 | 159 | Done |
 | Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |

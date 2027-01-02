@@ -12,7 +12,7 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 | --- | --- | --- | --- | --- | --- |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **135.0** (+2.7) | 22 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | llama.cpp b13146 | xhigh | **131.7** (+4.3) | 23 | Done |
-| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | muse‑inference 0.1.0rc7 | xhigh | **163.3** | 14 | Done |
+| [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3 · muse‑inference 0.1.0rc7</sup> | muse‑inference 0.1.0rc7 | xhigh | **163.3** | 14 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | xhigh | **166.0** (+0.3) | 9 | Done |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | max | — | — | No results yet |
