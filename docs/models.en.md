@@ -10,18 +10,18 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Configuration | Engine | Effort | Avg. passed / 170 | Overall rank | Status |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **134.7** (+2.7) | 22 | Done |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **135.0** (+2.7) | 22 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.en.md)<br><sup>v4.3</sup> | llama.cpp b13146 | xhigh | **131.7** (+4.3) | 23 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.en.md)<br><sup>v4.3</sup> | muse‑inference 0.1.0rc7 | xhigh | **163.3** | 14 | Done |
-| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | xhigh | **165.7** (+0.3) | 9 | Done |
+| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | xhigh | **166.0** (+0.3) | 9 | Done |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | max | — | — | No results yet |
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | No results yet |
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | No results yet |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | No results yet |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **116.3** (+1.3) | 25 | Done |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **126.0** (+1.7) | 24 | Done |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **140.3** (+2.3) | 21 | Done |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **117.0** (+1.3) | 25 | Done |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **126.3** (+1.7) | 24 | Done |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **141.3** (+2.3) | 21 | Done |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **151.0** (+0.7) | 20 | Done |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **153.3** (+1.0) | 19 | Done |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **163.0** | 15 | Done |

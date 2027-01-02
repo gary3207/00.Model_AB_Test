@@ -11,8 +11,8 @@
 | Paper | v4.3 (59 re-answered, 111 from v4.2) |
 | Overall rank | 25/25 |
 | Open-weight rank | — |
-| Average passes (3 rounds) | **116.3** (+1.3) / 170 |
-| Majority passes (2 of 3) | 122 |
+| Average passes (3 rounds) | **117.0** (+1.3) / 170 |
+| Majority passes (2 of 3) | 123 |
 | Unanimous passes (3/3) | 87 |
 | Total time (3 rounds) | 1 h 55 min |
 | Mean / median per question | 13.5 s / 10.8 s |
@@ -26,8 +26,8 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **113** | 1 | 56 | 0 | 38 min | 95,970 | — | — |
-| R2 | **118** | 3 | 49 | 0 | 38 min | 94,382 | — | — |
+| R1 | **114** | 1 | 55 | 0 | 38 min | 95,970 | — | — |
+| R2 | **119** | 3 | 48 | 0 | 38 min | 94,382 | — | — |
 | R3 | **118** | 0 | 52 | 0 | 39 min | 98,619 | — | — |
 
 Format only means the content was checked against the answer key and is right. Unfinished means no answer because of the output or time limit.
@@ -36,7 +36,7 @@ Format only means the content was checked against the answer key and is right. U
 
 | Area | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Coding | **47.7** | 60 | 47 | 50 | 46 | 50 | 38 | 41 min | 13.8 s | 48.6 ‡ |
+| Coding | **48.3** | 60 | 48 | 51 | 46 | 51 | 38 | 41 min | 13.8 s | 48.6 ‡ |
 | Reasoning | **24.7** | 50 | 22 | 25 | 27 | 27 | 15 | 41 min | 16.3 s | 40.1 ‡ |
 | Summary | **27.3** | 30 | 27 | 28 | 27 | 29 | 23 | 15 min | 9.9 s | 24.7 ‡ |
 | Classification | **16.7** (+1.3) | 30 | 17 | 15 | 18 | 16 | 11 | 18 min | 11.9 s | 30.0 ‡ |
@@ -49,7 +49,7 @@ Format only means the content was checked against the answer key and is right. U
 | L2 | **18.0** | 20 | 16 | 19 | 19 | 18 | 16 | 5 min | 5.3 s | 23.3 ‡ |
 | L3 | **21.0** | 24 | 21 | 20 | 22 | 22 | 17 | 11 min | 9.0 s | 36.8 ‡ |
 | L4 | **25.3** (+0.7) | 33 | 24 | 25 | 27 | 27 | 20 | 21 min | 12.8 s | 35.3 ‡ |
-| L5 | **23.7** (+0.7) | 48 | 25 | 25 | 21 | 27 | 10 | 44 min | 18.3 s | 46.6 ‡ |
+| L5 | **24.3** (+0.7) | 48 | 26 | 26 | 21 | 28 | 10 | 44 min | 18.3 s | 46.6 ‡ |
 | L6 | **10.3** | 27 | 9 | 11 | 11 | 10 | 6 | 31 min | 22.8 s | 45.8 ‡ |
 
 ## Run settings
@@ -220,7 +220,7 @@ Format only means the content was checked against the answer key and is right. U
 | L5-21 | Summary | ❌ | ✅ | ✅ | 2/3 | ✅ |
 | L5-22 | Classification | ✅ | ✅ | ❌ | 2/3 | ✅ |
 | L5-23 | Classification | 🔶 | ❌ | ❌ | 0/3 | ❌ |
-| L5-24 | Coding | ❌ | ❌ | ❌ | 0/3 | ❌ |
+| L5-24 | Coding | ✅ | ✅ | ❌ | 2/3 | ✅ |
 | L5-25 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L5-26 | Coding | ❌ | ❌ | ❌ | 0/3 | ❌ |
 | L5-27 | Coding | ✅ | ✅ | ❌ | 2/3 | ✅ |

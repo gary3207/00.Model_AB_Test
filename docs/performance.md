@@ -18,7 +18,7 @@
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.7 | 47.7 | 26.0 | 168.3 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.7 | 47.3 | 26.0 | 168.0 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 33.0 | 46.3 (+1.7) | 26.0 (+1.0) | 167.3 (+2.7) |
-| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.3 (+0.3) | 45.7 | 25.7 | 165.7 (+0.3) |
+| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.3 (+0.3) | 45.7 | 26.0 | 166.0 (+0.3) |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 31.7 (+1.3) | 45.7 (+2.0) | 26.0 (+1.0) | 165.3 (+4.3) |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md)<br><sup>v4.3</sup> | 18.0 | 19.3 | 22.0 (+0.7) | 31.3 (+0.7) | 46.7 (+0.7) | 27.0 | 164.3 (+2.0) |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 32.7 (+0.3) | 46.3 | 23.0 (+0.7) | 164.0 (+1.0) |
@@ -30,11 +30,11 @@
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 18.0 | 19.7 | 24.0 | 30.0 (+3.0) | 42.3 (+3.7) | 23.0 (+2.7) | 157.0 (+9.3) |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 22.7 | 30.7 | 42.0 | 20.0 (+1.0) | 153.3 (+1.0) |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 24.0 | 31.3 | 40.7 | 17.0 (+0.7) | 151.0 (+0.7) |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18.0 | 19.7 | 22.0 | 29.3 (+1.3) | 34.7 (+1.0) | 16.7 | 140.3 (+2.3) |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 17.7 | 18.7 | 19.7 (+0.3) | 27.0 (+1.0) | 35.3 (+0.7) | 16.3 (+0.7) | 134.7 (+2.7) |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18.0 | 19.7 | 22.0 | 29.3 (+1.3) | 35.7 (+1.0) | 16.7 | 141.3 (+2.3) |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 17.7 | 18.7 | 19.7 (+0.3) | 27.0 (+1.0) | 35.7 (+0.7) | 16.3 (+0.7) | 135.0 (+2.7) |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 17.3 | 17.0 | 21.0 (+1.0) | 25.7 (+0.7) | 34.7 (+1.3) | 16.0 (+1.3) | 131.7 (+4.3) |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 20.7 | 26.7 (+0.7) | 29.0 (+1.0) | 11.7 | 126.0 (+1.7) |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18.0 | 18.0 | 21.0 | 25.3 (+0.7) | 23.7 (+0.7) | 10.3 | 116.3 (+1.3) |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 18.0 | 20.0 | 20.7 | 26.7 (+0.7) | 29.3 (+1.0) | 11.7 | 126.3 (+1.7) |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18.0 | 18.0 | 21.0 | 25.3 (+0.7) | 24.3 (+0.7) | 10.3 | 117.0 (+1.3) |
 
 ## 난이도별 다수결 통과
 
@@ -62,11 +62,11 @@
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 30 | 43 | 25 | 160 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 32 | 42 | 21 | 156 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 42 | 17 | 153 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 28 | 34 | 16 | 139 |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 | 36 | 18 | 144 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 28 | 35 | 16 | 140 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 18 | 20 | 23 | 29 | 37 | 18 | 145 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 17 | 19 | 22 | 27 | 38 | 17 | 140 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 18 | 20 | 22 | 28 | 30 | 14 | 132 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18 | 18 | 22 | 27 | 27 | 10 | 122 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | 18 | 18 | 22 | 27 | 28 | 10 | 123 |
 
 ## 난이도별 만장일치 통과 (3/3)
 
@@ -82,7 +82,7 @@
 | [GPT‑6.2 Sol (high)](models/gpt62-sol-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 47 | 24 | 165 |
 | [GPT‑6.3 Astra (high)](models/gpt63-astra-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 46 | 24 | 164 |
 | [Claude Sonnet 5.6 (xhigh)](models/sonnet56-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 33 | 45 | 24 | 164 |
-| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 42 | 23 | 158 |
+| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 42 | 24 | 159 |
 | [Claude Sonnet 5.6 (high)](models/sonnet56-high.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 31 | 43 | 25 | 161 |
 | [Claude Opus 5.6 (medium)](models/opus56-medium.md)<br><sup>v4.3</sup> | 18 | 19 | 21 | 30 | 45 | 27 | 160 |
 | [Claude Haiku 5.5 (xhigh)](models/haiku55-xhigh.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 32 | 44 | 21 | 159 |
@@ -94,7 +94,7 @@
 | [Claude Sonnet 5.6 (medium)](models/sonnet56-medium.md)<br><sup>v4.3</sup> | 18 | 19 | 24 | 28 | 37 | 19 | 145 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | 18 | 20 | 21 | 28 | 40 | 17 | 144 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | 18 | 20 | 24 | 29 | 38 | 15 | 144 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18 | 19 | 19 | 28 | 26 | 12 | 122 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | 18 | 19 | 19 | 28 | 27 | 12 | 123 |
 | [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | 17 | 16 | 12 | 20 | 26 | 8 | 99 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | 17 | 13 | 18 | 17 | 19 | 8 | 92 |
 | [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | 18 | 20 | 16 | 21 | 21 | 6 | 102 |

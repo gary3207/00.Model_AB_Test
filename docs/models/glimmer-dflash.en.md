@@ -11,9 +11,9 @@
 | Paper | v4.3 (59 re-answered, 111 from v4.2) |
 | Overall rank | 9/25 |
 | Open-weight rank | 1/4 |
-| Average passes (3 rounds) | **165.7** (+0.3) / 170 |
+| Average passes (3 rounds) | **166.0** (+0.3) / 170 |
 | Majority passes (2 of 3) | 169 |
-| Unanimous passes (3/3) | 158 |
+| Unanimous passes (3/3) | 159 |
 | Total time (3 rounds) | 20 h 24 min |
 | Mean / median per question | 2 min 24 s / 43.1 s |
 | Longest question | 31 min 27 s (L6-12) |
@@ -26,7 +26,7 @@
 
 | Round | Passed | Format only | Wrong | Unfinished | Time | Output tokens | RSS | wired |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| R1 | **162** | 1 | 7 | 0 | 6 h 30 min | 1,514,885 | 41.0 GiB | 43.2 GiB |
+| R1 | **163** | 1 | 6 | 0 | 6 h 30 min | 1,514,885 | 41.0 GiB | 43.2 GiB |
 | R2 | **169** | 0 | 1 | 0 | 6 h 52 min | 1,574,420 | 41.2 GiB | 43.1 GiB |
 | R3 | **166** | 0 | 4 | 0 | 7 h 2 min | 1,655,045 | 41.2 GiB | 42.8 GiB |
 
@@ -36,7 +36,7 @@ Format only means the content was checked against the answer key and is right. U
 
 | Area | Avg. passed | Questions | R1 | R2 | R3 | Majority | Unanimous (3/3) | Time | Mean / question | tok/s |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Coding | **58.3** | 60 | 57 | 60 | 58 | 60 | 55 | 8 h 4 min | 2 min 41 s | 64.3 |
+| Coding | **58.7** | 60 | 58 | 60 | 58 | 60 | 56 | 8 h 4 min | 2 min 41 s | 64.3 |
 | Reasoning | **47.7** | 50 | 46 | 49 | 48 | 49 | 44 | 9 h 38 min | 3 min 51 s | 75.0 |
 | Summary | **30.0** | 30 | 30 | 30 | 30 | 30 | 30 | 54 min | 36.2 s | 74.3 |
 | Classification | **29.7** (+0.3) | 30 | 29 | 30 | 30 | 30 | 29 | 1 h 48 min | 1 min 12 s | 77.4 |
@@ -50,7 +50,7 @@ Format only means the content was checked against the answer key and is right. U
 | L3 | **24.0** | 24 | 24 | 24 | 24 | 24 | 24 | 41 min | 34.1 s | 73.8 |
 | L4 | **32.3** (+0.3) | 33 | 32 | 33 | 32 | 33 | 31 | 1 h 40 min | 1 min 1 s | 73.6 |
 | L5 | **45.7** | 48 | 44 | 48 | 45 | 47 | 42 | 9 h 14 min | 3 min 51 s | 66.3 |
-| L6 | **25.7** | 27 | 24 | 26 | 27 | 27 | 23 | 8 h 22 min | 6 min 12 s | 66.3 |
+| L6 | **26.0** | 27 | 25 | 26 | 27 | 27 | 24 | 8 h 22 min | 6 min 12 s | 66.3 |
 
 ## Run settings
 
@@ -280,7 +280,7 @@ llama-server -m Muse-Glimmer-1.5-30B-UD-Q4_K_XL.gguf --host 127.0.0.1 --port 809
 | Question | Area | R1 | R2 | R3 | Passes | Majority |
 | --- | --- | --- | --- | --- | --- | --- |
 | L6-01 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
-| L6-02 | Coding | ❌ | ✅ | ✅ | 2/3 | ✅ |
+| L6-02 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-03 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-04 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |
 | L6-05 | Coding | ✅ | ✅ | ✅ | 3/3 | ✅ |

@@ -10,18 +10,18 @@
 
 | 구⁠성 | 엔⁠진 | 추⁠론 강⁠도 | 평⁠균 통⁠과 / 170 | 전⁠체 순⁠위 | 상⁠태 |
 | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **134.7** (+2.7) | 22 | 3⁠회 완⁠료 |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](models/qwen4-splash.md)<br><sup>v4.3</sup> | Splash 1.8.1 | xhigh | **135.0** (+2.7) | 22 | 3⁠회 완⁠료 |
 | [Qwen4 35B A3B<br>+ LoRA](models/qwen4-lora.md)<br><sup>v4.3</sup> | llama.cpp b13146 | xhigh | **131.7** (+4.3) | 23 | 3⁠회 완⁠료 |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](models/glimmer-muse.md)<br><sup>v4.3</sup> | muse‑inference 0.1.0rc7 | xhigh | **163.3** | 14 | 3⁠회 완⁠료 |
-| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.md)<br><sup>v4.3</sup> | llama.cpp b13494 | xhigh | **165.7** (+0.3) | 9 | 3⁠회 완⁠료 |
+| [Muse Glimmer 1.5<br>+ DFlash](models/glimmer-dflash.md)<br><sup>v4.3</sup> | llama.cpp b13494 | xhigh | **166.0** (+0.3) | 9 | 3⁠회 완⁠료 |
 | Muse Glimmer 1.5 | llama.cpp b13494 | xhigh | — | — | 결⁠과 없⁠음 |
 | Mistral 5 Nano | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | Qwen3.8 Flash Next | llama.cpp b13146 | xhigh | — | — | 결⁠과 없⁠음 |
 | Mistral 5 Flash | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | max | — | — | 결⁠과 없⁠음 |
-| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **116.3** (+1.3) | 25 | 3⁠회 완⁠료 |
-| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **126.0** (+1.7) | 24 | 3⁠회 완⁠료 |
-| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **140.3** (+2.3) | 21 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (medium)](models/gpt6-luna-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **117.0** (+1.3) | 25 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (high)](models/gpt6-luna-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **126.3** (+1.7) | 24 | 3⁠회 완⁠료 |
+| [GPT‑6 Luna (xhigh)](models/gpt6-luna-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **141.3** (+2.3) | 21 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (medium)](models/gpt61-terra-medium.md)<br><sup>v4.3</sup> | OpenAI Cloud | medium | **151.0** (+0.7) | 20 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (high)](models/gpt61-terra-high.md)<br><sup>v4.3</sup> | OpenAI Cloud | high | **153.3** (+1.0) | 19 | 3⁠회 완⁠료 |
 | [GPT‑6.1 Terra (xhigh)](models/gpt61-terra-xhigh.md)<br><sup>v4.3</sup> | OpenAI Cloud | xhigh | **163.0** | 15 | 3⁠회 완⁠료 |

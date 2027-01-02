@@ -12,18 +12,18 @@ Configurations marked **v4.3** re-answered the 59 questions reworded in v4.3 and
 
 | Configuration | Engine | R1 | R2 | R3 | Average | Majority | Unanimous (3/3) | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | 128 | 139 | 137 | **134.7** (+2.7) | 144 | 99 | Done |
+| [Qwen4 35B A3B<br>+ LoRA<br>+ DFlash](docs/models/qwen4-splash.en.md)<br><sup>v4.3</sup> | Splash 1.8.1 | 128 | 139 | 138 | **135.0** (+2.7) | 145 | 99 | Done |
 | [Qwen4 35B A3B<br>+ LoRA](docs/models/qwen4-lora.en.md)<br><sup>v4.3</sup> | llama.cpp b13146 | 134 | 129 | 132 | **131.7** (+4.3) | 140 | 92 | Done |
 | [Muse Glimmer 1.5<br>+ DFlash (muse‑inference)](docs/models/glimmer-muse.en.md)<br><sup>v4.3</sup> | muse‑inference 0.1.0rc7 | 163 | 163 | 164 | **163.3** | 167 | 155 | Done |
-| [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | 162 | 169 | 166 | **165.7** (+0.3) | 169 | 158 | Done |
+| [Muse Glimmer 1.5<br>+ DFlash](docs/models/glimmer-dflash.en.md)<br><sup>v4.3</sup> | llama.cpp b13494 | 163 | 169 | 166 | **166.0** (+0.3) | 169 | 159 | Done |
 | Muse Glimmer 1.5 | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
 | Mistral 5 Nano | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
 | Qwen3.8 Flash Next | llama.cpp b13146 | pending | pending | pending | - | - | - | No results yet |
 | Mistral 5 Flash | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
 | DeepSeek V4.1 Flash 12.14 | llama.cpp b13494 | pending | pending | pending | - | - | - | No results yet |
-| [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 113 | 118 | 118 | **116.3** (+1.3) | 122 | 87 | Done |
-| [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 124 | 122 | 132 | **126.0** (+1.7) | 132 | 102 | Done |
-| [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 138 | 142 | 141 | **140.3** (+2.3) | 139 | 122 | Done |
+| [GPT‑6 Luna (medium)](docs/models/gpt6-luna-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 114 | 119 | 118 | **117.0** (+1.3) | 123 | 87 | Done |
+| [GPT‑6 Luna (high)](docs/models/gpt6-luna-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 124 | 123 | 132 | **126.3** (+1.7) | 132 | 102 | Done |
+| [GPT‑6 Luna (xhigh)](docs/models/gpt6-luna-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 139 | 143 | 142 | **141.3** (+2.3) | 140 | 123 | Done |
 | [GPT‑6.1 Terra (medium)](docs/models/gpt61-terra-medium.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 150 | 150 | 153 | **151.0** (+0.7) | 153 | 144 | Done |
 | [GPT‑6.1 Terra (high)](docs/models/gpt61-terra-high.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 155 | 151 | 154 | **153.3** (+1.0) | 156 | 144 | Done |
 | [GPT‑6.1 Terra (xhigh)](docs/models/gpt61-terra-xhigh.en.md)<br><sup>v4.3</sup> | OpenAI Cloud | 166 | 163 | 160 | **163.0** | 166 | 156 | Done |
